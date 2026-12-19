@@ -62,7 +62,7 @@
 .strip2{background:var(--k);color:var(--w);padding:26px 0;overflow:hidden;display:flex;align-items:center;gap:30px}
 .strip2{position:relative}
 .strip2 small{flex:none;position:relative;z-index:2;align-self:stretch;display:flex;align-items:center;background:var(--k);box-shadow:24px 0 24px var(--k);padding-right:12px;padding-left:clamp(16px,4vw,48px);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--y)}
-.strip2 .track{display:flex;width:max-content;animation:mq 34s linear infinite}
+.strip2 .track{display:flex;width:max-content;animation:mq 18s linear infinite}
 .strip2:hover .track{animation-play-state:paused}
 .strip2 .set{display:flex;flex:none;align-items:center;gap:64px;padding-right:64px}
 .strip2 .set>*{flex:none}
@@ -304,6 +304,11 @@
 .stg .il i{display:block;font-size:30px;font-style:normal}
 .stg .blk2{position:absolute;height:92px;border:4px solid var(--k);border-radius:14px;display:flex;align-items:center;justify-content:center;gap:16px;font-weight:900;font-size:34px;letter-spacing:-.02em;opacity:0}
 .stg .blk2 small{font-weight:500;font-size:20px;opacity:.7;letter-spacing:0;white-space:nowrap}
+.stg .blk2,.stg .idea span{flex-direction:column;gap:4px;font-size:28px;line-height:1.05;text-align:center}
+.stg .idea span{display:flex;align-items:center}
+.stg .blk2 small,.stg .idea span small{font-size:16px!important}
+.stg .blk2,.stg .idea span,.stg .blk2 small{white-space:nowrap}
+html:not([lang=en]) .stg .blk2,html:not([lang=en]) .stg .idea span{font-size:26px}
 .stg .blk2.k{background:var(--k);color:var(--w)}.stg .blk2.w{background:var(--w)}.stg .blk2.y{background:var(--y)}
 .stg .dpos{position:absolute;left:0;top:0;width:250px}
 .stg .dbob{animation:bob2 1.6s ease-in-out infinite;transform-origin:50% 90%}
