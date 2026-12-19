@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kachka homepage preview</title>
+<script>try{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kachka-lang");if(l&&l!=="en")document.documentElement.classList.add("i18n-wait")}catch(e){}</script><style>.i18n-wait body{visibility:hidden}</style><script src="i18n.js" defer></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
@@ -207,7 +208,7 @@
 <section class="h2o" id="top"><div class="in">
 <div>
 <span class="tag3"><b>Dublin</b> marketing agency · EN · UA · RU</span>
-<h1>we <span class="rot" id="rot"><span>think</span></span><br>your brand<br>up a level.</h1>
+<h1>we <span class="rot" id="rot" data-noi18n><span>think</span></span><br>your brand<br>up a level.</h1>
 <p class="lede">More than marketing. We're your brand's right hand, from research and strategy to branding, design and launch.</p>
 <div class="acts"><a class="btn f" href="consultation.html">book a free consultation <i class="ti ti-arrow-right"></i></a><a class="btn w" href="#projects">see our work</a></div>
 </div>
@@ -236,7 +237,7 @@
 <div>
 <div class="tiny" style="font-weight:700;margin-bottom:14px">why the duck?</div>
 <div class="eq"><span class="pro">pro</span>kachka.</div>
-<p>In Ukrainian, a duck is a <b>kachka</b> (качка). And <b>prokachka</b> (прокачка) is slang for levelling something up. So the duck is our promise: we pro-kachka your brand.</p>
+<p data-i18n-html="why">In Ukrainian, a duck is a <b>kachka</b> (качка). And <b>prokachka</b> (прокачка) is slang for levelling something up. So the duck is our promise: we pro-kachka your brand.</p>
 </div>
 <div class="game" id="game">
 <div class="hd4"><span>your brand</span><span class="lv" id="lv">lvl 1</span></div>
@@ -267,10 +268,10 @@
 </div></section>
 
 <section class="who2" id="about"><div class="in">
-<div class="team3" aria-label="The Kachka team of three">
-<figure class="pol"><span class="tape" aria-hidden="true"></span><div class="ph5"><div class="tbc"><img src="assets/duck.png" alt="">photo coming soon</div></div><figcaption>01 <span>team</span></figcaption></figure>
-<figure class="pol"><span class="tape" aria-hidden="true"></span><div class="ph5"><img src="assets/p_me.jpg" alt="Kachka team member in Dublin"></div><figcaption>02 <span>Dublin</span></figcaption></figure>
-<figure class="pol"><span class="tape" aria-hidden="true"></span><div class="ph5"><div class="tbc"><img src="assets/duck.png" alt="">photo coming soon</div></div><figcaption>03 <span>team</span></figcaption></figure>
+<div class="team3" aria-label="The Kachka team: Yuliia, Zhasmin and Karina">
+<figure class="pol"><span class="tape" aria-hidden="true"></span><div class="ph5"><img src="assets/team_yuliia.jpg" alt="Yuliia, Kachka team"></div><figcaption>Yuliia <span>01</span></figcaption></figure>
+<figure class="pol"><span class="tape" aria-hidden="true"></span><div class="ph5"><img src="assets/team_zhasmin.jpg" alt="Zhasmin, Kachka team"></div><figcaption>Zhasmin <span>02</span></figcaption></figure>
+<figure class="pol"><span class="tape" aria-hidden="true"></span><div class="ph5"><img src="assets/team_karina.jpg" alt="Karina, Kachka team"></div><figcaption>Karina <span>03</span></figcaption></figure>
 </div>
 <div>
 <h2>who we are</h2>
@@ -479,8 +480,11 @@ else new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis&&!user)tl.pla
 const RM=matchMedia('(prefers-reduced-motion:reduce)').matches,$=i=>document.getElementById(i);
 const io=(el,fn,t=.3)=>new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){fn();o.disconnect()}},{threshold:t}).observe(el);
 /* rotating word */
-const W=['think','design','create','inspire','level'],rot=$('rot');let wi=0;
-if(!RM)setInterval(()=>{wi=(wi+1)%W.length;rot.innerHTML='<span>'+W[wi]+'</span>'},2200);
+const WL={en:['think','design','create','inspire','level'],uk:['мислимо','дизайнимо','створюємо','надихаємо','прокачуємо'],ru:['продумываем','дизайним','создаём','вдохновляем','прокачиваем']},rot=$('rot');let wi=0;
+const Wn=()=>WL[(window.kachkaLang&&window.kachkaLang())||'en']||WL.en;
+const showW=()=>{rot.innerHTML='<span>'+Wn()[wi%5]+'</span>'};
+document.addEventListener('kachka:lang',showW);
+if(!RM)setInterval(()=>{wi=(wi+1)%5;showW()},2200);
 /* duck squeeze */
 const hd=$('hduck'),qk=$('quack'),Q=['quack!','prokachka!','level up!','boop!','hi there!'];let qi=0,qt;
 hd.addEventListener('click',e=>{qk.textContent=Q[qi++%Q.length];hd.classList.add('q');clearTimeout(qt);qt=setTimeout(()=>hd.classList.remove('q'),900);

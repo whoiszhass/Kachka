@@ -9,10 +9,10 @@ A static site: plain HTML, CSS and JavaScript, no build step.
 - `contact.html`: contact page and enquiry form
 - project pages: `dot-com.html`, `dublin-city-council.html`, `feirm.html`, `cdcfe.html`, `buomo.html`, `maria-dwyer.html`, `melissa-hayward-academy.html`, `sknn.html`
 - `site.css`, `site.js`: shared styles and scripts
+- `i18n.js`, `i18n-data.js`: the EN · UA · RU language switch and the Ukrainian and Russian text (the choice is remembered; add `?lang=uk` or `?lang=ru` to a link to open a page in that language)
 - `assets/`: images, logos and videos
 
 ## To do
 
 - Add the Kachka email address in `consultation.html` and `contact.html` (`KACHKA_EMAIL`), so the forms open a ready-to-send email
-- Add the two missing team photos on the homepage
-- Real WhatsApp and Instagram links, legal pages, translations (UA, RU)
+- Real WhatsApp and Instagram links, legal pages
