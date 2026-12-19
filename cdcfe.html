@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CDCFE project</title>
+<link href="https://fonts.googleapis.com/css2?family=Arvo:wght@400;700&family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;700;900&family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<nav><div class="in">
+<a class="logo" href="index.html#top"><img src="assets/duck.png" alt="">KACHKA</a>
+<div class="links"><a href="index.html#about">about</a><a href="index.html#services">services</a><a class="on" href="index.html#projects">projects</a><a href="contact.html">contact</a></div>
+<div class="right">
+<div class="lang" role="group" aria-label="Language"><button class="on">EN</button><button>UA</button><button>RU</button></div>
+<a class="btn f nb" href="consultation.html">free consultation</a>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i class="ti ti-menu-2"></i></button>
+</div>
+</div>
+<div class="mm" id="mm"><a href="index.html#about">about</a><a href="index.html#services">services</a><a href="index.html#projects">projects</a><a href="contact.html">contact</a><a class="btn f" href="consultation.html">book a free consultation <i class="ti ti-arrow-right"></i></a><div class="lang" style="padding:0 clamp(16px,4vw,48px) 22px;display:flex" role="group" aria-label="Language"><button class="on">EN</button><button>UA</button><button>RU</button></div></div>
+</nav>
+<main class="cd">
+<style>
+:root{--or:#EC572E;--pe:#F39C7A;--gy:#5E5E5E;--c:#EC572E;--c2:#F39C7A}
+main.cd{background:#fff;color:#222}
+.cd .slab{font-family:Rockwell,"Arvo",Georgia,serif}
+.cd h2{font-family:Rockwell,"Arvo",Georgia,serif;font-weight:700;font-size:clamp(34px,4.6vw,62px);letter-spacing:-.02em;line-height:1.02;margin:0 0 16px}
+.ey2{display:inline-flex;gap:10px;align-items:center;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--or);margin-bottom:14px}
+.ey2 b{background:var(--or);color:#fff;border-radius:6px;padding:3px 9px;letter-spacing:0}
+.csec{padding:100px 0}
+.chd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:end;margin-bottom:36px}
+.chd p{font-size:17px;margin:0;max-width:56ch}
+@media(max-width:820px){.chd{grid-template-columns:1fr}}
+/* hero */
+.cdh{position:relative;overflow:hidden;background:#F6F4F2}
+.cdh::before{content:"";position:absolute;right:-10%;top:-30%;width:70%;height:160%;background:var(--pe);transform:rotate(18deg);opacity:.55}
+.cdh::after{content:"";position:absolute;right:-18%;bottom:-40%;width:55%;height:120%;background:var(--or);transform:rotate(-24deg)}
+.cdh .in{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;min-height:min(86vh,760px);padding-top:40px;padding-bottom:40px}
+.crumb{font-size:14px;margin-bottom:26px;opacity:.7}.crumb a{color:inherit;text-decoration:none;border-bottom:1px solid}
+.cdh .lg{height:62px;display:block;margin-bottom:30px}
+.cdh h1{font-family:Rockwell,"Arvo",Georgia,serif;font-size:clamp(44px,6.4vw,92px);font-weight:700;letter-spacing:-.025em;line-height:.98}
+.cdh h1 span{color:var(--or)}
+.cdh .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.cdh .meta span{background:#fff;border:2px solid #222;border-radius:8px;padding:6px 12px;font-size:14px;font-weight:700}
+.tilt{perspective:1100px;justify-self:center;width:min(100%,520px)}
+.tilt .card3{border-radius:22px;overflow:hidden;box-shadow:0 40px 70px -30px #0008;transform:rotateY(var(--ry,-8deg)) rotateX(var(--rx,6deg));transition:transform .15s ease-out;position:relative}
+.tilt img{width:100%;display:block}
+.tilt .gl{position:absolute;inset:0;background:radial-gradient(circle at var(--gx,30%) var(--gy,20%),#ffffff66,transparent 50%);pointer-events:none}
+@media(max-width:860px){.cdh .in{grid-template-columns:1fr}}
+/* brief */
+.bg2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.bg2 p{font-size:18px;max-width:56ch}
+.spec{position:relative;padding:34px 0 0 40px}
+.spec .card4{aspect-ratio:85/55;border:3px dashed var(--or);border-radius:20px;background:#fff6f2;display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:8px;padding:22px}
+.spec .card4 span{background:#fff;border:2px solid #222;border-radius:999px;padding:7px 14px;font-weight:700;font-size:14px;display:flex;gap:6px;align-items:center;opacity:0;transform:scale(.6);transition:opacity .4s,transform .5s cubic-bezier(.3,1.6,.5,1)}
+.spec.go .card4 span{opacity:1;transform:none}
+.spec .card4 span i{color:var(--or);font-size:18px}
+.spec .dw,.spec .dh{position:absolute;font-weight:700;font-size:13px;color:var(--gy);display:flex;align-items:center;gap:8px}
+.spec .dw{left:40px;right:0;top:4px;justify-content:center}
+.spec .dw::before,.spec .dw::after{content:"";flex:1;height:2px;background:var(--gy)}
+.spec .dh{left:0;top:34px;bottom:0;flex-direction:column;justify-content:center;writing-mode:vertical-rl;transform:rotate(180deg)}
+.spec .dh::before,.spec .dh::after{content:"";flex:1;width:2px;background:var(--gy)}
+.rl2{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:40px}
+.rl2 div{border-top:3px solid #222;padding-top:12px}
+.rl2 h3{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--or);margin:0 0 6px}
+.rl2 p{margin:0;font-size:15px}
+@media(max-width:860px){.bg2{grid-template-columns:1fr}.rl2{grid-template-columns:1fr}}
+/* result */
+.res{background:#222;color:#fff;padding:120px 0;position:relative;overflow:hidden}
+.res h2{color:#fff;font-size:clamp(46px,7vw,104px)}
+.res h2 span{color:var(--pe)}
+.res p{font-size:19px;max-width:52ch;opacity:.85}
+.stamp2{position:absolute;right:0;top:62%;width:min(22vw,240px);aspect-ratio:1;border-radius:50%;border:6px solid var(--or);color:var(--or);display:grid;place-items:center;text-align:center;font-family:Rockwell,"Arvo",serif;font-weight:700;transform:translateY(-50%) rotate(-14deg) scale(2.2);opacity:0;transition:transform .5s cubic-bezier(.3,1.6,.5,1),opacity .2s}
+.stamp2.on{transform:translateY(-50%) rotate(-14deg) scale(1);opacity:1}
+.stamp2::before{content:"";position:absolute;inset:10px;border-radius:50%;border:2px dashed var(--or)}
+.stamp2 b{font-size:clamp(22px,3vw,34px);letter-spacing:.08em;display:block}
+.stamp2 span{font-size:clamp(14px,1.6vw,18px);display:block;margin-top:6px}
+@media(max-width:860px){.stamp2{position:relative;right:auto;top:auto;transform:rotate(-14deg) scale(2);margin:30px 0 0 auto;width:200px}.stamp2.on{transform:rotate(-14deg)}}
+/* concept 1 */
+.g2c{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.g2c img{width:100%;height:100%;object-fit:cover;border-radius:18px;display:block;transition:transform .5s}
+.g2c img:hover{transform:scale(1.02) rotate(-.5deg)}
+.kit2{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:14px}
+.kit2>div{border:2px solid #eee;border-radius:18px;padding:22px;display:flex;flex-direction:column;justify-content:center;gap:10px;background:#fff}
+.kit2 img{width:100%;max-width:240px}
+.swc{display:flex;gap:10px;align-items:center}
+.swc i{width:46px;height:46px;border-radius:12px}
+.swc b{font-family:ui-monospace,monospace}
+.kit2 small{font-size:13px;opacity:.6}
+.rk{font-family:Rockwell,"Arvo",serif;font-weight:700;font-size:44px;line-height:1}
+@media(max-width:760px){.g2c,.kit2{grid-template-columns:1fr}}
+/* year dial */
+.yd{background:color-mix(in srgb,var(--c) 10%,#fff);transition:background .6s}
+.dial{position:relative;display:grid;grid-template-columns:repeat(4,1fr);margin:10px 0 40px}
+.dial::before{content:"";position:absolute;left:12.5%;right:12.5%;top:27px;height:4px;background:#ddd;border-radius:4px}
+.dial .pr{position:absolute;left:12.5%;top:27px;height:4px;border-radius:4px;background:var(--c);width:calc(var(--k,0) * 25%);transition:width .6s cubic-bezier(.3,1,.4,1),background .6s}
+.dial button{position:relative;border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;font:700 15px Inter,sans-serif;color:#222;padding:0}
+.dial button .dot{width:58px;height:58px;border-radius:50%;background:#fff;border:4px solid #ddd;display:grid;place-items:center;font-size:24px;transition:all .4s;color:#999}
+.dial button[aria-selected="true"] .dot{background:var(--c);border-color:var(--c);color:#fff;transform:scale(1.15)}
+.dial button small{font-weight:500;opacity:.65;font-size:13px}
+.yg{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(20px,4vw,50px);align-items:center}
+.ypic{position:relative;aspect-ratio:1400/974;border-radius:22px;overflow:hidden;background:#eee}
+.ypic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.05) rotate(1deg);transition:opacity .6s,transform .8s}
+.ypic img.on{opacity:1;transform:none}
+.yi .yr{font-family:Rockwell,"Arvo",serif;font-weight:700;font-size:clamp(54px,6vw,86px);line-height:.9;color:var(--c);transition:color .6s;letter-spacing:-.03em}
+.yi h3{font-size:24px;margin:12px 0 8px}
+.yi p{margin:0 0 18px;font-size:16px}
+.yi .lgb{background:#fff;border-radius:16px;padding:16px;margin-bottom:12px}
+.yi .lgb img{width:100%;max-width:220px;display:block}
+.yi .sws{display:flex;gap:14px;flex-wrap:wrap}
+@media(max-width:860px){.yg{grid-template-columns:1fr}.dial button{font-size:12px}.dial button .dot{width:46px;height:46px;font-size:20px}.dial::before,.dial .pr{top:21px}}
+.nextp{display:block;background:var(--or);color:#fff;text-decoration:none;padding:70px 0}
+.nextp small{display:block;font-size:14px;opacity:.85;margin-bottom:18px}
+.nextp .big{font-family:Rockwell,"Arvo",serif;font-weight:700;font-size:clamp(46px,9vw,140px);letter-spacing:-.03em;line-height:1;display:flex;align-items:center;gap:20px}
+.nextp .big i{font-size:.6em;transition:transform .3s}.nextp:hover .big i{transform:translateX(16px)}
+</style>
+
+<section class="cdh"><div class="in">
+<div>
+<div class="crumb"><a href="index.html#projects">projects</a> / 04</div>
+<img class="lg" src="assets/logo_cdcfe.png" alt="CDCFE, Coláiste Dhúlaigh College of Further Education">
+<h1>a student card that <span>changes every year.</span></h1>
+<div class="meta"><span>student ID card</span><span>design system</span><span>2023–2027</span></div>
+</div>
+<div class="tilt" id="tilt"><div class="card3"><img src="assets/cdcfe/hero.jpg" alt="The CDCFE student ID card on a lanyard with a metal clip"><div class="gl"></div></div></div>
+</div></section>
+
+<section class="csec"><div class="in">
+<div class="bg2">
+<div>
+<div class="ey2">the brief</div>
+<h2>design the college's student ID.</h2>
+<p>During a Graphic Design course at Coláiste Dhúlaigh College of Further Education (CDCFE), the class was asked to design the college's student ID card.</p>
+<p>The first concept stayed close to CDCFE's existing branding. Then a second idea came to life: a card that changes colour every academic year, following the element and animal of the Chinese zodiac.</p>
+</div>
+<div class="spec" id="spec"><div class="dw">85 mm</div><div class="dh">55 mm</div>
+<div class="card4"><span><i class="ti ti-rectangle"></i>landscape</span><span><i class="ti ti-ruler-2"></i>85 × 55 mm</span><span><i class="ti ti-link"></i>link to the website</span><span><i class="ti ti-palette"></i>keep existing branding</span><span><i class="ti ti-sparkles"></i>clean, modern design</span></div></div>
+</div>
+<div class="rl2">
+<div><h3>main work</h3><p>ID card design · yearly design system</p></div>
+<div><h3>secondary</h3><p>colour palettes · logo colourways · typography</p></div>
+<div><h3>bits</h3><p>mockups · presentation</p></div>
+</div>
+</div></section>
+
+<section class="res"><div class="in" style="position:relative">
+<div class="ey2" style="color:var(--pe)">the result</div>
+<h2>picked by the panel.<br><span>used for real.</span></h2>
+<p>The review panel selected the designs for the 2023–2024 and 2024–2025 academic years, with the option to keep using the system in the years after.</p>
+<div class="stamp2" id="stamp2" aria-hidden="true"><div><b>SELECTED</b><span>23/24 · 24/25</span></div></div>
+</div></section>
+
+<section class="csec"><div class="in">
+<div class="chd"><div><div class="ey2"><b>01</b> concept one</div><h2>branding colour.</h2></div><p>The first concept used CDCFE's own orange to build a clean, modern layout with a strong identity. This is the card used in 2023–2024.</p></div>
+<div class="g2c"><img src="assets/cdcfe/pair2324.jpg" alt="Front and back of the orange 2023–2024 ID card" loading="lazy"><img src="assets/cdcfe/orange.jpg" alt="Stack of orange ID cards" loading="lazy"></div>
+<div class="kit2">
+<div><img src="assets/cdcfe/logo_orange.jpg" alt="CDCFE logo in orange" loading="lazy"></div>
+<div><div class="swc"><i style="background:#f39c7a"></i><b>#f39c7a</b></div><div class="swc"><i style="background:#ec572e"></i><b>#ec572e</b></div></div>
+<div><small>typeface</small><div class="rk">Rockwell</div><small>bold and regular</small></div>
+</div>
+</div></section>
+
+<section class="csec yd" id="zod"><div class="in">
+<div class="chd"><div><div class="ey2"><b>02</b> concept two</div><h2>a colour for every year.</h2></div><p>The second concept turns the card into a system. Each academic year takes its colour from that year's Chinese zodiac element and animal, and the CDCFE logo changes with it. Turn the dial.</p></div>
+<div class="dial" role="tablist" aria-label="Academic year" id="dial"><div class="pr"></div></div>
+<div class="yg">
+<div class="ypic" id="ypic"></div>
+<div class="yi"><div class="yr" id="zy"></div><h3 id="zt"></h3><p id="zd"></p><div class="lgb"><img id="zl" alt=""></div><div class="sws" id="zs"></div></div>
+</div>
+</div></section>
+
+<a class="nextp" href="buomo.html"><div class="in"><small>next project</small><div class="big">buomo <i class="ti ti-arrow-right"></i></div></div></a>
+
+</main>
+<footer><div class="in">
+<div class="fgr">
+<div>
+<h2>get the prokachka newsletter</h2>
+<form id="nl" novalidate>
+<div class="row"><input type="email" id="em" placeholder="name@company.com" aria-label="Email address"><button>subscribe</button></div>
+<label class="c"><input type="checkbox" id="ok"> I agree to receive marketing emails from Kachka and accept the privacy policy. I can unsubscribe at any time.</label>
+<div id="msg" role="status"></div>
+</form>
+</div>
+<div><h3>contact</h3><ul><li>email</li><li>WhatsApp</li><li>Dublin, Ireland</li><li><a href="contact.html">contact page</a></li><li><a href="consultation.html">free consultation</a></li></ul></div>
+<div><h3>legal</h3><ul><li><a href="#">privacy policy</a></li><li><a href="#">terms and conditions</a></li><li><a href="#">cookie policy</a></li><li><a href="#">accessibility statement</a></li><li><a href="#">cookie settings</a></li></ul></div>
+<div><h3>follow</h3><div class="soc"><a href="#" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a><a href="#" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a><a href="#" aria-label="TikTok"><i class="ti ti-brand-tiktok"></i></a><a href="#" aria-label="Pinterest"><i class="ti ti-brand-pinterest"></i></a></div></div>
+</div>
+<div class="bot"><span>© 2026 Kachka. All rights reserved.</span><span>EN · UA · RU</span></div>
+</div></footer>
+<script>
+{
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches,$=i=>document.getElementById(i);
+const io=(el,fn,t=.3)=>new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){fn();o.disconnect()}},{threshold:t}).observe(el);
+/* tilt */
+const tl=$('tilt'),cd=tl.querySelector('.card3');
+if(!RM&&matchMedia('(hover:hover)').matches){tl.addEventListener('mousemove',e=>{const r=tl.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;cd.style.setProperty('--ry',(x-.5)*24+'deg');cd.style.setProperty('--rx',(.5-y)*18+'deg');cd.style.setProperty('--gx',x*100+'%');cd.style.setProperty('--gy',y*100+'%')});tl.addEventListener('mouseleave',()=>{cd.style.removeProperty('--ry');cd.style.removeProperty('--rx')})}
+io($('spec'),()=>{const s=$('spec');s.classList.add('go');s.querySelectorAll('span').forEach((x,i)=>x.style.transitionDelay=i*120+'ms')},.4);
+io($('stamp2'),()=>setTimeout(()=>$('stamp2').classList.add('on'),RM?0:300),.5);
+/* year dial */
+const Y=[
+{id:'orange',yr:'2023–2024',t:'CDCFE orange',c:'#EC572E',c2:'#F39C7A',img:'orange',lg:'orange',ic:'ti-school',d:"The college's own orange: the first card, used in 2023–2024."},
+{id:'dragon',yr:'2024–2025',t:'Year of the Wood Dragon',c:'#00ac7b',c2:'#009c54',img:'green',lg:'green',ic:'ti-leaf',d:'A green palette inspired by the Wood Dragon, symbolising growth, creativity and renewal. Bold energy with a fresh, vibrant tone.'},
+{id:'snake',yr:'2025–2026',t:'Year of the Water Snake',c:'#629fd6',c2:'#559fd6',img:'blue',lg:'blue',ic:'ti-droplet',d:'A blue theme drawn from the Water Snake: wisdom, adaptability and calm. A sleek, cool design with a refined rhythm.'},
+{id:'horse',yr:'2026–2027',t:'Year of the Fire Horse',c:'#d41539',c2:'#d41b20',img:'red',lg:'red',ic:'ti-flame',d:'A red palette for the dynamic Fire Horse, known for passion, independence and forward momentum.'}];
+const dial=$('dial'),pic=$('ypic'),z=$('zod');
+pic.innerHTML=Y.map(y=>`<img data-id="${y.id}" src="assets/cdcfe/${y.img}.jpg" alt="${y.t} ID card mockup" loading="lazy">`).join('');
+dial.insertAdjacentHTML('beforeend',Y.map((y,i)=>`<button role="tab" aria-selected="false" data-i="${i}"><span class="dot"><i class="ti ${y.ic}"></i></span>${y.yr}<small>${y.t.replace('Year of the ','')}</small></button>`).join(''));
+const bs=[...dial.querySelectorAll('button')];let cur=0;
+const show=i=>{cur=i;const y=Y[i];z.style.setProperty('--c',y.c);dial.style.setProperty('--k',i);
+bs.forEach((b,j)=>{b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1});
+pic.querySelectorAll('img').forEach(im=>im.classList.toggle('on',im.dataset.id===y.id));
+$('zy').textContent=y.yr;$('zt').textContent=y.t;$('zd').textContent=y.d;
+const l=$('zl');l.src='assets/cdcfe/logo_'+y.lg+'.jpg';l.alt='CDCFE logo in the '+y.t+' colour';
+$('zs').innerHTML=[y.c,y.c2].map(c=>`<div class="swc"><i style="background:${c}"></i><b>${c}</b></div>`).join('')};
+let tm=null,user=false;const stop=()=>{user=true;clearInterval(tm);tm=null};
+bs.forEach((b,i)=>{b.addEventListener('click',()=>{show(i);stop()});b.addEventListener('keydown',e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){const n=(cur+d+4)%4;show(n);bs[n].focus();stop()}})});
+show(0);
+if(!RM)new IntersectionObserver(es=>{if(es[0].isIntersecting){if(!user&&!tm)tm=setInterval(()=>show((cur+1)%4),3200)}else{clearInterval(tm);tm=null}},{threshold:.4}).observe(z);
+}
+</script>
+
+<script src="site.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Melissa Hayward Academy project</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<nav><div class="in">
+<a class="logo" href="index.html#top"><img src="assets/duck.png" alt="">KACHKA</a>
+<div class="links"><a href="index.html#about">about</a><a href="index.html#services">services</a><a class="on" href="index.html#projects">projects</a><a href="contact.html">contact</a></div>
+<div class="right">
+<div class="lang" role="group" aria-label="Language"><button class="on">EN</button><button>UA</button><button>RU</button></div>
+<a class="btn f nb" href="consultation.html">free consultation</a>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i class="ti ti-menu-2"></i></button>
+</div>
+</div>
+<div class="mm" id="mm"><a href="index.html#about">about</a><a href="index.html#services">services</a><a href="index.html#projects">projects</a><a href="contact.html">contact</a><a class="btn f" href="consultation.html">book a free consultation <i class="ti ti-arrow-right"></i></a><div class="lang" style="padding:0 clamp(16px,4vw,48px) 22px;display:flex" role="group" aria-label="Language"><button class="on">EN</button><button>UA</button><button>RU</button></div></div>
+</nav>
+<main class="mh">
+<style>
+:root{--pk:#FDE8EA;--cr:#F6E9DB;--rd:#D70000;--og:#EF6B00;--ink:#2A1A1C}
+main.mh{background:var(--cr);color:var(--ink)}
+.mh .serif{font-family:"Cormorant Garamond",Georgia,serif}
+.mh h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(40px,5.6vw,78px);letter-spacing:-.01em;line-height:.98;margin:0 0 16px}
+.mh h2 em{color:var(--rd)}
+.ey3{display:inline-flex;gap:10px;align-items:center;font-weight:700;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--og);margin-bottom:14px}
+.ey3 b{background:var(--rd);color:#fff;border-radius:999px;padding:3px 10px;letter-spacing:.05em}
+.msec{padding:100px 0}
+.msec.p{background:var(--pk)}.msec.w{background:#fff}.msec.d{background:var(--ink);color:var(--pk)}
+.msec.d h2{color:#fff}
+.mhd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:end;margin-bottom:36px}
+.mhd p{font-size:17px;margin:0;max-width:56ch}
+@media(max-width:820px){.mhd{grid-template-columns:1fr}}
+/* hero */
+.mhh{background:var(--pk);position:relative;overflow:hidden}
+.mhh .hair{position:absolute;inset:0;pointer-events:none;opacity:.9}
+.mhh .hair path{fill:none;stroke-linecap:round;animation:sway 7s ease-in-out infinite;transform-origin:50% 0}
+.mhh .hair path:nth-child(2n){animation-duration:9s;animation-delay:-2s}
+.mhh .hair path:nth-child(3n){animation-duration:11s;animation-delay:-4s}
+@keyframes sway{50%{transform:skewX(4deg) translateX(10px)}}
+.mhh .in{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:center;min-height:min(88vh,780px);padding-top:40px;padding-bottom:40px}
+.crumb{font-size:14px;margin-bottom:26px;opacity:.7}.crumb a{color:inherit;text-decoration:none;border-bottom:1px solid}
+.old{font-weight:900;font-size:clamp(28px,4vw,46px);letter-spacing:.04em;color:#9b8783;position:relative;display:inline-block}
+.old::after{content:"";position:absolute;left:-4%;top:52%;height:6px;background:var(--rd);border-radius:6px;width:0;transition:width .7s cubic-bezier(.6,0,.3,1) .4s}
+.mhh.go .old::after{width:108%}
+.mhh h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(52px,7.4vw,112px);line-height:.92;letter-spacing:-.01em;margin:16px 0 0;min-height:2.8em}
+.mhh h1 .cur{display:inline-block;width:.06em;height:.8em;background:var(--rd);vertical-align:-.05em;margin-left:4px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.mhh .sub{font-size:18px;max-width:46ch;margin:18px 0 0}
+.mhh .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.mhh .meta span{background:#fff;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;color:var(--rd)}
+.mhh figure{margin:0;border-radius:240px 240px 24px 24px;overflow:hidden;box-shadow:0 40px 70px -30px #7a2a2a66;justify-self:center;width:min(100%,460px);aspect-ratio:4/5}
+.mhh figure img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:860px){.mhh .in{grid-template-columns:1fr}.mhh h1{min-height:0}}
+/* brief */
+.br3{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,80px)}
+.br3 p{font-size:18px;max-width:58ch}
+.usp2{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
+.usp2 div{background:#fff;border-radius:22px;padding:22px 14px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;transition:transform .3s}
+.usp2 div:hover{transform:translateY(-6px) rotate(-1deg)}
+.usp2 b{display:block;font-family:"Cormorant Garamond",serif;font-size:clamp(28px,2.7vw,40px);line-height:1;color:var(--rd)}
+.usp2 span{font-size:14px}
+.rl3{background:#fff;border-radius:22px;padding:24px;align-self:start}
+.rl3 h3{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--og);margin:18px 0 8px}.rl3 h3:first-child{margin-top:0}
+.tl{display:flex;flex-wrap:wrap;gap:6px}.tl span{background:var(--pk);border-radius:999px;padding:5px 12px;font-size:14px}
+.tl.k span{background:var(--rd);color:#fff}
+@media(max-width:860px){.br3{grid-template-columns:1fr}.usp2{grid-template-columns:1fr}}
+/* slider */
+.ba{position:relative;border-radius:22px;overflow:hidden;background:#fff;user-select:none;touch-action:pan-y;box-shadow:0 30px 60px -30px #7a2a2a55}
+.ba .l{position:absolute;inset:0}
+.ba .l img{position:absolute;top:var(--p,0);left:var(--p,0);width:calc(100% - 2*var(--p,0px));height:calc(100% - 2*var(--p,0px));object-fit:contain;display:block}
+.ba .b{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+.ba .hd2{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;margin-left:-1.5px;background:var(--rd);pointer-events:none}
+.ba .hd2::after{content:"\2194";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:var(--rd);color:#fff;display:grid;place-items:center;font-weight:900;font-size:20px;box-shadow:0 8px 20px #0003}
+.ba .tg{position:absolute;top:14px;font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;border-radius:999px;padding:5px 12px}
+.ba .tg.l1{left:14px;background:#9b8783;color:#fff}.ba .tg.r1{right:14px;background:var(--rd);color:#fff}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba input:focus-visible~.hd2::after{outline:3px solid var(--ink);outline-offset:3px}
+.strands{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px;height:220px;align-items:end}
+.strands div{border-radius:120px 120px 18px 18px;display:flex;flex-direction:column;justify-content:flex-end;padding:16px;font-family:ui-monospace,monospace;font-size:13px;height:40%;transition:height 1s cubic-bezier(.3,1.4,.5,1);cursor:default;transform-origin:50% 100%}
+.strands.go div:nth-child(1){height:70%}.strands.go div:nth-child(2){height:85%;transition-delay:.12s}.strands.go div:nth-child(3){height:100%;transition-delay:.24s}.strands.go div:nth-child(4){height:90%;transition-delay:.36s}
+.strands div:hover{animation:sw2 .8s ease-in-out}
+@keyframes sw2{30%{transform:rotate(-3deg)}70%{transform:rotate(2deg)}}
+.strands b{font-family:Inter,sans-serif;font-size:15px;display:block}
+/* brand in use */
+.duo2{display:grid;grid-template-columns:1.3fr 1fr;gap:14px}
+.duo2 img{width:100%;height:100%;object-fit:cover;border-radius:22px;display:block;transition:transform .5s}
+.duo2 img:hover{transform:scale(1.02)}
+@media(max-width:760px){.duo2{grid-template-columns:1fr}}
+/* social */
+.plat{display:inline-flex;background:#ffffff14;border-radius:999px;padding:4px;margin-bottom:20px}
+.plat button{border:0;background:none;color:var(--pk);font:700 15px Inter,sans-serif;padding:10px 18px;border-radius:999px;cursor:pointer;display:flex;gap:8px;align-items:center;min-height:44px}
+.plat button i{font-size:20px}
+.plat button[aria-selected="true"]{background:var(--pk);color:var(--ink)}
+.sgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.stat{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+.stat div{background:#ffffff10;border:1px solid #ffffff22;border-radius:20px;padding:22px}
+.stat b{display:block;font-family:"Cormorant Garamond",serif;font-size:58px;line-height:1;color:#fff}
+.stat small{font-size:14px;opacity:.8}
+.pane2{display:none}.pane2.on{display:block;animation:fu .45s}
+@keyframes fu{from{opacity:0;transform:translateY(10px)}}
+.pane2 ul{list-style:none;padding:0;margin:0}
+.pane2 li{padding:10px 0;border-bottom:1px solid #ffffff22;display:flex;gap:10px;align-items:center}
+.pane2 li i{color:var(--og)}
+.sgrid img{width:100%;border-radius:22px;display:block}
+@media(max-width:860px){.sgrid{grid-template-columns:1fr}}
+/* ads */
+.ph3{display:flex;justify-content:center;gap:clamp(20px,5vw,70px);flex-wrap:wrap}
+.ph3 .phn{width:min(44vw,270px);border-radius:38px;border:10px solid var(--ink);overflow:hidden;box-shadow:0 30px 60px -20px #7a2a2a77;animation:bob 5s ease-in-out infinite}
+.ph3 .phn:nth-child(2){animation-delay:-2.5s;margin-top:50px}
+.ph3 img{width:100%;display:block}
+@keyframes bob{50%{transform:translateY(-12px) rotate(1deg)}}
+/* email */
+.em2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.mail2{height:560px;overflow-y:auto;border-radius:22px;background:#fff;box-shadow:0 30px 60px -30px #7a2a2a55}
+.mail2 .mb{background:var(--pk);padding:12px 16px;font-size:13px;position:sticky;top:0;border-bottom:1px solid #f3cdd2}
+.mail2 img{width:100%;max-width:582px;display:block;margin:0 auto}
+.ck2{list-style:none;padding:0;margin:0}
+.ck2 li{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid #e9d5c6;font-size:17px}
+.ck2 li i{width:32px;height:32px;border-radius:50%;border:2px solid var(--rd);color:transparent;display:grid;place-items:center;flex:none;transition:all .4s}
+.ck2 li.ok i{background:var(--rd);color:#fff}
+@media(max-width:820px){.em2{grid-template-columns:1fr}.mail2{height:460px}}
+.cr2{padding:50px 0;font-size:16px}
+.nextp{display:block;background:var(--rd);color:#fff;text-decoration:none;padding:70px 0}
+.nextp small{font-size:14px;opacity:.85}
+.nextp .big{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(50px,9vw,140px);line-height:1;display:flex;align-items:center;gap:20px}
+.nextp .big i{font-size:.5em;transition:transform .3s}.nextp:hover .big i{transform:translateX(16px)}
+@media (prefers-reduced-motion:reduce){.mhh .hair path,.ph3 .phn,.mhh h1 .cur{animation:none}}
+</style>
+
+<section class="mhh" id="mhh">
+<svg class="hair" viewBox="0 0 1400 800" preserveAspectRatio="none" aria-hidden="true">
+<path d="M1100 -20 C 1000 200, 1180 400, 1060 820" stroke="#EF6B00" stroke-width="60" opacity=".22"/>
+<path d="M1180 -20 C 1080 220, 1260 420, 1140 820" stroke="#EF6B00" stroke-width="34" opacity=".3"/>
+<path d="M1260 -20 C 1160 240, 1340 440, 1220 820" stroke="#D70000" stroke-width="20" opacity=".25"/>
+<path d="M60 -20 C 160 260, -20 480, 120 820" stroke="#EF6B00" stroke-width="40" opacity=".14"/>
+<path d="M1330 -20 C 1240 260, 1400 460, 1300 820" stroke="#2A1A1C" stroke-width="26" opacity=".12"/>
+</svg>
+<div class="in">
+<div>
+<div class="crumb"><a href="index.html#projects">projects</a> / 07</div>
+<span class="old">H.E.T.I</span>
+<h1><span id="nm" aria-label="Melissa Hayward Academy."></span><span class="cur" aria-hidden="true"></span></h1>
+<p class="sub">A rebrand and marketing plan for an award-winning hair extension trainer, moving from "Hair Extension Training Ireland" to a name and face of her own.</p>
+<div class="meta"><span>rebrand</span><span>logo</span><span>website redesign</span><span>social media</span><span>Instagram ads and email</span></div>
+</div>
+<figure><img src="assets/mha/signbag.jpg" alt="The new Melissa Hayward Academy logo on a shop sign and a paper bag" style="object-position:100% 50%"></figure>
+</div></section>
+
+<section class="msec"><div class="in">
+<div class="br3">
+<div>
+<div class="ey3">the brief</div>
+<h2>a name and a face <em>of her own.</em></h2>
+<p>Melissa teaches hair extensions with over 20 years in the industry, in person and online. Her business was launching new online training and an app, and moving from "Hair Extension Training Ireland" to "Melissa Hayward Academy", with teasers leading up to the launch.</p>
+<p>The brand needed to feel like her: approachable, encouraging and accomplished. A place students feel welcome, supported and inspired.</p>
+<div class="usp2"><div><b>20+ years</b><span>in hair extensions</span></div><div><b>accredited</b><span>industry-recognised qualifications</span></div><div><b>flexible</b><span>in person, hybrid or fully online</span></div></div>
+</div>
+<aside class="rl3">
+<h3>main work</h3><div class="tl k"><span>logo redesign</span><span>brand identity</span><span>social media strategy</span></div>
+<h3>secondary</h3><div class="tl"><span>website redesign</span><span>Instagram ads</span><span>email marketing</span></div>
+<h3>bits</h3><div class="tl"><span>audience research</span><span>posting times</span><span>poster</span></div>
+</aside>
+</div>
+</div></section>
+
+<section class="msec w" id="logo"><div class="in">
+<div class="mhd"><div><div class="ey3"><b>01</b> logo</div><h2>from initials <em>to her.</em></h2></div><p>The old H.E.T.I mark was a grey box of initials. The new logo is drawn from Melissa herself: the orange hair with a black split fringe and red lips, so the brand is instantly hers. Drag to compare.</p></div>
+<div class="ba" id="ba1" style="aspect-ratio:16/8">
+<div class="l" style="background:#fff;--p:6%"><img src="assets/mha/logo_after.jpg" alt="New Melissa Hayward Academy logo"></div>
+<div class="l b" style="background:#9b8783;--p:12%"><img src="assets/mha/logo_before.jpg" alt="Old H.E.T.I logo"></div>
+<span class="tg l1">before</span><span class="tg r1">after</span>
+<input type="range" min="0" max="100" value="50" aria-label="Compare old and new logo">
+<div class="hd2"></div>
+</div>
+<div class="strands" id="strands">
+<div style="background:#fde8ea"><b>blush</b>#fde8ea</div><div style="background:#f6e9db"><b>cream</b>#f6e9db</div><div style="background:#d70000;color:#fff"><b>lip red</b>#d70000</div><div style="background:#ef6b00;color:#fff"><b>hair orange</b>#ef6b00</div>
+</div>
+</div></section>
+
+<section class="msec p" id="brand"><div class="in">
+<div class="mhd"><div><div class="ey3"><b>02</b> brand in use</div><h2>soft pink, <em>bold accents.</em></h2></div><p>A soft pink and cream base with orange and red accents taken from Melissa's own look, carried onto signage, bags and print.</p></div>
+<div class="duo2"><img style="object-fit:contain;background:#f8f2f5" src="assets/mha/palette.jpg" alt="Colour palette, first idea and reference photo of Melissa" loading="lazy"><img src="assets/mha/poster.jpg" alt="Poster with the new logo and a model" loading="lazy"></div>
+</div></section>
+
+<section class="msec w" id="web"><div class="in">
+<div class="mhd"><div><div class="ey3"><b>03</b> website</div><h2>dark grey <em>to pink.</em></h2></div><p>From a dark grey H.E.T.I site to a bright, pink homepage that leads with "Become a Certified Hair Extensions Master" and makes the courses easy to find. Drag to compare.</p></div>
+<div class="ba" id="ba2" style="aspect-ratio:2400/756">
+<div class="l"><img src="assets/mha/web_12.jpg" alt="New website on two laptops"></div>
+<div class="l b" style="background:#fff"><img src="assets/mha/web_11.jpg" alt="Old website on two laptops"></div>
+<span class="tg l1">before</span><span class="tg r1">after</span>
+<input type="range" min="0" max="100" value="50" aria-label="Compare old and new website">
+<div class="hd2"></div>
+</div>
+</div></section>
+
+<section class="msec d" id="social"><div class="in">
+<div class="mhd"><div><div class="ey3"><b>04</b> social media</div><h2>planned pillars, <em style="color:var(--og)">not one-offs.</em></h2></div><p>From a feed of mixed one-off photos to planned content pillars: FAQs, myths, aftercare, before and afters, student stories and online-course promotion, all in the new brand style. Audience data came from Metricool.</p></div>
+<div class="sgrid">
+<div>
+<div class="plat" role="tablist" aria-label="Platform"><button role="tab" aria-selected="true" data-p="0"><i class="ti ti-brand-instagram"></i>Instagram</button><button role="tab" aria-selected="false" tabindex="-1" data-p="1"><i class="ti ti-brand-tiktok"></i>TikTok</button></div>
+<div class="pane2 on" role="tabpanel"><div class="stat"><div><b>25–34</b><small>core audience, mostly women</small></div><div><b>86%</b><small>in Ireland</small></div></div><ul><li><i class="ti ti-sparkles"></i>Portfolio and before-and-afters</li><li><i class="ti ti-sparkles"></i>Student success stories</li><li><i class="ti ti-sparkles"></i>Trends and care tips in carousels</li></ul></div>
+<div class="pane2" role="tabpanel"><div class="stat"><div><b>17–26</b><small>younger reach</small></div><div><b>87%</b><small>in Ireland</small></div></div><ul><li><i class="ti ti-sparkles"></i>Bite-sized tutorials</li><li><i class="ti ti-sparkles"></i>Trending sounds and challenges</li><li><i class="ti ti-sparkles"></i>Behind the scenes and Q&amp;As</li></ul></div>
+</div>
+<img src="assets/mha/social_ba.jpg" alt="Instagram feed before and after the redesign" loading="lazy">
+</div>
+</div></section>
+
+<section class="msec p" id="ads"><div class="in">
+<div class="mhd"><div><div class="ey3"><b>05</b> ads</div><h2>one action: <em>enroll now.</em></h2></div><p>Instagram story ads in the new palette that push one action: "enroll now".</p></div>
+<div class="ph3"><div class="phn"><img src="assets/mha/story1.jpg" alt="Instagram story ad with a laptop showing the website" loading="lazy"></div><div class="phn"><img src="assets/mha/story2.jpg" alt="Instagram story ad with a photo of Melissa training" loading="lazy"></div></div>
+</div></section>
+
+<section class="msec" id="email"><div class="in">
+<div class="mhd"><div><div class="ey3"><b>06</b> email</div><h2>the launch <em>email.</em></h2></div><p>A launch email for the new courses: one clear message, both ways to train, social proof from Instagram, and links back to every channel. Scroll inside the email to read it.</p></div>
+<div class="em2">
+<div class="mail2" tabindex="0" aria-label="Email preview, scrollable"><div class="mb"><b>inbox</b> · Melissa Hayward Academy launch email</div><img src="assets/mha/email.jpg" alt="The full email: Grow Your Career with Our Hair Extension Training, with in-person and online course blocks and an Instagram post" loading="lazy"></div>
+<ul class="ck2" id="ck"><li><i class="ti ti-check"></i>engaging subject line</li><li><i class="ti ti-check"></i>clear call to action</li><li><i class="ti ti-check"></i>personalised branding</li><li><i class="ti ti-check"></i>course promotion</li><li><i class="ti ti-check"></i>social proof and engagement</li><li><i class="ti ti-check"></i>links to social media and website</li><li><i class="ti ti-check"></i>hashtags and community building</li><li><i class="ti ti-check"></i>opt-out option</li></ul>
+</div>
+</div></section>
+
+<section class="cr2"><div class="in"><p>A marketing plan created together with Yuliia K.</p></div></section>
+<a class="nextp" href="sknn.html"><div class="in"><small>next project</small><div class="big">sknn. <i class="ti ti-arrow-right"></i></div></div></a>
+
+</main>
+<footer><div class="in">
+<div class="fgr">
+<div>
+<h2>get the prokachka newsletter</h2>
+<form id="nl" novalidate>
+<div class="row"><input type="email" id="em" placeholder="name@company.com" aria-label="Email address"><button>subscribe</button></div>
+<label class="c"><input type="checkbox" id="ok"> I agree to receive marketing emails from Kachka and accept the privacy policy. I can unsubscribe at any time.</label>
+<div id="msg" role="status"></div>
+</form>
+</div>
+<div><h3>contact</h3><ul><li>email</li><li>WhatsApp</li><li>Dublin, Ireland</li><li><a href="contact.html">contact page</a></li><li><a href="consultation.html">free consultation</a></li></ul></div>
+<div><h3>legal</h3><ul><li><a href="#">privacy policy</a></li><li><a href="#">terms and conditions</a></li><li><a href="#">cookie policy</a></li><li><a href="#">accessibility statement</a></li><li><a href="#">cookie settings</a></li></ul></div>
+<div><h3>follow</h3><div class="soc"><a href="#" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a><a href="#" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a><a href="#" aria-label="TikTok"><i class="ti ti-brand-tiktok"></i></a><a href="#" aria-label="Pinterest"><i class="ti ti-brand-pinterest"></i></a></div></div>
+</div>
+<div class="bot"><span>© 2026 Kachka. All rights reserved.</span><span>EN · UA · RU</span></div>
+</div></footer>
+<script>
+{
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches,$=i=>document.getElementById(i);
+const io=(el,fn,t=.3)=>new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){fn();o.disconnect()}},{threshold:t}).observe(el);
+/* name typing */
+const nm=$('nm'),T='Melissa Hayward Academy.';$('mhh').classList.add('go');
+if(RM)nm.textContent=T;else{let i=0;setTimeout(()=>{const t=setInterval(()=>{nm.textContent=T.slice(0,++i);if(i>=T.length)clearInterval(t)},70)},1200)}
+/* sliders */
+document.querySelectorAll('.ba').forEach(ba=>{const r=ba.querySelector('input');const set=v=>ba.style.setProperty('--x',v+'%');r.addEventListener('input',()=>set(r.value));set(r.value);
+if(!RM){let done=false;const o=new IntersectionObserver(es=>{if(!es[0].isIntersecting||done)return;done=true;o.disconnect();let t=0;const s=setInterval(()=>{t+=1;const v=50+Math.sin(t/12)*30;if(t>75||r.dataset.touched){clearInterval(s);if(!r.dataset.touched){r.value=50;set(50)}return}r.value=v;set(v)},16)},{threshold:.5});o.observe(ba);r.addEventListener('pointerdown',()=>r.dataset.touched=1);r.addEventListener('keydown',()=>r.dataset.touched=1)}});
+io($('strands'),()=>$('strands').classList.add('go'),.4);
+/* platform tabs */
+const tb=[...document.querySelectorAll('.plat button')],pn=[...document.querySelectorAll('.pane2')];
+const sel=i=>{tb.forEach((x,j)=>{x.setAttribute('aria-selected',j===i);x.tabIndex=j===i?0:-1});pn.forEach((p,j)=>p.classList.toggle('on',j===i))};
+tb.forEach((t,i)=>{t.addEventListener('click',()=>sel(i));t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=1-i;sel(n);tb[n].focus()}})});
+/* checklist */
+const li=[...document.querySelectorAll('#ck li')];io($('ck'),()=>li.forEach((l,i)=>setTimeout(()=>l.classList.add('ok'),RM?0:200+i*250)),.4);
+}
+</script>
+
+<script src="site.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

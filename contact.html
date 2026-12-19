@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Kachka</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<nav><div class="in">
+<a class="logo" href="index.html#top"><img src="assets/duck.png" alt="">KACHKA</a>
+<div class="links"><a href="index.html#about">about</a><a href="index.html#services">services</a><a href="index.html#projects">projects</a><a class="on" href="contact.html" aria-current="page">contact</a></div>
+<div class="right">
+<div class="lang" role="group" aria-label="Language"><button class="on">EN</button><button>UA</button><button>RU</button></div>
+<a class="btn f nb" href="consultation.html">free consultation</a>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i class="ti ti-menu-2"></i></button>
+</div>
+</div>
+<div class="mm" id="mm"><a href="index.html#about">about</a><a href="index.html#services">services</a><a href="index.html#projects">projects</a><a href="contact.html">contact</a><a class="btn f" href="consultation.html">book a free consultation <i class="ti ti-arrow-right"></i></a><div class="lang" style="padding:0 clamp(16px,4vw,48px) 22px;display:flex" role="group" aria-label="Language"><button class="on">EN</button><button>UA</button><button>RU</button></div></div>
+</nav>
+<style>
+.ct2{background:var(--y);border-bottom:3px solid var(--k);padding:90px 0 80px;overflow:hidden}
+.ct2 .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,4vw,64px);align-items:center}
+.ct2 h1{font-size:clamp(70px,13vw,200px);letter-spacing:-.065em;line-height:.82}
+.ct2 h1 span{display:inline-block;animation:wig 2.6s ease-in-out infinite;transform-origin:50% 90%}
+.ct2 h1 span:nth-child(2){animation-delay:.2s}.ct2 h1 span:nth-child(3){animation-delay:.4s}
+@keyframes wig{0%,70%,100%{transform:none}80%{transform:rotate(-6deg) translateY(-6px)}90%{transform:rotate(4deg)}}
+.ct2 p{font-size:clamp(17px,1.6vw,21px);max-width:42ch;margin:24px 0 0}
+.chat{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.chat .row{display:flex;gap:10px;align-items:flex-end}
+.chat .row img{width:60px;flex:none}
+.chat .bb{background:var(--w);border:3px solid var(--k);border-radius:22px 22px 22px 6px;padding:14px 18px;font-weight:700;font-size:18px;box-shadow:4px 4px 0 var(--k);opacity:0;transform:translateY(14px) scale(.9);transition:opacity .4s,transform .45s cubic-bezier(.3,1.5,.5,1)}
+.chat .bb.on{opacity:1;transform:none}
+.chat .me{align-self:flex-end;background:var(--k);color:var(--y);border-radius:22px 22px 6px 22px}
+.chat .typ{display:inline-flex;gap:5px;padding:16px 18px}
+.chat .typ i{width:8px;height:8px;border-radius:50%;background:var(--k);animation:tp 1s infinite}
+.chat .typ i:nth-child(2){animation-delay:.15s}.chat .typ i:nth-child(3){animation-delay:.3s}
+@keyframes tp{50%{transform:translateY(-5px);opacity:.4}}
+@media(max-width:860px){.ct2 .in{grid-template-columns:1fr}}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:-40px 0 0;position:relative;z-index:2}
+.tile{background:#fff;border:3px solid var(--k);border-radius:22px;padding:22px;text-decoration:none;display:flex;flex-direction:column;gap:30px;transition:transform .25s,box-shadow .25s,background .25s;min-height:150px}
+.tile:hover{transform:translate(-3px,-3px) rotate(-1deg);box-shadow:7px 7px 0 var(--k);background:var(--y)}
+.tile i{font-size:34px}
+.tile b{font-size:20px;letter-spacing:-.02em}
+.tile small{display:block;font-size:14px;opacity:.7;font-weight:500;margin-top:2px}
+.tile.k{background:var(--k);color:var(--w)}.tile.k:hover{background:#222}.tile.k i{color:var(--y)}
+@media(max-width:860px){.tiles{grid-template-columns:1fr 1fr}}
+.cw2{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);padding:80px 0 110px;align-items:start}
+.cform2{background:#fff;border:3px solid var(--k);border-radius:28px;box-shadow:10px 10px 0 var(--k);padding:clamp(20px,3.5vw,40px)}
+.cform2 h2{font-size:clamp(32px,3.8vw,48px);letter-spacing:-.04em;margin-bottom:22px}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fl{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700;margin-bottom:16px}
+.fl input,.fl textarea,.fl select{font:16px Inter,sans-serif;border:2.5px solid var(--k);border-radius:14px;padding:12px 14px;background:#fff;min-height:50px;color:var(--k)}
+.fl textarea{min-height:130px;resize:vertical}
+.fl input:focus,.fl textarea:focus,.fl select:focus{outline:3px solid var(--y);outline-offset:2px}
+.lg{font-size:14px;font-weight:700;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.chips label{border:2px solid var(--k);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:700;cursor:pointer;min-height:42px;display:flex;align-items:center;transition:background .2s,transform .2s}
+.chips label:hover{transform:translateY(-2px)}
+.chips input{position:absolute;opacity:0;width:0}
+.chips label:has(input:checked){background:var(--y)}
+.chips label:focus-within{outline:3px solid #5FA9D6;outline-offset:2px}
+.cb{display:flex;gap:10px;font-size:13px;margin:6px 0 18px;align-items:flex-start}
+.cb input{width:18px;height:18px;margin:1px 0 0;flex:none}
+.err{color:#b3261e;font-size:14px;font-weight:700;min-height:20px}
+.cform2 button[type=submit]{border:0;cursor:pointer;font-family:Inter,sans-serif}
+.mailp{border:2.5px solid var(--k);border-radius:18px;margin:20px 0 0;overflow:hidden}
+.mailp .mh{background:var(--y);padding:12px 18px;font-size:14px;border-bottom:2.5px solid var(--k)}
+.mailp pre{margin:0;padding:18px;font:14px/1.6 Inter,sans-serif;white-space:pre-wrap;word-break:break-word;max-height:280px;overflow:auto}
+.note2{font-size:13px;opacity:.75;margin-top:12px}
+.side2{display:flex;flex-direction:column;gap:14px;position:sticky;top:90px}
+.bk2{background:var(--k);color:var(--w);border-radius:26px;padding:30px;position:relative;overflow:hidden}
+.bk2 h2{font-size:clamp(30px,3.2vw,42px);color:var(--y);letter-spacing:-.04em}
+.bk2 p{margin:12px 0 22px;max-width:28ch;opacity:.85}
+.bk2 .btn{background:var(--y);color:var(--k);border-color:var(--y)}
+.bk2 img{position:absolute;width:120px;right:-14px;bottom:-10px;animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{translate:0 -8px;rotate:-4deg}}
+.clock{border:3px solid var(--k);border-radius:26px;padding:24px;background:#9FD3F0;display:flex;gap:18px;align-items:center}
+.clock .face{width:86px;height:86px;border-radius:50%;background:#fff;border:3px solid var(--k);position:relative;flex:none}
+.clock .face i{position:absolute;left:50%;bottom:50%;width:4px;margin-left:-2px;border-radius:4px;background:var(--k);transform-origin:50% 100%}
+.clock .hh{height:22px}.clock .mn{height:32px;width:3px!important}
+.clock .face::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:10px;margin:-5px;border-radius:50%;background:var(--y);border:2px solid var(--k)}
+.clock b{font-size:28px;letter-spacing:-.03em;display:block}
+.clock span{font-size:14px}
+@media(max-width:860px){.cw2{grid-template-columns:1fr}.side2{position:static}}
+@media(max-width:520px){.fr{grid-template-columns:1fr}}
+</style>
+<main>
+<section class="ct2"><div class="in">
+<div>
+<h1><span>let's</span><br><span>talk</span><span>.</span></h1>
+<p>Tell us about your brand and what you want to level up. We work in English, Ukrainian and Russian.</p>
+</div>
+<div class="chat" id="chat" aria-hidden="true">
+<div class="row"><img src="assets/duck.png" alt=""><div class="bb">hi! 👋</div></div>
+<div class="row"><img src="assets/duck.png" alt="" style="visibility:hidden"><div class="bb">what are we levelling up today?</div></div>
+<div class="bb me">my brand!</div>
+<div class="row"><img src="assets/duck.png" alt=""><div class="bb typ"><i></i><i></i><i></i></div></div>
+</div>
+</div></section>
+
+<div class="in">
+<div class="tiles">
+<a class="tile" href="#cform"><i class="ti ti-mail"></i><div><b>email</b><small>address coming soon</small></div></a>
+<a class="tile" href="#cform"><i class="ti ti-brand-whatsapp"></i><div><b>WhatsApp</b><small>number coming soon</small></div></a>
+<a class="tile" href="#"><i class="ti ti-brand-instagram"></i><div><b>Instagram</b><small>say hi in DMs</small></div></a>
+<a class="tile k" href="consultation.html"><i class="ti ti-calendar-heart"></i><div><b>free consultation</b><small>book in 3 steps</small></div></a>
+</div>
+<div class="cw2">
+<form class="cform2" id="cform" novalidate>
+<h2>start a project</h2>
+<div class="fr">
+<label class="fl">your name<input id="cn" autocomplete="name"></label>
+<label class="fl">email<input id="ce" type="email" autocomplete="email" placeholder="name@company.com"></label>
+</div>
+<div class="fr">
+<label class="fl">brand or company<input id="cc" autocomplete="organization"></label>
+<label class="fl">phone or WhatsApp (optional)<input id="cp" type="tel" autocomplete="tel"></label>
+</div>
+<div class="lg">what do you need?</div>
+<div class="chips">
+<label><input type="checkbox" id="s1" value="branding">branding</label>
+<label><input type="checkbox" id="s2" value="strategy">strategy</label>
+<label><input type="checkbox" id="s3" value="social media">social media</label>
+<label><input type="checkbox" id="s4" value="ads">ads</label>
+<label><input type="checkbox" id="s5" value="website">website</label>
+<label><input type="checkbox" id="s6" value="email campaigns">email campaigns</label>
+<label><input type="checkbox" id="s7" value="not sure yet">not sure yet</label>
+</div>
+<div class="fr">
+<label class="fl">budget<select id="cbud"><option value="">choose one</option><option>under €1,000</option><option>€1,000 to €3,000</option><option>€3,000 to €10,000</option><option>€10,000+</option><option>let's discuss</option></select></label>
+<label class="fl">preferred language<select id="clang"><option>English</option><option>Українська</option><option>Русский</option></select></label>
+</div>
+<label class="fl">tell us about your project<textarea id="cm" placeholder="What does your brand do, and what would you like to change?"></textarea></label>
+<label class="cb"><input type="checkbox" id="cok"> I agree that Kachka can use these details to reply to my enquiry, as set out in the privacy policy.</label>
+<div class="err" id="cerr" role="alert"></div>
+<button class="btn f" type="submit">send message <i class="ti ti-send"></i></button>
+<div id="done" role="status"></div>
+</form>
+<aside class="side2">
+<div class="bk2"><h2>prefer to talk first?</h2><p>Book a free consultation and we'll look at where your brand is now and what to do next.</p><a class="btn" href="consultation.html">book a free call <i class="ti ti-arrow-right"></i></a><img src="assets/duck.png" alt=""></div>
+<div class="clock"><div class="face" aria-hidden="true"><i class="hh" id="hh"></i><i class="mn" id="mn"></i></div><div><b id="dt">--:--</b><span>right now in Dublin, Ireland</span></div></div>
+</aside>
+</div>
+</div>
+</main>
+
+<footer><div class="in">
+<div class="fgr">
+<div>
+<h2>get the prokachka newsletter</h2>
+<form id="nl" novalidate>
+<div class="row"><input type="email" id="em" placeholder="name@company.com" aria-label="Email address"><button>subscribe</button></div>
+<label class="c"><input type="checkbox" id="ok"> I agree to receive marketing emails from Kachka and accept the privacy policy. I can unsubscribe at any time.</label>
+<div id="msg" role="status"></div>
+</form>
+</div>
+<div><h3>contact</h3><ul><li>email</li><li>WhatsApp</li><li>Dublin, Ireland</li><li><a href="contact.html">contact page</a></li><li><a href="consultation.html">free consultation</a></li></ul></div>
+<div><h3>legal</h3><ul><li><a href="#">privacy policy</a></li><li><a href="#">terms and conditions</a></li><li><a href="#">cookie policy</a></li><li><a href="#">accessibility statement</a></li><li><a href="#">cookie settings</a></li></ul></div>
+<div><h3>follow</h3><div class="soc"><a href="#" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a><a href="#" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a><a href="#" aria-label="TikTok"><i class="ti ti-brand-tiktok"></i></a><a href="#" aria-label="Pinterest"><i class="ti ti-brand-pinterest"></i></a></div></div>
+</div>
+<div class="bot"><span>© 2026 Kachka. All rights reserved.</span><span>EN · UA · RU</span></div>
+</div></footer>
+<script>
+{
+/* Put Kachka's real inbox here and the button will open a ready-to-send email. */
+const KACHKA_EMAIL='';
+const $=i=>document.getElementById(i),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const bb=[...document.querySelectorAll('#chat .bb')];bb.forEach((b,i)=>setTimeout(()=>b.classList.add('on'),RM?0:400+i*700));
+const tick=()=>{const d=new Date(),f=new Intl.DateTimeFormat('en-IE',{timeZone:'Europe/Dublin',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(d),h=+f.find(x=>x.type==='hour').value,m=+f.find(x=>x.type==='minute').value;$('dt').textContent=String(h).padStart(2,'0')+':'+String(m).padStart(2,'0');$('hh').style.transform=`rotate(${(h%12)*30+m/2}deg)`;$('mn').style.transform=`rotate(${m*6}deg)`};tick();setInterval(tick,20000);
+const f=$('cform'),er=$('cerr'),dn=$('done'),v=i=>$(i).value.trim();
+f.addEventListener('input',()=>{er.textContent=''});
+f.addEventListener('submit',e=>{e.preventDefault();dn.innerHTML='';
+if(!v('cn')){er.textContent='Enter your name.';$('cn').focus();return}
+if(!/^\S+@\S+\.\S+$/.test(v('ce'))){er.textContent='Enter a valid email address.';$('ce').focus();return}
+if(!v('cm')){er.textContent='Tell us a little about your project.';$('cm').focus();return}
+if(!$('cok').checked){er.textContent='Tick the box to agree first.';return}
+const need=[...f.querySelectorAll('.chips input')].filter(x=>x.checked).map(x=>x.value).join(', ')||'-';
+const subj=`New project enquiry: ${v('cc')||v('cn')}`;
+const body=`Hi Kachka,\n\n${v('cm')}\n\nWhat I need: ${need}\nBudget: ${v('cbud')||'-'}\nPreferred language: ${v('clang')}\n\nName: ${v('cn')}\nEmail: ${v('ce')}\nBrand: ${v('cc')||'-'}\nPhone or WhatsApp: ${v('cp')||'-'}`;
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+if(KACHKA_EMAIL){location.href=`mailto:${KACHKA_EMAIL}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;dn.innerHTML='<p class="note2">Your email app is opening with the message ready. Just press send.</p>';return}
+dn.innerHTML=`<div class="mailp"><div class="mh"><b>To:</b> Kachka's email (to be added) · <b>Subject:</b> ${esc(subj)}</div><pre>${esc(body)}</pre></div><p class="note2">Preview: once Kachka's email address is added, this button opens your email app with the message ready to send.</p>`;
+});
+}
+</script>
+
+<script src="site.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
