@@ -104,7 +104,7 @@
 
 <div class="in">
 <div class="tiles">
-<a class="tile" href="#cform"><i class="ti ti-mail"></i><div><b>email</b><small>address coming soon</small></div></a>
+<a class="tile" href="mailto:hello@kachka.ie"><i class="ti ti-mail"></i><div><b>email</b><small>hello@kachka.ie</small></div></a>
 <a class="tile" href="#cform"><i class="ti ti-brand-whatsapp"></i><div><b>WhatsApp</b><small>number coming soon</small></div></a>
 <a class="tile" href="#"><i class="ti ti-brand-instagram"></i><div><b>Instagram</b><small>say hi in DMs</small></div></a>
 <a class="tile k" href="consultation.html"><i class="ti ti-calendar-heart"></i><div><b>free consultation</b><small>book in 3 steps</small></div></a>
@@ -167,7 +167,7 @@
 <script>
 {
 /* Put Kachka's real inbox here and the button will open a ready-to-send email. */
-const KACHKA_EMAIL='';
+const KACHKA_EMAIL='hello@kachka.ie';
 const $=i=>document.getElementById(i),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const bb=[...document.querySelectorAll('#chat .bb')];bb.forEach((b,i)=>setTimeout(()=>b.classList.add('on'),RM?0:400+i*700));
 const tick=()=>{const d=new Date(),f=new Intl.DateTimeFormat('en-IE',{timeZone:'Europe/Dublin',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(d),h=+f.find(x=>x.type==='hour').value,m=+f.find(x=>x.type==='minute').value;$('dt').textContent=String(h).padStart(2,'0')+':'+String(m).padStart(2,'0');$('hh').style.transform=`rotate(${(h%12)*30+m/2}deg)`;$('mn').style.transform=`rotate(${m*6}deg)`};tick();setInterval(tick,20000);

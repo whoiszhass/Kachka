@@ -14,5 +14,4 @@ A static site: plain HTML, CSS and JavaScript, no build step.
 
 ## To do
 
-- Add the Kachka email address in `consultation.html` and `contact.html` (`KACHKA_EMAIL`), so the forms open a ready-to-send email
 - Real WhatsApp and Instagram links, legal pages
