@@ -1,14 +1,12 @@
 /* Kachka language switch: EN · UA · RU.
-   English is written in the pages. Ukrainian and Russian come from i18n-data.js,
-   which is loaded only when someone picks UA or RU. The choice is remembered. */
+   English pages are in the main folder. The Ukrainian and Russian pages in /ua and /ru are made
+   from them by tools/build_languages.py, so edit the English page and run that script.
+   This file remembers the choice, moves between versions and translates text that scripts add. */
 (function(){
   var KEY='kachka-lang', CODES={EN:'en',UA:'uk',RU:'ru'};
   var lang='en';
-  try{lang=new URLSearchParams(location.search).get('lang')||localStorage.getItem(KEY)||'en'}catch(e){}
-  if(!/^(en|uk|ru)$/.test(lang))lang='en';
-  var root=document.documentElement;
-  if(lang!=='en')root.classList.add('i18n-wait');
-  setTimeout(function(){root.classList.remove('i18n-wait')},2500);
+  var root=document.documentElement, DIR={en:'',uk:'ua/',ru:'ru/'};
+  if(/^(uk|ru)$/.test(root.lang))lang=root.lang;
 
   var ATTRS=['alt','aria-label','placeholder','title'];
   var txt=new WeakMap(), att=new WeakMap(), D=null, loading=null, obs=null;
@@ -73,7 +71,6 @@
     doHtml();
     walk(root);
     buttons();
-    root.classList.remove('i18n-wait');
     if(obs)obs.observe(root,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:ATTRS});
     try{document.dispatchEvent(new CustomEvent('kachka:lang',{detail:lang}))}catch(e){}
   }
@@ -89,8 +86,10 @@
   }
   window.kachkaLang=function(){return lang};
   window.setKachkaLang=function(l){
-    lang=l; try{localStorage.setItem(KEY,l)}catch(e){}
-    load(apply);
+    try{localStorage.setItem(KEY,l)}catch(e){}
+    if(l===lang)return;
+    var q=new URLSearchParams(location.search);q.delete('lang');q=q.toString();
+    location.href=(lang==='en'?'':'../')+DIR[l]+(location.pathname.split('/').pop()||(DIR[l]||lang!=='en'?'./':''))+(q?'?'+q:'')+location.hash;
   };
   function init(){
     obs=new MutationObserver(function(ms){
@@ -101,8 +100,10 @@
       });
     });
     document.addEventListener('click',function(e){
+      var f=e.target.closest&&e.target.closest('a[data-lang]');
+      if(f){try{localStorage.setItem(KEY,f.dataset.lang)}catch(x){}return}
       var b=e.target.closest&&e.target.closest('.lang button'); if(!b)return;
-      var c=CODES[b.textContent.trim()]; if(c&&c!==lang)window.setKachkaLang(c);
+      var c=CODES[b.textContent.trim()]; if(c)window.setKachkaLang(c);
     });
     load(apply);
   }

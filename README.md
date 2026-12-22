@@ -9,7 +9,10 @@ A static site: plain HTML, CSS and JavaScript, no build step.
 - `contact.html`: contact page and enquiry form
 - project pages: `dot-com.html`, `dublin-city-council.html`, `feirm.html`, `cdcfe.html`, `buomo.html`, `maria-dwyer.html`, `melissa-hayward-academy.html`, `sknn.html`
 - `site.css`, `site.js`: shared styles and scripts
-- `i18n.js`, `i18n-data.js`: the EN · UA · RU language switch and the Ukrainian and Russian text (the choice is remembered; add `?lang=uk` or `?lang=ru` to a link to open a page in that language)
+- `ua/`, `ru/`: the Ukrainian and Russian versions of every page. Don't edit these by hand: change the English page or `i18n-data.js`, then run `python3 tools/build_languages.py` (it also rebuilds `sitemap.xml`)
+- `i18n.js`, `i18n-data.js`: the language switch and the Ukrainian and Russian text
+- `tools/descriptions.json`: Ukrainian and Russian search descriptions
+- `consent.js`: cookie banner and Google Analytics
 - `assets/`: images, logos and videos
 
 ## To do

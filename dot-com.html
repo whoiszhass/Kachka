@@ -6,6 +6,10 @@
 <title>Dot com streetwear brand strategy and design | Kachka</title>
 <meta name="description" content="Brand strategy, t-shirt graphics, website and social media for Dot com, a streetwear brand designed by Ukrainians and shot on film in Dublin.">
 <link rel="canonical" href="https://kachka.ie/dot-com">
+<link rel="alternate" hreflang="en" href="https://kachka.ie/dot-com">
+<link rel="alternate" hreflang="uk" href="https://kachka.ie/ua/dot-com">
+<link rel="alternate" hreflang="ru" href="https://kachka.ie/ru/dot-com">
+<link rel="alternate" hreflang="x-default" href="https://kachka.ie/dot-com">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kachka">
 <meta property="og:title" content="Dot com streetwear brand strategy and design | Kachka">
@@ -19,7 +23,7 @@
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" href="assets/icon-96.png" sizes="96x96">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<script>try{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kachka-lang");if(l&&l!=="en")document.documentElement.classList.add("i18n-wait")}catch(e){}</script><style>.i18n-wait body{visibility:hidden}</style><script src="i18n.js" defer></script>
+<script>try{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kachka-lang"),d={uk:"ua/",ru:"ru/"}[l];if(d)location.replace(d+(location.pathname.split("/").pop()||"")+location.search+location.hash)}catch(e){}</script><script src="i18n.js" defer></script>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
 <link rel="stylesheet" href="site.css">
@@ -218,6 +222,7 @@ main.dc::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;o
 .nextp .big i{font-size:.6em;transition:transform .3s;color:var(--bl)}
 .nextp:hover .big i{transform:translateX(16px)}
 @media (prefers-reduced-motion:reduce){.rain div,.coord .cur{animation:none}.hshot path{animation:none;stroke-dashoffset:0}.wr h2 span path{stroke-dashoffset:0}}
+@media(max-width:520px){html:is([lang="uk"],[lang="ru"]) h2.sbw{font-size:clamp(26px,8.4vw,42px)!important}}
 </style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter></svg>
 
@@ -246,7 +251,7 @@ main.dc::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;o
 </div></section>
 
 <section class="wr" id="wr"><div class="in">
-<h2>separated by war.<br><span>united by people.<svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M1 6 C 20 2, 40 9, 60 5 S 90 3, 99 6" style="filter:url(#rough)"/></svg></span></h2>
+<h2 class="sbw">separated by war.<br><span>united by people.<svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M1 6 C 20 2, 40 9, 60 5 S 90 3, 99 6" style="filter:url(#rough)"/></svg></span></h2>
 <p>Since Russia's full-scale invasion on 24 February 2022, Ukrainians have been scattered across Ireland, Germany, Poland and beyond. Dot com gives them a way to recognise each other on the street.</p>
 </div></section>
 
@@ -365,7 +370,7 @@ main.dc::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;o
 <div><h3>legal</h3><ul><li><a href="privacy.html">privacy policy</a></li><li><a href="privacy.html#cookies">cookies</a></li><li><a href="terms.html">terms and conditions</a></li></ul></div>
 <div><h3>follow</h3><div class="soc"><a href="https://www.instagram.com/kachka.marketing" target="_blank" rel="noopener" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a><a href="#" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a><a href="#" aria-label="TikTok"><i class="ti ti-brand-tiktok"></i></a><a href="#" aria-label="Pinterest"><i class="ti ti-brand-pinterest"></i></a></div></div>
 </div>
-<div class="bot"><span>© 2026 Kachka Limited. Registered in Ireland, company number 793573.</span><span>EN · UA · RU</span></div>
+<div class="bot"><span>© 2026 Kachka Limited. Registered in Ireland, company number 793573.</span><span data-noi18n><a href="dot-com.html" hreflang="en" data-lang="en">EN</a> · <a href="ua/dot-com.html" hreflang="uk" data-lang="uk">UA</a> · <a href="ru/dot-com.html" hreflang="ru" data-lang="ru">RU</a></span></div>
 </div></footer>
 <script>
 {
