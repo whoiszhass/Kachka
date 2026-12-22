@@ -7,7 +7,12 @@ const f=document.getElementById('nl'),m=document.getElementById('msg');
 f.addEventListener('submit',e=>{e.preventDefault();const em=document.getElementById('em').value.trim();
 if(!/^\S+@\S+\.\S+$/.test(em)){m.textContent='Enter a valid email address.';return}
 if(!document.getElementById('ok').checked){m.textContent='Tick the box to agree first.';return}
-m.textContent='Preview only: this form is not connected to a mailing list yet.';});
+const b=f.querySelector('button');b.disabled=true;m.textContent='…';
+const fd=new FormData();fd.append('EMAIL',em);fd.append('email_address_check','');fd.append('locale',(document.documentElement.lang||'en').slice(0,2));
+fetch('https://0c93bd8e.sibforms.com/serve/MUIFAIv5AtKe0ahDEg3b_4Bw0PVzZDBbSfSY8ziB5Zk4t9lk1neb6dKQEOxKlkSxxOVw6-XTH_MwRLXY2Wmer2AFVkg6QoBPY5QlbZOVxrm-nulUzQfuUTQCPBJHp7q91VABeh5pwEnwyO56gphSLhjmneB5eiLGQwwvzKcoXCIj_lIWfu6QOSnOEV4BIUzcM2Z37tkTZq__8lM6_A==',{method:'POST',body:fd,mode:'no-cors'})
+.then(()=>{m.textContent="you're nearly in! check your inbox and confirm 🐤";f.reset()})
+.catch(()=>{m.textContent='oops, something went wrong. please try again in a minute.'})
+.finally(()=>{b.disabled=false});});
 
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&'IntersectionObserver' in window){
 const sel='h2,.hd p,.role,.card,.ps img,.mc,.pc,.ac,.wc,.sc,.bc,.road>div,.pmv>div,.vals>div,.oth li,.fix li,.ck li,.sv2,.chn,.duo img,.ads img,.demo figure,.wsg img,.pp li,.idg>div,.sw>div,.prod img,.c1 .g img,.kit>div,.feat>div,.usp>div,.req span,.g>img,.g>figure,.sp img,.sg .sv,.pl li,.type>div,.dd li,.fc h3,footer h2,.st,.covers img';
