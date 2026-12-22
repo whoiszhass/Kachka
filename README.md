@@ -14,4 +14,4 @@ A static site: plain HTML, CSS and JavaScript, no build step.
 
 ## To do
 
-- Real WhatsApp and Instagram links, legal pages
+- Real WhatsApp link
