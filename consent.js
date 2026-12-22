@@ -1,13 +1,12 @@
 /* Kachka cookie banner.
-   It stays asleep until a Google ID is filled in below. Then it asks first,
-   and Google loads only after a yes. To preview it, add ?cookies=preview to any link. */
+   It asks first, and Google loads only after a yes. It runs on kachka.ie only. To preview it, add ?cookies=preview to any link. */
 (()=>{
-const GOOGLE_ANALYTICS='';  // looks like G-XXXXXXXXXX
+const GOOGLE_ANALYTICS='G-C9FRFTJ9L7';  // looks like G-XXXXXXXXXX
 const GOOGLE_ADS='';        // looks like AW-XXXXXXXXXX
 const KEY='kachka-consent', SIX_MONTHS=182*864e5;
 const demo=new URLSearchParams(location.search).get('cookies')==='preview';
-if(!GOOGLE_ANALYTICS&&!GOOGLE_ADS&&!demo)return;
-const hasA=demo||!!GOOGLE_ANALYTICS, hasM=demo||!!GOOGLE_ADS;
+if(!demo&&(!/(^|\.)kachka\.ie$/.test(location.hostname)||!GOOGLE_ANALYTICS&&!GOOGLE_ADS))return;
+const hasA=!!GOOGLE_ANALYTICS, hasM=!!GOOGLE_ADS;
 
 const read=()=>{if(demo)return null;try{const c=JSON.parse(localStorage.getItem(KEY));return c&&Date.now()-c.t<SIX_MONTHS?c:null}catch(e){return null}};
 let choice=read(), started=false;
@@ -21,7 +20,7 @@ function google(c){
   gtag('consent','default',{analytics_storage:c.a?'granted':'denied',ad_storage:ads,ad_user_data:ads,ad_personalization:ads});
   gtag('js',new Date());
   const ids=[c.a&&GOOGLE_ANALYTICS,c.m&&GOOGLE_ADS].filter(Boolean);
-  ids.forEach(i=>gtag('config',i));
+  ids.forEach(i=>gtag('config',i,i===GOOGLE_ANALYTICS?{cookie_expires:SIX_MONTHS/1000,cookie_update:false,allow_google_signals:!!c.m,allow_ad_personalization_signals:!!c.m}:{}));
   const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ids[0];document.head.append(s);
 }
 function clean(){
@@ -69,7 +68,7 @@ function open(details){
   box=document.createElement('section');box.className='ckb';box.setAttribute('aria-label','cookie choices');
   const on=k=>choice&&choice[k]?' checked':'';
   box.innerHTML=`<img class="dk" src="assets/duck-clean.png" alt=""><div class="sc"><h2>quack, cookies?</h2>
-<p><span>We'd like to use cookies to see what works on our site and in our ads. Your choice, and the site works either way.</span> <a href="privacy.html#cookies">read more</a></p>
+<p><span>${hasM?"We'd like to use cookies to see what works on our site and in our ads. Your choice, and the site works either way.":"We'd like to use Google Analytics cookies to see which pages people like. Your choice, and the site works either way."}</span> <a href="privacy.html#cookies">read more</a></p>
 <div class="ops"${details?'':' hidden'}>
 <label><b>necessary</b><small>remembers your language and this choice</small><input type="checkbox" checked disabled></label>
 ${hasA?`<label><b>analytics</b><small>shows us which pages people like</small><input type="checkbox" id="cka"${on('a')}></label>`:''}
