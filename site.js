@@ -22,3 +22,16 @@ const ro=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.targ
 els.forEach(e=>ro.observe(e));
 }
 }
+
+/* Contact and consultation forms. Web3Forms emails each message to hello@kachka.ie.
+   The key is public by design: it can only send mail to that inbox.
+   Without a key, or if sending fails, the visitor gets a ready-written email instead. */
+window.KACHKA_FORM_KEY='dfcc3d93-5779-4d97-9bfc-a7ec98c27f5b';
+window.kachkaSend=async(subject,name,email,message)=>{
+const stop=new AbortController(),t=setTimeout(()=>stop.abort(),15000);
+try{
+const r=await fetch('https://api.web3forms.com/submit',{method:'POST',signal:stop.signal,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:window.KACHKA_FORM_KEY,subject,from_name:'kachka.ie',name,email,replyto:email,message,botcheck:''})});
+const j=await r.json().catch(()=>({}));
+return r.ok&&j.success!==false;
+}catch(e){return false}finally{clearTimeout(t)}
+};

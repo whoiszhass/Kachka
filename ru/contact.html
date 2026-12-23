@@ -108,6 +108,7 @@ html:is([lang="uk"],[lang="ru"]) .ct2 h1{font-size:clamp(46px,8vw,116px)}
 .clock span{font-size:14px}
 @media(max-width:860px){.cw2{grid-template-columns:1fr}.side2{position:static}}
 @media(max-width:520px){.fr{grid-template-columns:1fr}}
+.sent{display:flex;gap:18px;align-items:center;background:var(--y);color:var(--k);border-radius:20px;padding:20px 24px;margin-top:18px}.sent img{width:84px;flex:none}.sent b{font-size:24px;font-weight:900;letter-spacing:-.03em}.sent p{margin:4px 0 0}.sent .btn{margin-top:12px}button:disabled{opacity:.6;cursor:wait}
 </style>
 <main>
 <section class="ct2"><div class="in">
@@ -157,6 +158,7 @@ html:is([lang="uk"],[lang="ru"]) .ct2 h1{font-size:clamp(46px,8vw,116px)}
 </div>
 <label class="fl">расскажите о своём проекте<textarea id="cm" placeholder="Чем занимается ваш бренд и что бы вы хотели изменить?"></textarea></label>
 <label class="cb"><input type="checkbox" id="cok"> <span data-i18n-html="consent-enquiry">Я соглашаюсь, что Kachka может использовать эти данные, чтобы ответить на мой запрос, как описано в <a href="privacy.html" style="text-decoration:underline">политике конфиденциальности</a>.</span></label>
+<div style="position:absolute;left:-9999px" aria-hidden="true"><input id="chp" tabindex="-1" autocomplete="off"></div>
 <div class="err" id="cerr" role="alert"></div>
 <button class="btn f" type="submit">отправить сообщение <i class="ti ti-send"></i></button>
 <div id="done" role="status"></div>
@@ -187,7 +189,7 @@ html:is([lang="uk"],[lang="ru"]) .ct2 h1{font-size:clamp(46px,8vw,116px)}
 </div></footer>
 <script>
 {
-/* Put Kachka's real inbox here and the button will open a ready-to-send email. */
+/* The key that sends this form is in site.js. */
 const KACHKA_EMAIL='hello@kachka.ie';
 const $=i=>document.getElementById(i),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const bb=[...document.querySelectorAll('#chat .bb')];bb.forEach((b,i)=>setTimeout(()=>b.classList.add('on'),RM?0:400+i*700));
@@ -203,8 +205,16 @@ const need=[...f.querySelectorAll('.chips input')].filter(x=>x.checked).map(x=>x
 const subj=`New project enquiry: ${v('cc')||v('cn')}`;
 const body=`Hi Kachka,\n\n${v('cm')}\n\nWhat I need: ${need}\nBudget: ${v('cbud')||'-'}\nPreferred language: ${v('clang')}\n\nName: ${v('cn')}\nEmail: ${v('ce')}\nBrand: ${v('cc')||'-'}\nPhone or WhatsApp: ${v('cp')||'-'}`;
 const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-if(KACHKA_EMAIL){location.href=`mailto:${KACHKA_EMAIL}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;dn.innerHTML='<p class="note2">Your email app is opening with the message ready. Just press send.</p>';return}
-dn.innerHTML=`<div class="mailp"><div class="mh"><b>To:</b> Kachka's email (to be added) · <b>Subject:</b> ${esc(subj)}</div><pre>${esc(body)}</pre></div><p class="note2">Preview: once Kachka's email address is added, this button opens your email app with the message ready to send.</p>`;
+const href=`mailto:${KACHKA_EMAIL}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
+const byMail='<p class="note2">Your email app is opening with the message ready. Just press send.</p>';
+if(!window.KACHKA_FORM_KEY){location.href=href;dn.innerHTML=byMail;return}
+if($('chp').value){f.reset();return}
+const bt=f.querySelector('button[type=submit]'),was=bt.innerHTML;bt.disabled=true;bt.textContent='sending…';
+kachkaSend(subj,v('cn'),v('ce'),body).then(ok=>{
+bt.disabled=false;bt.innerHTML=was;
+if(ok){f.reset();dn.innerHTML='<div class="sent"><img src="../assets/duck-clean.png" alt=""><div><b>quack! we got it.</b><p>Thank you. We will reply by email soon.</p></div></div>'}
+else dn.innerHTML=`<div class="sent"><div><b>that didn't send.</b><p>Your message is still here. Try again, or send it by email.</p><a class="btn" href="${esc(href)}">send by email <i class="ti ti-mail"></i></a></div></div>`;
+});
 });
 }
 </script>

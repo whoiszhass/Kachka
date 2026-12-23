@@ -116,6 +116,7 @@ html:not([lang=en]) .ch2 .big{width:min(22vw,280px);top:auto;bottom:40px}
 .n3 div::before{counter-increment:n;content:counter(n);width:54px;height:54px;border-radius:50%;background:var(--k);color:var(--y);display:grid;place-items:center;font-weight:900;font-size:24px;margin-bottom:18px}
 .n3 h3{font-size:24px;margin-bottom:8px}.n3 p{margin:0}
 @media(max-width:760px){.n3{grid-template-columns:1fr}.fr{grid-template-columns:1fr}.steps span em{display:none}}
+button:disabled{opacity:.6;cursor:wait}
 </style>
 <main>
 <section class="ch2"><div class="in" style="position:relative">
@@ -180,6 +181,7 @@ html:not([lang=en]) .ch2 .big{width:min(22vw,280px);top:auto;bottom:40px}
 <div class="done" id="done"></div>
 </div>
 
+<div style="position:absolute;left:-9999px" aria-hidden="true"><input id="bhp" tabindex="-1" autocomplete="off"></div>
 <div class="err" id="berr" role="alert"></div>
 <div class="nav2" id="bnav"><button type="button" class="btn g" id="back" hidden><i class="ti ti-arrow-left"></i> назад</button><span></span><button type="submit" class="btn f" id="next">далее <i class="ti ti-arrow-right"></i></button></div>
 </form>
@@ -213,7 +215,7 @@ html:not([lang=en]) .ch2 .big{width:min(22vw,280px);top:auto;bottom:40px}
 </div></footer>
 <script>
 {
-/* Put Kachka's real inbox here and the button will open a ready-to-send email. */
+/* The key that sends this form is in site.js. */
 const KACHKA_EMAIL='hello@kachka.ie';
 const $=i=>document.getElementById(i),f=$('bform'),panes=[...f.querySelectorAll('.pane')],st=[...$('steps').children],er=$('berr'),bk=$('back'),nx=$('next'),pd=$('pduck');
 let k=0;
@@ -232,15 +234,18 @@ if(!$('bok').checked){er.textContent='Tick the box to agree first.';return}
 const subj=`Free consultation request: ${v('bc')||v('bn')}`;
 const body=`Hi Kachka,\n\nI'd like to book a free consultation.\n\nWhat I want to level up: ${vals('.opt input').join(', ')}\nBest days: ${vals('[id^=d]').join(', ')}\nTime of day: ${vals('[name=tod]')[0]}\nHow: ${vals('[name=how]')[0]}\nLanguage: ${vals('[name=lng]')[0]}\n\nName: ${v('bn')}\nEmail: ${v('be')}\nBrand: ${v('bc')||'-'}\nWebsite or Instagram: ${v('bw')||'-'}\n\n${v('bm')||''}`.trim();
 const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const d=$('done');
-if(KACHKA_EMAIL){
-const href=`mailto:${KACHKA_EMAIL}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
-d.innerHTML=`<img src="../assets/duck.png" alt=""><h2>almost there!</h2><p>Your email app is opening with everything filled in. Just press send.</p><a class="btn f" href="${href}">open the email again <i class="ti ti-mail"></i></a>`;
-location.href=href;
-}else{
-d.innerHTML=`<img src="../assets/duck.png" alt=""><h2>quack! all set.</h2><p>Here's the email this form writes for you.</p><div class="mailp"><div class="mh"><div><b>To:</b> Kachka's email (to be added)</div><div><b>Subject:</b> ${esc(subj)}</div></div><pre>${esc(body)}</pre></div><p class="note2">Preview: once Kachka's email address is added, this button opens your email app with the message ready to send.</p>`;
+const d=$('done'),href=`mailto:${KACHKA_EMAIL}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
+if(!window.KACHKA_FORM_KEY){
+d.innerHTML=`<img src="../assets/duck.png" alt=""><h2>almost there!</h2><p>Your email app is opening with everything filled in. Just press send.</p><a class="btn f" href="${esc(href)}">open the email again <i class="ti ti-mail"></i></a>`;
+location.href=href;return show(3)}
+if($('bhp').value)return;
+nx.disabled=bk.disabled=true;nx.textContent='sending…';
+kachkaSend(subj,v('bn'),v('be'),body).then(ok=>{
+nx.disabled=bk.disabled=false;
+if(ok){d.innerHTML='<img src="../assets/duck-clean.png" alt=""><h2>quack! we got it.</h2><p>Thank you. We will email you to find a time that suits you.</p>';f.reset();show(3)}
+else{nx.innerHTML='send request <i class="ti ti-send"></i>';er.innerHTML=`<span>That didn't send. Try again, or</span> <a href="${esc(href)}">send it by email</a>`}
+});
 }
-show(3)}
 });
 }
 </script>
