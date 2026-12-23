@@ -27,6 +27,7 @@ nav.open .mm{display:block}
 .lang button{border:0;background:none;font:inherit;padding:6px 8px;border-radius:999px;cursor:pointer;min-height:32px}
 .lang button.on{background:var(--k);color:var(--y)}
 @media(max-width:900px){.links,.right .nb{display:none}.burger{display:grid}}
+@media(max-width:1040px){html:is([lang="uk"],[lang="ru"]) :is(.links,.right .nb){display:none}html:is([lang="uk"],[lang="ru"]) .burger{display:grid}}
 @media(max-width:420px){.lang{display:none}}
 footer{background:var(--y);padding:72px 0 28px;border-top:2px solid var(--k)}
 .fgr{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:32px}

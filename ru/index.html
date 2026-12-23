@@ -35,14 +35,14 @@
 
 <nav><div class="in">
 <a class="logo" href="#top"><img src="../assets/duck.png" alt="">KACHKA</a>
-<div class="links"><a href="#about">о нас</a><a href="#services">услуги</a><a href="#projects">проекты</a><a href="contact.html">контакты</a></div>
+<div class="links"><a href="#about">о нас</a><a href="#services">услуги</a><a href="#projects">проекты</a><a href="pricing.html">цены</a><a href="contact.html">контакты</a></div>
 <div class="right">
 <div class="lang" role="group" aria-label="Язык"><button>EN</button><button>UA</button><button class="on">RU</button></div>
 <a class="btn f nb" href="consultation.html">бесплатная консультация</a>
 <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false"><i class="ti ti-menu-2"></i></button>
 </div>
 </div>
-<div class="mm" id="mm"><a href="#about">о нас</a><a href="#services">услуги</a><a href="#projects">проекты</a><a href="contact.html">контакты</a><a class="btn f" href="consultation.html">запись на бесплатную консультацию <i class="ti ti-arrow-right"></i></a><div class="lang" style="padding:0 clamp(16px,4vw,48px) 22px;display:flex" role="group" aria-label="Язык"><button>EN</button><button>UA</button><button class="on">RU</button></div></div>
+<div class="mm" id="mm"><a href="#about">о нас</a><a href="#services">услуги</a><a href="#projects">проекты</a><a href="pricing.html">цены</a><a href="contact.html">контакты</a><a class="btn f" href="consultation.html">запись на бесплатную консультацию <i class="ti ti-arrow-right"></i></a><div class="lang" style="padding:0 clamp(16px,4vw,48px) 22px;display:flex" role="group" aria-label="Язык"><button>EN</button><button>UA</button><button class="on">RU</button></div></div>
 </nav>
 <main>
 <style>
@@ -85,7 +85,7 @@ html:is([lang="uk"],[lang="ru"]) .h2o h1 .rot{display:table}
 .strip2{background:var(--k);color:var(--w);padding:26px 0;overflow:hidden;display:flex;align-items:center;gap:30px}
 .strip2{position:relative}
 .strip2 small{flex:none;position:relative;z-index:2;align-self:stretch;display:flex;align-items:center;background:var(--k);box-shadow:24px 0 24px var(--k);padding-right:12px;padding-left:clamp(16px,4vw,48px);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--y)}
-.strip2 .track{display:flex;width:max-content;animation:mq 18s linear infinite}
+.strip2 .track{display:flex;width:max-content;animation:mq 34s linear infinite}
 .strip2:hover .track{animation-play-state:paused}
 .strip2 .set{display:flex;flex:none;align-items:center;gap:64px;padding-right:64px}
 .strip2 .set>*{flex:none}
@@ -93,6 +93,7 @@ html:is([lang="uk"],[lang="ru"]) .h2o h1 .rot{display:table}
 .strip2 img.cd{height:40px}.strip2 img.bu{height:44px}.strip2 img.mh{height:56px}.strip2 img.sk{height:30px}
 .strip2 b{font-weight:900;font-size:22px;white-space:nowrap;letter-spacing:-.02em}
 .strip2 .md{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:600;white-space:nowrap}
+@media(max-width:600px){.strip2{flex-direction:column;align-items:flex-start;gap:16px}.strip2 small{box-shadow:none}}
 @keyframes mq{to{transform:translateX(-50%)}}
 
 /* why */
@@ -200,6 +201,7 @@ html:is([lang="uk"],[lang="ru"]) .h2o h1 .rot{display:table}
 @media(max-width:860px){.fg2{grid-template-columns:1fr 1fr}}@media(max-width:480px){.fg2{grid-template-columns:1fr}}
 
 /* services */
+.svn{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:26px}.svn b{font-size:20px;font-weight:900;letter-spacing:-.02em}
 .sv3{padding:120px 0}
 .sv3 h2{font-size:clamp(44px,7vw,104px);letter-spacing:-.05em;margin-bottom:40px}
 .sg3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
@@ -249,11 +251,11 @@ html:is([lang="uk"],[lang="ru"]) .h2o h1 .rot{display:table}
 </div>
 </section>
 
-<section class="strip2" aria-label="Клиенты, с которыми мы работали"><small>работали с</small>
+<section class="strip2" aria-label="Бренды, с которыми работала наша команда"><small>наша команда работала с</small>
 <div class="track"><div class="set">
-<img src="../assets/logo_dotcom.png" alt="Dot com"><b>Дублинский городской совет</b><img src="../assets/logo_feirm.png" alt="Feirm Supplies"><img class="cd" src="../assets/logo_cdcfe.png" alt="CDCFE"><img class="bu" src="../assets/logo_buomo.png" alt="Buomo"><span class="md">Maria Dwyer</span><img class="mh" src="../assets/logo_mha.png" alt="Melissa Hayward Academy"><img class="sk" src="../assets/logo_sknn.png" alt="sknn.">
+<img src="../assets/logo_dotcom.png" alt="Dot com"><b>Дублинский городской совет</b><img src="../assets/logo_feirm.png" alt="Feirm Supplies"><img class="cd" src="../assets/logo_cdcfe.png" alt="CDCFE"><span class="md">Maria Dwyer</span><img class="mh" src="../assets/logo_mha.png" alt="Melissa Hayward Academy"><img src="../assets/logo_dotcom.png" alt=""><b aria-hidden="true">Дублинский городской совет</b><img src="../assets/logo_feirm.png" alt=""><img class="cd" src="../assets/logo_cdcfe.png" alt=""><span class="md" aria-hidden="true">Maria Dwyer</span><img class="mh" src="../assets/logo_mha.png" alt="">
 </div><div class="set" aria-hidden="true">
-<img src="../assets/logo_dotcom.png" alt=""><b>Дублинский городской совет</b><img src="../assets/logo_feirm.png" alt=""><img class="cd" src="../assets/logo_cdcfe.png" alt=""><img class="bu" src="../assets/logo_buomo.png" alt=""><span class="md">Maria Dwyer</span><img class="mh" src="../assets/logo_mha.png" alt=""><img class="sk" src="../assets/logo_sknn.png" alt="">
+<img src="../assets/logo_dotcom.png" alt=""><b>Дублинский городской совет</b><img src="../assets/logo_feirm.png" alt=""><img class="cd" src="../assets/logo_cdcfe.png" alt=""><span class="md">Maria Dwyer</span><img class="mh" src="../assets/logo_mha.png" alt=""><img src="../assets/logo_dotcom.png" alt=""><b>Дублинский городской совет</b><img src="../assets/logo_feirm.png" alt=""><img class="cd" src="../assets/logo_cdcfe.png" alt=""><span class="md">Maria Dwyer</span><img class="mh" src="../assets/logo_mha.png" alt="">
 </div></div></section>
 
 <section class="why2" id="why"><div class="in g">
@@ -477,6 +479,7 @@ else new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis&&!user)tl.pla
 <section class="sv3" id="services"><div class="in">
 <h2>что мы прокачиваем</h2>
 <div class="sg3" id="sg"></div>
+<div class="svn"><b>два круга правок включены</b><a class="btn f" href="pricing.html">смотреть цены <i class="ti ti-arrow-right"></i></a></div>
 </div></section>
 
 <section class="cta2" id="book"><div class="in">
@@ -496,7 +499,7 @@ else new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis&&!user)tl.pla
 <div id="msg" role="status"></div>
 </form>
 </div>
-<div><h3>контакты</h3><ul><li><a href="mailto:hello@kachka.ie">hello@kachka.ie</a></li><li>WhatsApp</li><li>Дублин, Ирландия</li><li><a href="contact.html">страница контактов</a></li><li><a href="#book">бесплатная консультация</a></li></ul></div>
+<div><h3>контакты</h3><ul><li><a href="mailto:hello@kachka.ie">hello@kachka.ie</a></li><li>WhatsApp</li><li>Дублин, Ирландия</li><li><a href="contact.html">страница контактов</a></li><li><a href="pricing.html">цены</a></li><li><a href="#book">бесплатная консультация</a></li></ul></div>
 <div><h3>документы</h3><ul><li><a href="privacy.html">политика конфиденциальности</a></li><li><a href="privacy.html#cookies">cookie</a></li><li><a href="terms.html">условия использования</a></li></ul></div>
 <div><h3>соцсети</h3><div class="soc"><a href="https://www.instagram.com/kachka.marketing" target="_blank" rel="noopener" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a><a href="#" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a><a href="#" aria-label="TikTok"><i class="ti ti-brand-tiktok"></i></a><a href="#" aria-label="Pinterest"><i class="ti ti-brand-pinterest"></i></a></div></div>
 </div>
@@ -531,7 +534,7 @@ if(RM)sp.forEach(s=>s.classList.add('lit'));else{addEventListener('scroll',hl,{p
 /* stack */
 io($('stack'),()=>$('stack').classList.add('go'),.35);
 /* projects */
-const P=[['dot-com.html','Dot com','streetwear brand','#0b0b0b','#2433FF','p_dotcom.jpg','Model in a Dot com t-shirt'],['dublin-city-council.html','Dublin City Council','Smart Dublin placement','#12305C','#3FB3BE','p_dcc.jpg','Smart Dublin business cards'],['feirm.html','Feirm Supplies','marketing plan','#231A1E','#fff','p_feirm.jpg','The team presenting the Feirm marketing plan'],['cdcfe.html','CDCFE','college branding','#EC572E','#fff','p_cdcfe.jpg','CDCFE student ID cards'],['buomo.html','Buomo','coffee shop branding','#ED1C24','#fff','p_buomo_tote.jpg','Red Buomo tote bag'],['maria-dwyer.html','Maria Dwyer','colour and style','#173F36','#C7A76B','p_maria.jpg','Maria Dwyer printed flyer'],['melissa-hayward-academy.html','Melissa Hayward','hair extension academy','#D70000','#FDE8EA','p_mha.jpg','Melissa Hayward Academy poster'],['sknn.html','sknn.','beauty brand','#D9694F','#fff','p_sknn.jpg','sknn. poster of a glowing face']];
+const P=[['dot-com.html','Dot com','streetwear brand','#0b0b0b','#2433FF','p_dotcom.jpg','Model in a Dot com t-shirt'],['dublin-city-council.html','Dublin City Council','Smart Dublin placement','#12305C','#3FB3BE','p_dcc.jpg','Smart Dublin business cards'],['feirm.html','Feirm Supplies','marketing plan','#231A1E','#fff','p_feirm.jpg','The team presenting the Feirm marketing plan'],['cdcfe.html','CDCFE','college branding','#EC572E','#fff','p_cdcfe.jpg','CDCFE student ID cards'],['buomo.html','Buomo','coffee shop, concept project','#ED1C24','#fff','p_buomo_tote.jpg','Red Buomo tote bag'],['maria-dwyer.html','Maria Dwyer','colour and style','#173F36','#C7A76B','p_maria.jpg','Maria Dwyer printed flyer'],['melissa-hayward-academy.html','Melissa Hayward','hair extension academy','#D70000','#FDE8EA','p_mha.jpg','Melissa Hayward Academy poster'],['sknn.html','sknn.','beauty brand, concept project','#D9694F','#fff','p_sknn.jpg','sknn. poster of a glowing face']];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 $('plist').innerHTML=P.map((p,i)=>`<a class="prow" href="${p[0]}" style="--c:${p[3]};--t:${p[4]}" data-img="../assets/${p[5]}"><span class="n">0${i+1}</span><img class="th" src="../assets/${p[5]}" alt="${esc(p[6])}" loading="lazy"><b>${esc(p[1])}</b><span class="ty">${esc(p[2])}</span><i class="ti ti-arrow-right ar"></i></a>`).join('');
 const pk=$('peek'),pki=pk.querySelector('img');let mx=0,my=0,cx=0,cy=0,run=false;
@@ -540,7 +543,7 @@ document.querySelectorAll('.prow').forEach(r=>{r.addEventListener('mouseenter',e
 /* facts */
 const fg=$('fg');io(fg,()=>fg.querySelectorAll('.cnt').forEach(el=>{const to=+el.dataset.to;if(RM){el.textContent=to;return}const t0=performance.now()+200,d=1400;const tick=now=>{const k=Math.min(1,Math.max(0,(now-t0)/d));el.textContent=Math.round(to*(1-(1-k)**3));if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}));
 /* services */
-const sv=[['ti-search','research','Audience, competitor and trend research, so every decision starts from facts.'],['ti-target-arrow','strategy','Brand positioning, voice and values that set you apart in your market.'],['ti-palette','branding and design','Logos, visual identity and brand assets that look like you.'],['ti-speakerphone','digital and ads','Social media, content and Google Ads that bring the right people in.'],['ti-mail-fast','email and campaigns','Newsletters, targeting and campaigns planned from start to finish.'],['ti-world-www','SEO and websites','Sites on Wix, Shopify or custom code, built to be found on Google.']];
+const sv=[["ti-search", "research + strategy", "Your audience, competitors and positioning, so every decision starts from facts."], ["ti-palette", "branding + design", "Logo, visual identity, print and packaging that look like you."], ["ti-world-www", "websites + SEO", "Designed, built and easy to find on Google."], ["ti-camera", "content + social", "Photography, posts and stories that sound like your brand."], ["ti-speakerphone", "ads", "Google and social media ads that bring the right people in."], ["ti-mail-fast", "email and campaigns", "Newsletters, targeting and campaigns planned from start to finish."]];
 $('sg').innerHTML=sv.map(([ic,t,d],i)=>`<div class="sc3"><small>0${i+1}</small><div class="ic"><i class="ti ${ic}"></i></div><h3>${t}</h3><p>${d}</p></div>`).join('');
 /* nav highlight */
 const nl=[...document.querySelectorAll('.links a')];

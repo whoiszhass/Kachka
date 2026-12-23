@@ -7,6 +7,7 @@ A static site: plain HTML, CSS and JavaScript, no build step.
 - `index.html`: homepage with the duck showreel animation
 - `consultation.html`: free consultation booking form
 - `contact.html`: contact page and enquiry form
+- `pricing.html`: starting prices, the "receipt" and how paying works
 - project pages: `dot-com.html`, `dublin-city-council.html`, `feirm.html`, `cdcfe.html`, `buomo.html`, `maria-dwyer.html`, `melissa-hayward-academy.html`, `sknn.html`
 - `site.css`, `site.js`: shared styles and scripts
 - `ua/`, `ru/`: the Ukrainian and Russian versions of every page. Don't edit these by hand: change the English page or `i18n-data.js`, then run `python3 tools/build_languages.py` (it also rebuilds `sitemap.xml`)
