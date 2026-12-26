@@ -205,7 +205,7 @@ html:is([lang="uk"],[lang="ru"]) .h2o h1 .rot{display:table}
 .sv3{padding:120px 0}
 .sv3 h2{font-size:clamp(44px,7vw,104px);letter-spacing:-.05em;margin-bottom:40px}
 .sg3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.sc3{border:3px solid var(--k);border-radius:24px;padding:28px;background:#fff;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.sc3{display:block;color:inherit;text-decoration:none;border:3px solid var(--k);border-radius:24px;padding:28px;background:#fff;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s}
 .sc3::after{content:"";position:absolute;right:-40px;bottom:-40px;width:120px;height:120px;border-radius:50%;background:var(--y);transform:scale(0);transition:transform .5s cubic-bezier(.3,1.3,.5,1)}
 .sc3:hover{transform:translate(-4px,-4px);box-shadow:8px 8px 0 var(--k)}
 .sc3:hover::after{transform:scale(5)}
@@ -213,7 +213,7 @@ html:is([lang="uk"],[lang="ru"]) .h2o h1 .rot{display:table}
 .sc3 .ic{width:58px;height:58px;border-radius:16px;background:var(--k);color:var(--y);display:grid;place-items:center;font-size:30px;transition:transform .5s}
 .sc3:hover .ic{transform:rotate(-12deg) scale(1.08)}
 .sc3 small{position:absolute;right:24px;top:24px;font-weight:900;font-size:15px}
-.sc3 h3{font-size:26px;margin:22px 0 8px}
+.sc3 h3{font-size:26px;margin:22px 0 8px}.sc3 h3::after{content:"\00a0→"}
 .sc3 p{margin:0;font-size:16px}
 @media(max-width:860px){.sg3{grid-template-columns:1fr 1fr}}@media(max-width:520px){.sg3{grid-template-columns:1fr}}
 
@@ -489,12 +489,12 @@ else new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis&&!user)tl.pla
 <section class="sv3" id="services"><div class="in">
 <h2>что мы прокачиваем</h2>
 <div class="sg3" id="sg">
-<div class="sc3"><small>01</small><div class="ic"><i class="ti ti-search"></i></div><h3>исследования + стратегия</h3><p>Ваша аудитория, конкуренты и позиционирование, чтобы каждое решение опиралось на факты.</p></div>
-<div class="sc3"><small>02</small><div class="ic"><i class="ti ti-palette"></i></div><h3>брендинг + дизайн</h3><p>Разработка логотипа, айдентика, печать и упаковка, похожие на вас.</p></div>
-<div class="sc3"><small>03</small><div class="ic"><i class="ti ti-world-www"></i></div><h3>сайты + SEO</h3><p>Создание сайтов под ключ: дизайн, разработка и SEO, чтобы вас легко находили в Google.</p></div>
-<div class="sc3"><small>04</small><div class="ic"><i class="ti ti-camera"></i></div><h3>контент + соцсети</h3><p>Ведение соцсетей: фото, посты и сторис, в которых звучит ваш бренд.</p></div>
-<div class="sc3"><small>05</small><div class="ic"><i class="ti ti-speakerphone"></i></div><h3>реклама</h3><p>Настройка рекламы в Google, Instagram и Facebook, которая приводит нужных людей.</p></div>
-<div class="sc3"><small>06</small><div class="ic"><i class="ti ti-mail-fast"></i></div><h3>email-маркетинг</h3><p>Рассылки, приветственные письма и предложения для тех, кому вы уже нравитесь.</p></div>
+<a class="sc3" href="marketing-strategy.html"><small>01</small><div class="ic"><i class="ti ti-search"></i></div><h3>исследования + стратегия</h3><p>Ваша аудитория, конкуренты и позиционирование, чтобы каждое решение опиралось на факты.</p></a>
+<a class="sc3" href="branding.html"><small>02</small><div class="ic"><i class="ti ti-palette"></i></div><h3>брендинг + дизайн</h3><p>Разработка логотипа, айдентика, печать и упаковка, похожие на вас.</p></a>
+<a class="sc3" href="websites.html"><small>03</small><div class="ic"><i class="ti ti-world-www"></i></div><h3>сайты + SEO</h3><p>Создание сайтов под ключ: дизайн, разработка и SEO, чтобы вас легко находили в Google.</p></a>
+<a class="sc3" href="social-media.html"><small>04</small><div class="ic"><i class="ti ti-camera"></i></div><h3>контент + соцсети</h3><p>Ведение соцсетей: фото, посты и сторис, в которых звучит ваш бренд.</p></a>
+<a class="sc3" href="ads.html"><small>05</small><div class="ic"><i class="ti ti-speakerphone"></i></div><h3>реклама</h3><p>Настройка рекламы в Google, Instagram и Facebook, которая приводит нужных людей.</p></a>
+<a class="sc3" href="email-marketing.html"><small>06</small><div class="ic"><i class="ti ti-mail-fast"></i></div><h3>email-маркетинг</h3><p>Рассылки, приветственные письма и предложения для тех, кому вы уже нравитесь.</p></a>
 </div>
 <div class="svn"><b>два круга правок включены</b><a class="btn f" href="pricing.html">смотреть цены <i class="ti ti-arrow-right"></i></a></div>
 </div></section>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pricing | Kachka marketing agency Dublin</title>
-<meta name="description" content="Marketing prices from Kachka in Dublin: branding from €400, websites from €600, strategy from €250. Social media, ads and email marketing too.">
+<meta name="description" content="Marketing prices from Kachka: logo from €100, branding from €400, websites from €600, strategy from €250. Social media, ads and email too.">
 <link rel="canonical" href="https://kachka.ie/pricing">
 <link rel="alternate" hreflang="en" href="https://kachka.ie/pricing">
 <link rel="alternate" hreflang="uk" href="https://kachka.ie/ua/pricing">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kachka">
 <meta property="og:title" content="Pricing | Kachka marketing agency Dublin">
-<meta property="og:description" content="Marketing prices from Kachka in Dublin: branding from €400, websites from €600, strategy from €250. Social media, ads and email marketing too.">
+<meta property="og:description" content="Marketing prices from Kachka: logo from €100, branding from €400, websites from €600, strategy from €250. Social media, ads and email too.">
 <meta property="og:url" content="https://kachka.ie/pricing">
 <meta property="og:image" content="https://kachka.ie/assets/share.jpg">
 <meta property="og:image:width" content="1200">
@@ -65,6 +65,7 @@
 .rc .btn{margin-top:20px;background:var(--y);color:var(--k);border-color:var(--y);justify-content:center;width:100%}
 .rc .tt>span:last-child{white-space:nowrap;text-align:right}.rc .tt>span>span{font-size:14px;font-weight:500;letter-spacing:0}
 .rc .fine{font-size:13px;opacity:.75;margin:12px 0 0}
+.see{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 44px;font-size:17px}.see a{font-weight:500;text-underline-offset:4px}
 .csts{font-size:19px;max-width:70ch;margin:8px 0 100px;border-left:8px solid var(--y);padding:4px 0 4px 20px}
 .am .ask{font-size:16px;font-weight:700;opacity:1}
 .rl2{margin:28px 0 0;padding-left:22px;font-size:18px;display:grid;gap:8px}
@@ -92,6 +93,7 @@
 <div class="pg">
 <div role="group" aria-label="Services and starting prices">
 <label class="prw"><input type="checkbox" id="p_rs" data-p="250" data-m="0" data-w="strategy"><i class="ti ti-search" aria-hidden="true"></i><span class="nm"><b>research + strategy</b><small>audience, competitors, positioning</small></span><span class="am"><small>from</small> <b>€250</b></span><i class="ck" aria-hidden="true"></i></label>
+<label class="prw"><input type="checkbox" id="p_lo" data-p="100" data-m="0" data-w="branding"><i class="ti ti-writing-sign" aria-hidden="true"></i><span class="nm"><b>just a logo</b><small>one mark, ready for print and screen</small></span><span class="am"><small>from</small> <b>€100</b></span><i class="ck" aria-hidden="true"></i></label>
 <label class="prw"><input type="checkbox" id="p_br" data-p="400" data-m="0" data-w="branding"><i class="ti ti-palette" aria-hidden="true"></i><span class="nm"><b>branding + design</b><small>logo, identity, print, packaging</small></span><span class="am"><small>from</small> <b>€400</b></span><i class="ck" aria-hidden="true"></i></label>
 <label class="prw"><input type="checkbox" id="p_we" data-p="600" data-m="0" data-w="website"><i class="ti ti-world-www" aria-hidden="true"></i><span class="nm"><b>website + SEO</b><small>designed, built and easy to find on Google</small></span><span class="am"><small>from</small> <b>€600</b></span><i class="ck" aria-hidden="true"></i></label>
 <label class="prw"><input type="checkbox" id="p_so" data-p="250" data-m="1" data-w="social"><i class="ti ti-brand-instagram" aria-hidden="true"></i><span class="nm"><b>content + social</b><small>photography, posts, stories</small></span><span class="am"><small>from</small> <b>€250</b> <small>/ month</small></span><i class="ck" aria-hidden="true"></i></label>
@@ -105,6 +107,7 @@
 <a class="btn" id="rb" href="consultation.html">talk about it for free <i class="ti ti-arrow-right"></i></a>
 <p class="fine">A rough guide, not a final quote.</p></div></div>
 </div>
+<p class="see"><b>see what's included:</b> <a href="branding.html">branding + logo</a> <a href="websites.html">websites + SEO</a> <a href="social-media.html">content + social</a> <a href="ads.html">ads</a> <a href="email-marketing.html">email marketing</a> <a href="marketing-strategy.html">research + strategy</a></p>
 <p class="csts">Prices cover our work. Costs like domains, hosting and ad budget are paid separately by you, and we'll list them all before we start.</p>
 </div>
 <section class="pay"><div class="in"><h2>how paying works</h2>
@@ -145,6 +148,7 @@ $('rl').innerHTML=on.length?on.map(x=>`<li><span>${x.parentElement.querySelector
 $('rt').innerHTML=(o?row('','one-off work',o)+row('s','to start (30%)',Math.round(o*.3)):'')+(m?row('','monthly work',m,1):'');
 $('rb').href='consultation.html'+(on.length?'?want='+on.map(x=>x.dataset.w).join(','):'');
 };
+const one=(a,b)=>$(a).addEventListener('change',()=>{if($(a).checked)$(b).checked=false});one('p_lo','p_br');one('p_br','p_lo');
 B.forEach(x=>x.addEventListener('change',draw));if(B.some(x=>x.checked))draw();
 }
 </script>

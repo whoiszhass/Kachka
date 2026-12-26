@@ -84,7 +84,7 @@ def build(page, lang):
         h = h.replace('id="rot" data-noi18n><span>think<', f'id="rot" data-noi18n><span>{dict(uk="мислимо", ru="продумываем")[lang]}<')
     # files live one folder up
     h = re.sub(r'(?<![\w/.\-])assets/', '../assets/', h)
-    h = re.sub(r'((?:src|href)=")((?:site|i18n|consent)\.(?:js|css)|favicon\.ico)"', r'\1../\2"', h)
+    h = re.sub(r'((?:src|href)=")((?:site|i18n|consent|service)\.(?:js|css)|favicon\.ico)"', r'\1../\2"', h)
     for l, d in (('en', ''), ('uk', 'ua/'), ('ru', 'ru/')):
         h = h.replace(f'<a href="{d}{page}" hreflang="{l}"', f'<a href="{page if l == lang else "../" + d + page}" hreflang="{l}"')
     for a, b in (('uk', 'UA'), ('ru', 'RU')):

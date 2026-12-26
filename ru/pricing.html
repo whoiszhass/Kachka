@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Цены на сайт, брендинг и рекламу в Дублине | Kachka</title>
-<meta name="description" content="Цены маркетингового агентства Kachka в Дублине: брендинг от €400, сайт от €600, стратегия от €250, соцсети и реклама помесячно. Два круга правок.">
+<meta name="description" content="Цены Kachka: логотип от €100, брендинг от €400, сайт от €600, стратегия от €250. Соцсети, реклама и email. Два круга правок.">
 <link rel="canonical" href="https://kachka.ie/ru/pricing">
 <link rel="alternate" hreflang="en" href="https://kachka.ie/pricing">
 <link rel="alternate" hreflang="uk" href="https://kachka.ie/ua/pricing">
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="Kachka">
 <meta property="og:title" content="Цены на сайт, брендинг и рекламу в Дублине | Kachka">
-<meta property="og:description" content="Цены маркетингового агентства Kachka в Дублине: брендинг от €400, сайт от €600, стратегия от €250, соцсети и реклама помесячно. Два круга правок.">
+<meta property="og:description" content="Цены Kachka: логотип от €100, брендинг от €400, сайт от €600, стратегия от €250. Соцсети, реклама и email. Два круга правок.">
 <meta property="og:url" content="https://kachka.ie/ru/pricing">
 <meta property="og:image" content="https://kachka.ie/assets/share.jpg">
 <meta property="og:image:width" content="1200">
@@ -66,6 +66,7 @@
 .rc .btn{margin-top:20px;background:var(--y);color:var(--k);border-color:var(--y);justify-content:center;width:100%}
 .rc .tt>span:last-child{white-space:nowrap;text-align:right}.rc .tt>span>span{font-size:14px;font-weight:500;letter-spacing:0}
 .rc .fine{font-size:13px;opacity:.75;margin:12px 0 0}
+.see{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 44px;font-size:17px}.see a{font-weight:500;text-underline-offset:4px}
 .csts{font-size:19px;max-width:70ch;margin:8px 0 100px;border-left:8px solid var(--y);padding:4px 0 4px 20px}
 .am .ask{font-size:16px;font-weight:700;opacity:1}
 .rl2{margin:28px 0 0;padding-left:22px;font-size:18px;display:grid;gap:8px}
@@ -93,6 +94,7 @@
 <div class="pg">
 <div role="group" aria-label="Услуги и стартовые цены">
 <label class="prw"><input type="checkbox" id="p_rs" data-p="250" data-m="0" data-w="strategy"><i class="ti ti-search" aria-hidden="true"></i><span class="nm"><b>исследования + стратегия</b><small>аудитория, конкуренты, позиционирование</small></span><span class="am"><small>от</small> <b>€250</b></span><i class="ck" aria-hidden="true"></i></label>
+<label class="prw"><input type="checkbox" id="p_lo" data-p="100" data-m="0" data-w="branding"><i class="ti ti-writing-sign" aria-hidden="true"></i><span class="nm"><b>только логотип</b><small>один знак, готовый для печати и экрана</small></span><span class="am"><small>от</small> <b>€100</b></span><i class="ck" aria-hidden="true"></i></label>
 <label class="prw"><input type="checkbox" id="p_br" data-p="400" data-m="0" data-w="branding"><i class="ti ti-palette" aria-hidden="true"></i><span class="nm"><b>брендинг + дизайн</b><small>логотип, айдентика, печать, упаковка</small></span><span class="am"><small>от</small> <b>€400</b></span><i class="ck" aria-hidden="true"></i></label>
 <label class="prw"><input type="checkbox" id="p_we" data-p="600" data-m="0" data-w="website"><i class="ti ti-world-www" aria-hidden="true"></i><span class="nm"><b>сайт + SEO</b><small>дизайн, разработка и видимость в Google</small></span><span class="am"><small>от</small> <b>€600</b></span><i class="ck" aria-hidden="true"></i></label>
 <label class="prw"><input type="checkbox" id="p_so" data-p="250" data-m="1" data-w="social"><i class="ti ti-brand-instagram" aria-hidden="true"></i><span class="nm"><b>контент + соцсети</b><small>фото, посты, сторис</small></span><span class="am"><small>от</small> <b>€250</b> <small>/ месяц</small></span><i class="ck" aria-hidden="true"></i></label>
@@ -106,6 +108,7 @@
 <a class="btn" id="rb" href="consultation.html">обсудить бесплатно <i class="ti ti-arrow-right"></i></a>
 <p class="fine">Ориентировочно, это не окончательный расчёт.</p></div></div>
 </div>
+<p class="see"><b>что входит:</b> <a href="branding.html">брендинг + логотип</a> <a href="websites.html">сайты + SEO</a> <a href="social-media.html">контент + соцсети</a> <a href="ads.html">реклама</a> <a href="email-marketing.html">email-маркетинг</a> <a href="marketing-strategy.html">исследования + стратегия</a></p>
 <p class="csts">Цены покрывают нашу работу. Расходы на домен, хостинг и рекламный бюджет вы оплачиваете отдельно, и мы дадим их полный список до начала.</p>
 </div>
 <section class="pay"><div class="in"><h2>как проходит оплата</h2>
@@ -146,6 +149,7 @@ $('rl').innerHTML=on.length?on.map(x=>`<li><span>${x.parentElement.querySelector
 $('rt').innerHTML=(o?row('','one-off work',o)+row('s','to start (30%)',Math.round(o*.3)):'')+(m?row('','monthly work',m,1):'');
 $('rb').href='consultation.html'+(on.length?'?want='+on.map(x=>x.dataset.w).join(','):'');
 };
+const one=(a,b)=>$(a).addEventListener('change',()=>{if($(a).checked)$(b).checked=false});one('p_lo','p_br');one('p_br','p_lo');
 B.forEach(x=>x.addEventListener('change',draw));if(B.some(x=>x.checked))draw();
 }
 </script>

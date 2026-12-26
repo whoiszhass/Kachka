@@ -223,7 +223,7 @@ let k=0;
 const vals=sel=>[...f.querySelectorAll(sel)].filter(x=>x.checked).map(x=>x.value);
 const show=i=>{k=i;panes.forEach((p,j)=>p.classList.toggle('on',j===i));st.forEach((s,j)=>{s.classList.toggle('on',j===i);s.classList.toggle('dn',j<i)});pd.parentElement.style.setProperty('--p',Math.min(i,3)/3);bk.hidden=i===0||i===3;nx.hidden=i===3;nx.innerHTML=i===2?'send request <i class="ti ti-send"></i>':'next <i class="ti ti-arrow-right"></i>';er.textContent='';const t=panes[i].querySelector('h2');if(t&&i>0){t.tabIndex=-1;t.focus({preventScroll:true})}f.scrollIntoView({behavior:'smooth',block:'start'})};
 f.addEventListener('input',()=>{er.textContent=''});
-(new URLSearchParams(location.search).get('want')||'').split(',').forEach(w=>{const g={branding:'g1',strategy:'g2',social:'g3',ads:'g4',website:'g5',email:'g7'}[w];if(g)$(g).checked=true});
+(new URLSearchParams(location.search).get('want')||'').split(',').forEach(w=>{const g={branding:'g1',strategy:'g2',social:'g3',ads:'g4',website:'g5',email:'g7'}[w];if(g)$(g).checked=true});{const n=new URLSearchParams(location.search).get('need');if(n&&$('bm'))$('bm').value=n.slice(0,200)}
 bk.addEventListener('click',()=>show(k-1));
 const v=i=>$(i).value.trim();
 f.addEventListener('submit',e=>{e.preventDefault();
