@@ -90,7 +90,7 @@ html:is([lang="uk"],[lang="ru"]) .h2o h1 .rot{display:table}
 .strip2 .set{display:flex;flex:none;align-items:center;gap:64px;padding-right:64px}
 .strip2 .set>*{flex:none}
 .strip2 img{height:34px;width:auto;filter:invert(1);opacity:.9}
-.strip2 img.cd{height:40px}.strip2 img.bu{height:44px}.strip2 img.mh{height:56px}.strip2 img.sk{height:30px}
+.strip2 img.cd{height:40px}.strip2 img.wd{height:50px}.strip2 img.bu{height:44px}.strip2 img.mh{height:56px}.strip2 img.sk{height:30px}
 .strip2 b{font-weight:900;font-size:22px;white-space:nowrap;letter-spacing:-.02em}
 .strip2 .md{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:600;white-space:nowrap}
 @media(max-width:600px){.strip2{flex-direction:column;align-items:flex-start;gap:16px}.strip2 small{box-shadow:none}}
@@ -254,9 +254,9 @@ html:is([lang="uk"],[lang="ru"]) .h2o h1 .rot{display:table}
 
 <section class="strip2" aria-label="Бренды, с которыми работала наша команда"><small>наша команда работала с</small>
 <div class="track"><div class="set">
-<img src="../assets/logo_dotcom.png" alt="Dot com"><b>Дублинский городской совет</b><img src="../assets/logo_feirm.png" alt="Feirm Supplies"><img class="cd" src="../assets/logo_cdcfe.png" alt="CDCFE"><span class="md">Maria Dwyer</span><img class="mh" src="../assets/logo_mha.png" alt="Melissa Hayward Academy"><img src="../assets/logo_dotcom.png" alt=""><b aria-hidden="true">Дублинский городской совет</b><img src="../assets/logo_feirm.png" alt=""><img class="cd" src="../assets/logo_cdcfe.png" alt=""><span class="md" aria-hidden="true">Maria Dwyer</span><img class="mh" src="../assets/logo_mha.png" alt="">
+<img src="../assets/logo_dotcom.png" alt="Dot com"><b>Дублинский городской совет</b><img class="wd" src="../assets/logo_waders.png" alt="Breeding Waders EIP"><img src="../assets/logo_feirm.png" alt="Feirm Supplies"><img class="cd" src="../assets/logo_cdcfe.png" alt="CDCFE"><span class="md">Maria Dwyer</span><img class="mh" src="../assets/logo_mha.png" alt="Melissa Hayward Academy"><img src="../assets/logo_dotcom.png" alt=""><b aria-hidden="true">Дублинский городской совет</b><img class="wd" src="../assets/logo_waders.png" alt=""><img src="../assets/logo_feirm.png" alt=""><img class="cd" src="../assets/logo_cdcfe.png" alt=""><span class="md" aria-hidden="true">Maria Dwyer</span><img class="mh" src="../assets/logo_mha.png" alt="">
 </div><div class="set" aria-hidden="true">
-<img src="../assets/logo_dotcom.png" alt=""><b>Дублинский городской совет</b><img src="../assets/logo_feirm.png" alt=""><img class="cd" src="../assets/logo_cdcfe.png" alt=""><span class="md">Maria Dwyer</span><img class="mh" src="../assets/logo_mha.png" alt=""><img src="../assets/logo_dotcom.png" alt=""><b>Дублинский городской совет</b><img src="../assets/logo_feirm.png" alt=""><img class="cd" src="../assets/logo_cdcfe.png" alt=""><span class="md">Maria Dwyer</span><img class="mh" src="../assets/logo_mha.png" alt="">
+<img src="../assets/logo_dotcom.png" alt=""><b>Дублинский городской совет</b><img class="wd" src="../assets/logo_waders.png" alt=""><img src="../assets/logo_feirm.png" alt=""><img class="cd" src="../assets/logo_cdcfe.png" alt=""><span class="md">Maria Dwyer</span><img class="mh" src="../assets/logo_mha.png" alt=""><img src="../assets/logo_dotcom.png" alt=""><b>Дублинский городской совет</b><img class="wd" src="../assets/logo_waders.png" alt=""><img src="../assets/logo_feirm.png" alt=""><img class="cd" src="../assets/logo_cdcfe.png" alt=""><span class="md">Maria Dwyer</span><img class="mh" src="../assets/logo_mha.png" alt="">
 </div></div></section>
 
 <section class="why2" id="why"><div class="in g">
@@ -308,6 +308,80 @@ html:is([lang="uk"],[lang="ru"]) .h2o h1 .rot{display:table}
 <p>От исследований и стратегии до брендинга, дизайна и реализации — мы создаём фундамент, который держится.</p>
 </div>
 </div></section>
+
+<style>
+.vm2{padding:clamp(70px,9vw,120px) 0 0;background:var(--w)}
+.vmg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.4vw,34px)}
+.vb{border:3px solid var(--k);border-radius:30px;overflow:hidden;display:flex;flex-direction:column}
+.vb .tx{padding:clamp(26px,3.2vw,46px) clamp(24px,3vw,44px) 26px;flex:1}
+.vb h2{font-size:clamp(33px,3.6vw,52px);letter-spacing:-.05em}.vb h2 small{display:block;font:500 17px/1.3 Inter,sans-serif;letter-spacing:0;margin-top:10px}
+.vb .tx p{font-size:clamp(19px,1.7vw,23px);line-height:1.4;margin:22px 0 0;max-width:32ch}
+.vb.y{background:var(--y)}.vb.k{background:var(--k);color:var(--w)}.vb.k h2{color:var(--y)}
+.sea,.st8{position:relative;height:300px;overflow:hidden}
+/* vision: the duck wakes up boring brands */
+.sea .wv{position:absolute;left:0;bottom:0;width:200%;height:92px;animation:wv2 9s linear infinite}
+.sea .wv.b{height:122px;opacity:.55;animation-duration:15s}
+.sea .bx{position:absolute;bottom:74px;width:13%;aspect-ratio:1;animation:vbob 2.8s ease-in-out infinite;animation-delay:var(--b)}
+.sea .bx i{position:absolute;inset:0;border:3px solid var(--k);border-radius:4px;background:#c9c9c4;animation:var(--n) 11s linear infinite}
+.sea .bx i::before,.sea .bx i::after{content:"";position:absolute;background:var(--k);left:24%;right:24%;height:3px;top:42%}.sea .bx i::after{top:58%;right:40%}
+@keyframes vbob{50%{transform:translateY(-7px) rotate(2deg)}}
+@keyframes vA{0%,26%{background:#c9c9c4;border-radius:4px;transform:none}29%{transform:translateY(-46px) rotate(140deg) scale(1.2)}33%,96%{background:#FF7A59;border-radius:50%;transform:rotate(360deg)}100%{background:#c9c9c4;border-radius:4px;transform:rotate(360deg)}}
+@keyframes vB{0%,42%{background:#c9c9c4;border-radius:4px;transform:none}45%{transform:translateY(-46px) rotate(-90deg) scale(1.2)}49%,96%{background:#fff;border-radius:50% 50% 0 50%;transform:rotate(-180deg)}100%{background:#c9c9c4;border-radius:4px;transform:rotate(-180deg)}}
+@keyframes vC{0%,58%{background:#c9c9c4;border-radius:4px;transform:none}61%{transform:translateY(-46px) rotate(100deg) scale(1.2)}65%,96%{background:#3E7BFA;border-radius:30% 70% 30% 70%;transform:rotate(180deg)}100%{background:#c9c9c4;border-radius:4px;transform:rotate(180deg)}}
+.sea .dk{position:absolute;bottom:52px;width:25%;left:-28%;animation:vsw 11s linear infinite}.sea .dk img{width:100%;display:block;transform:scaleX(-1);animation:none}.sea .dk span{display:block;animation:vbob 1.5s ease-in-out infinite}
+@keyframes vsw{0%{left:-6%}4%{left:-4%}84%,100%{left:112%}}
+.sea .dub{position:absolute;left:4%;bottom:60px;width:4px;height:150px;background:var(--k)}.sea .dub b{position:absolute;left:-6px;top:0;background:var(--k);color:var(--y);font-size:17px;padding:7px 13px;border-radius:8px;white-space:nowrap;transform:rotate(-4deg);transform-origin:0 50%}
+/* mission: fine to unforgettable, stop, photo, tell a friend */
+.st8{border-top:3px solid #ffffff2e}
+.st8 .flr{position:absolute;left:0;right:0;bottom:0;height:46px;background:#1e1e1c}
+.st8 .psr{position:absolute;left:50%;bottom:86px;width:min(46%,230px);height:176px;margin-left:calc(min(46%,230px)/-2);perspective:900px}
+.st8 .psr div{position:absolute;inset:0;border-radius:14px;display:grid;place-items:center;align-content:center;gap:6px;font-weight:900;letter-spacing:-.04em;backface-visibility:hidden;text-align:center}
+.st8 .a{background:#8b8b86;color:#3a3a37;font-size:34px;animation:mA 10s infinite}.st8 .z{background:var(--y);color:var(--k);font-size:clamp(17px,1.75vw,25px);animation:mZ 10s infinite}.st8 .z img{width:44%}
+@keyframes mA{0%,24%{transform:rotateY(0)}31%,95%{transform:rotateY(180deg)}100%{transform:rotateY(360deg)}}
+@keyframes mZ{0%,24%{transform:rotateY(-180deg)}31%,95%{transform:rotateY(0)}100%{transform:rotateY(180deg)}}
+.st8 .leg{position:absolute;bottom:40px;left:50%;width:6px;height:52px;background:#55554f;margin-left:-3px}
+.st8 .fl{position:absolute;inset:0;background:radial-gradient(circle at 32% 72%,#fff 0,#fff0 55%);opacity:0;animation:mF 10s infinite;pointer-events:none}@keyframes mF{0%,51%{opacity:0}52%{opacity:.75}57%,100%{opacity:0}}
+.st8 .pp{position:absolute;bottom:16px;width:46px;height:104px}
+.st8 .pp::before{content:"";position:absolute;left:8px;top:0;width:30px;height:30px;border-radius:50%;background:var(--h)}
+.st8 .pp::after{content:"";position:absolute;left:0;top:34px;width:46px;height:70px;border-radius:22px 22px 8px 8px;background:var(--c)}
+.st8 .p1{--c:#9FD3F0;--h:#f1c7a4;animation:m1 10s linear infinite}.st8 .p2{--c:#FF7A59;--h:#8a5a3c;animation:m2 10s linear infinite}.st8 .p3{--c:#fff;--h:#e8b48f;animation:m3 10s linear infinite}
+@keyframes m1{0%{left:-14%}14%,18%{left:24%}24%{left:30%}30%{left:20%}92%{left:20%}100%{left:-14%}}
+@keyframes m2{0%,30%{left:112%}44%,94%{left:72%}100%{left:112%}}
+@keyframes m3{0%,64%{left:-14%}78%,92%{left:5%}100%{left:-14%}}
+.st8 .cam{position:absolute;left:36px;top:26px;width:19px;height:30px;border-radius:5px;background:var(--k);border:3px solid var(--w);z-index:2;opacity:0;animation:mC 10s infinite}@keyframes mC{0%,43%{opacity:0;transform:translateY(20px)}47%,62%{opacity:1;transform:none}66%,100%{opacity:0;transform:translateY(20px)}}
+.st8 .sy{position:absolute;bottom:134px;font-weight:900;font-size:17px;letter-spacing:-.02em;padding:8px 13px;border-radius:14px;opacity:0;white-space:nowrap}
+.st8 .s1{left:4%;background:var(--w);color:var(--k);border-radius:14px 14px 14px 3px;animation:mS1 10s infinite}.st8 .s2{right:4%;background:#FF7A59;color:var(--k);border-radius:14px 14px 3px 14px;animation:mS2 10s infinite}
+@keyframes mS1{0%,64%{opacity:0;transform:scale(.4)}68%,90%{opacity:1;transform:none}94%,100%{opacity:0;transform:scale(.4)}}
+@keyframes mS2{0%,78%{opacity:0;transform:scale(.4)}81%,92%{opacity:1;transform:none}95%,100%{opacity:0;transform:scale(.4)}}
+.vm2:not(.go) *{animation-play-state:paused!important}
+/* how we work */
+.hw{padding:clamp(80px,10vw,140px) 0 0}
+.hw h2{font-size:clamp(44px,7vw,104px);letter-spacing:-.05em}
+.lane{position:relative;margin-top:36px;height:170px}
+.lane .dd{position:absolute;bottom:42px;left:calc(var(--p,0)*76% + 3%);width:clamp(96px,11vw,150px);z-index:2;transition:left .5s cubic-bezier(.3,.8,.4,1)}.lane .dd img{width:100%;display:block;transform:scaleX(-1)}.lane .dd span{display:block;animation:vbob 1.8s ease-in-out infinite}
+.hw .pool{background:var(--b);border-top:0;padding-bottom:clamp(60px,7vw,100px)}
+.lane svg{position:absolute;left:50%;margin-left:-50vw;bottom:-1px;width:200vw;max-width:none;height:62px;animation:wv2 12s linear infinite}
+.hw{overflow:hidden}
+.hst{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;list-style:none;margin:0;padding:24px 0 0}
+.hst li{background:var(--w);border:3px solid var(--k);border-radius:22px;padding:24px 22px 26px;transition:background .35s,transform .45s cubic-bezier(.3,1.5,.5,1),box-shadow .35s;cursor:default}
+.hst li i{font-size:38px;display:block}.hst b{display:block;font-weight:900;font-size:clamp(23px,2vw,30px);letter-spacing:-.04em;line-height:1.05;margin:16px 0 8px}.hst p{margin:0;font-size:17px;line-height:1.45}
+.hst li.on{background:var(--y);transform:translateY(-14px);box-shadow:0 8px 0 var(--k)}
+@media(max-width:860px){.vmg{grid-template-columns:minmax(0,1fr)}.st8 .z{font-size:20px}.hst{grid-template-columns:minmax(0,1fr);gap:14px}.hst li{display:grid;grid-template-columns:52px 1fr;padding:18px;gap:0 8px}.hst li i{grid-row:span 2}.hst b{margin:2px 0 4px}.hst li.on{transform:none}.lane{height:140px}.lane .dd{left:calc(var(--p,0)*62% + 3%)}}
+@media(max-width:480px){.sea,.st8{height:250px}.st8 .psr{height:128px;bottom:106px}.st8 .leg{height:70px}.st8 .z{font-size:16px}.st8 .sy{font-size:14px;bottom:128px;padding:6px 10px}.sea .bx{bottom:80px;width:15%}}
+@media(prefers-reduced-motion:reduce){.vm2 *{animation:none!important}.sea .bx i{background:#FF7A59;border-radius:50%}.sea .bx:nth-of-type(2) i{background:#fff}.sea .dk{left:8%}.st8 .a{display:none}.st8 .p1{left:20%}.st8 .p2{left:72%}.st8 .p3{left:5%}.st8 .s1{opacity:1}}
+</style>
+<section class="vm2" id="vision"><div class="in vmg">
+<div class="vb y"><div class="tx"><h2>куда мы плывём <small>(наше видение)</small></h2><p>Мир, где меньше скучных брендов. Начинаем с Дублина.</p></div>
+<div class="sea" aria-hidden="true"><svg class="wv b" viewBox="0 0 1600 122" preserveAspectRatio="none"><path fill="#9FD3F0" d="M0 26q50-26 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0V122H0Z"/></svg>
+<div class="dub"><b>Дублин</b></div><div class="bx" style="left:28%;--b:0s;--n:vA"><i></i></div><div class="bx" style="left:52%;--b:-.9s;--n:vB"><i></i></div><div class="bx" style="left:76%;--b:-1.7s;--n:vC"><i></i></div><div class="dk"><span><img src="../assets/duck.png" alt=""></span></div>
+<svg class="wv" viewBox="0 0 1600 92" preserveAspectRatio="none"><path fill="#5FA9D6" d="M0 22q50-22 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0V92H0Z"/></svg></div></div>
+<div class="vb k"><div class="tx"><h2>что мы делаем каждый день <small>(наша миссия)</small></h2><p>Мы превращаем маленькие бренды из «нормально» в незабываемые, чтобы люди останавливались, фотографировали и рассказывали друзьям.</p></div>
+<div class="st8" aria-hidden="true"><div class="flr"></div><div class="leg"></div><div class="psr"><div class="a">нормально.</div><div class="z"><img src="../assets/duck.png" alt=""><span>незабываемо</span></div></div><span class="pp p1"><i class="cam"></i></span><span class="pp p2"></span><span class="pp p3"></span><span class="sy s1">смотри!</span><span class="sy s2">а где это?</span><div class="fl"></div></div></div>
+</div>
+<div class="hw" id="hw"><div class="in"><h2>как мы работаем</h2><div class="lane" aria-hidden="true"><div class="dd"><span><img src="../assets/duck.png" alt=""></span></div><svg viewBox="0 0 1600 62" preserveAspectRatio="none"><path fill="#9FD3F0" d="M0 24q50-24 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0V62H0Z"/></svg></div></div>
+<div class="pool"><div class="in"><ol class="hst"><li><i class="ti ti-message-circle" aria-hidden="true"></i><b>бесплатный разговор</b><p>Расскажите, что вам нужно. Без давления и обязательств.</p></li><li><i class="ti ti-file-text" aria-hidden="true"></i><b>понятная цена</b><p>Работа, цена, сроки и дополнительные расходы письменно.</p></li><li><i class="ti ti-pencil" aria-hidden="true"></i><b>мы делаем</b><p>Вы видите работу на раннем этапе. Два круга правок включены.</p></li><li><i class="ti ti-gift" aria-hidden="true"></i><b>всё ваше</b><p>Вы оплачиваете остаток и получаете финальные файлы.</p></li></ol></div></div></div>
+</section>
+<!--/vm-->
 
 <style>
 .reel2{padding:110px 0;background:var(--k);color:var(--w)}
@@ -463,16 +537,18 @@ else new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis&&!user)tl.pla
 
 
 <section class="pl2" id="projects"><div class="in">
-<div class="top"><h2>наши проекты</h2><p style="margin:0;max-width:36ch;font-size:17px">Восемь брендов — восемь миров. Наведите на проект, чтобы заглянуть, нажмите, чтобы войти.</p></div>
+<div class="top"><h2>наши проекты</h2><p style="margin:0;max-width:36ch;font-size:17px">Десять проектов, десять миров. Наведите, чтобы подсмотреть, нажмите, чтобы зайти.</p></div>
 <div class="plist" id="plist">
 <a class="prow" href="dot-com.html" style="--c:#0b0b0b;--t:#2433FF" data-img="../assets/p_dotcom.jpg"><span class="n">01</span><img class="th" src="../assets/p_dotcom.jpg" alt="Модель в футболке Dot com" loading="lazy"><b>Dot com</b><span class="ty">стритвир-бренд</span><i class="ti ti-arrow-right ar"></i></a>
-<a class="prow" href="dublin-city-council.html" style="--c:#12305C;--t:#3FB3BE" data-img="../assets/p_dcc.jpg"><span class="n">02</span><img class="th" src="../assets/p_dcc.jpg" alt="Визитки Smart Dublin" loading="lazy"><b>Дублинский городской совет</b><span class="ty">Стажировка в Smart Dublin</span><i class="ti ti-arrow-right ar"></i></a>
-<a class="prow" href="feirm.html" style="--c:#231A1E;--t:#fff" data-img="../assets/p_feirm.jpg"><span class="n">03</span><img class="th" src="../assets/p_feirm.jpg" alt="Команда презентует маркетинговый план Feirm" loading="lazy"><b>Feirm Supplies</b><span class="ty">маркетинговый план</span><i class="ti ti-arrow-right ar"></i></a>
-<a class="prow" href="cdcfe.html" style="--c:#EC572E;--t:#fff" data-img="../assets/p_cdcfe.jpg"><span class="n">04</span><img class="th" src="../assets/p_cdcfe.jpg" alt="Студенческие билеты CDCFE" loading="lazy"><b>CDCFE</b><span class="ty">брендинг колледжа</span><i class="ti ti-arrow-right ar"></i></a>
-<a class="prow" href="buomo.html" style="--c:#ED1C24;--t:#fff" data-img="../assets/p_buomo_tote.jpg"><span class="n">05</span><img class="th" src="../assets/p_buomo_tote.jpg" alt="Красный шопер Buomo" loading="lazy"><b>Buomo</b><span class="ty">кофейня, концепт-проект</span><i class="ti ti-arrow-right ar"></i></a>
-<a class="prow" href="maria-dwyer.html" style="--c:#173F36;--t:#C7A76B" data-img="../assets/p_maria.jpg"><span class="n">06</span><img class="th" src="../assets/p_maria.jpg" alt="Печатный флаер Maria Dwyer" loading="lazy"><b>Maria Dwyer</b><span class="ty">цвет и стиль</span><i class="ti ti-arrow-right ar"></i></a>
-<a class="prow" href="melissa-hayward-academy.html" style="--c:#D70000;--t:#FDE8EA" data-img="../assets/p_mha.jpg"><span class="n">07</span><img class="th" src="../assets/p_mha.jpg" alt="Постер Melissa Hayward Academy" loading="lazy"><b>Melissa Hayward</b><span class="ty">академия наращивания волос</span><i class="ti ti-arrow-right ar"></i></a>
-<a class="prow" href="sknn.html" style="--c:#D9694F;--t:#fff" data-img="../assets/p_sknn.jpg"><span class="n">08</span><img class="th" src="../assets/p_sknn.jpg" alt="Постер sknn. с сияющим лицом" loading="lazy"><b>sknn.</b><span class="ty">бьюти-бренд, концепт-проект</span><i class="ti ti-arrow-right ar"></i></a>
+<a class="prow" href="hidden-homes.html" style="--c:#1d3a26;--t:#f0b870" data-img="../assets/p_waders.jpg"><span class="n">02</span><img class="th" src="../assets/p_waders.jpg" alt="Знак Before You Step на воротах поля" loading="lazy"><b>Hidden Homes</b><span class="ty">кампания для Breeding Waders</span><i class="ti ti-arrow-right ar"></i></a>
+<a class="prow" href="dublin-city-council.html" style="--c:#12305C;--t:#3FB3BE" data-img="../assets/p_dcc.jpg"><span class="n">03</span><img class="th" src="../assets/p_dcc.jpg" alt="Визитки Smart Dublin" loading="lazy"><b>Дублинский городской совет</b><span class="ty">Стажировка в Smart Dublin</span><i class="ti ti-arrow-right ar"></i></a>
+<a class="prow" href="feirm.html" style="--c:#231A1E;--t:#fff" data-img="../assets/p_feirm.jpg"><span class="n">04</span><img class="th" src="../assets/p_feirm.jpg" alt="Команда презентует маркетинговый план Feirm" loading="lazy"><b>Feirm Supplies</b><span class="ty">маркетинговый план</span><i class="ti ti-arrow-right ar"></i></a>
+<a class="prow" href="cdcfe.html" style="--c:#EC572E;--t:#fff" data-img="../assets/p_cdcfe.jpg"><span class="n">05</span><img class="th" src="../assets/p_cdcfe.jpg" alt="Студенческие билеты CDCFE" loading="lazy"><b>CDCFE</b><span class="ty">брендинг колледжа</span><i class="ti ti-arrow-right ar"></i></a>
+<a class="prow" href="buomo.html" style="--c:#ED1C24;--t:#fff" data-img="../assets/p_buomo_tote.jpg"><span class="n">06</span><img class="th" src="../assets/p_buomo_tote.jpg" alt="Красный шопер Buomo" loading="lazy"><b>Buomo</b><span class="ty">кофейня, концепт-проект</span><i class="ti ti-arrow-right ar"></i></a>
+<a class="prow" href="maria-dwyer.html" style="--c:#173F36;--t:#C7A76B" data-img="../assets/p_maria.jpg"><span class="n">07</span><img class="th" src="../assets/p_maria.jpg" alt="Печатный флаер Maria Dwyer" loading="lazy"><b>Maria Dwyer</b><span class="ty">цвет и стиль</span><i class="ti ti-arrow-right ar"></i></a>
+<a class="prow" href="melissa-hayward-academy.html" style="--c:#D70000;--t:#FDE8EA" data-img="../assets/p_mha_team.jpg"><span class="n">08</span><img class="th" src="../assets/p_mha_team.jpg" alt="Наша команда с Мелиссой Хейворд" loading="lazy"><b>Melissa Hayward</b><span class="ty">академия наращивания волос</span><i class="ti ti-arrow-right ar"></i></a>
+<a class="prow" href="rapid-response-glove.html" style="--c:#33494c;--t:#e4f222" data-img="../assets/p_glove.jpg"><span class="n">09</span><img class="th" src="../assets/p_glove.jpg" alt="Жасмин в жёлтой каске с брошюрой перчатки" loading="lazy"><b>Rapid Response Glove</b><span class="ty">запуск прототипа</span><i class="ti ti-arrow-right ar"></i></a>
+<a class="prow" href="sknn.html" style="--c:#D9694F;--t:#fff" data-img="../assets/p_sknn.jpg"><span class="n">10</span><img class="th" src="../assets/p_sknn.jpg" alt="Постер sknn. с сияющим лицом" loading="lazy"><b>sknn.</b><span class="ty">бьюти-бренд, концепт-проект</span><i class="ti ti-arrow-right ar"></i></a>
 </div>
 </div><div class="peek" id="peek" aria-hidden="true"><img alt=""></div></section>
 
@@ -550,6 +626,13 @@ const hl=()=>{const r=mw.getBoundingClientRect(),vh=innerHeight,p=Math.min(1,Mat
 if(RM)sp.forEach(s=>s.classList.add('lit'));else{addEventListener('scroll',hl,{passive:true});hl()}
 /* stack */
 io($('stack'),()=>$('stack').classList.add('go'),.35);
+/* how we work */
+{const v=$('vision'),hw=$('hw'),ls=[...hw.querySelectorAll('.hst li')];io(v.querySelector('.vmg'),()=>v.classList.add('go'),.25);
+let hv=-1;const set=p=>{hw.style.setProperty('--p',p);const k=Math.min(3,Math.floor(p*3.999));ls.forEach((l,i)=>l.classList.toggle('on',i===k))};
+const sw=()=>{if(hv>=0)return;const l=hw.querySelector('.hst').getBoundingClientRect(),H=innerHeight,one=innerWidth>860,a=one?H*.95:H*.7,b=one?H*.32:H*.55-l.height;set(Math.min(1,Math.max(0,(a-l.top)/(a-b))))};
+ls.forEach((l,i)=>{l.addEventListener('mouseenter',()=>{hv=i;set(i/3)});l.addEventListener('mouseleave',()=>{hv=-1})});
+if(RM)set(0);else{addEventListener('scroll',sw,{passive:true});sw()}}
+/* /how */
 /* projects */
 const pk=$('peek'),pki=pk.querySelector('img');let mx=0,my=0,cx=0,cy=0,run=false;
 const loop=()=>{cx+=(mx-cx)*.18;cy+=(my-cy)*.18;pk.style.left=cx+'px';pk.style.top=cy+'px';if(run)requestAnimationFrame(loop)};

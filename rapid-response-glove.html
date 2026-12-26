@@ -117,11 +117,11 @@ main.gv{background:var(--pp);color:var(--in);font-family:Archivo,Inter,sans-seri
 <script type="module">
 const $=i=>document.getElementById(i),box=$('gl'),out=$('go'),TX=Object.fromEntries([...document.querySelectorAll('#gtx li')].map(e=>[e.dataset.t,e.textContent]));
 const dots=[...box.querySelectorAll('[data-part]')],pb=[...document.querySelectorAll('#prt button')];let G;
-const base=new URL(document.querySelector('.lg img').getAttribute('src').replace('assets/glove/logo.png',''),location.href);
+const base=new URL(document.querySelector('.lg img').getAttribute('src').split('assets')[0]||'./',location.href);
 const see=()=>{const q=box.getBoundingClientRect();if(q.top<40||q.bottom>innerHeight+60)box.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
 const pick=k=>{see();G.look(k||null);out.textContent=TX[k];pb.forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k&&k!==''));dots.forEach(d=>d.classList.toggle('on',d.dataset.part===k))};
-const start=async()=>{try{const m=await import(new URL('glove3d.js',base).href);G=await m.glove(box,{url:new URL('assets/glove/glove.bin',base).href,still:matchMedia('(prefers-reduced-motion:reduce)').matches,onPick:(a,s)=>{if(TX[s])out.textContent=TX[s]}});$('gld').remove();dots.forEach(d=>{d.hidden=false;d.onclick=()=>pick(d.dataset.part)});pb.forEach(b=>b.onclick=()=>pick(b.dataset.k));$('dm').onclick=()=>{pb.forEach(b=>b.setAttribute('aria-pressed',false));dots.forEach(d=>d.classList.remove('on'));out.textContent=TX.scan;see();G.demo()}}
-catch(e){const i=new Image;i.src=new URL('assets/glove/prototype.jpg',base).href;i.alt='The glove prototype';$('gld').replaceWith(i);document.querySelector('.pan').hidden=true}};
+const start=async()=>{try{const m=await import(new URL('glove3d.js',base).href);G=await m.glove(box,{url:new URL('assets'+'/glove/glove.bin',base).href,still:matchMedia('(prefers-reduced-motion:reduce)').matches,onPick:(a,s)=>{if(TX[s])out.textContent=TX[s]}});$('gld').remove();dots.forEach(d=>{d.hidden=false;d.onclick=()=>pick(d.dataset.part)});pb.forEach(b=>b.onclick=()=>pick(b.dataset.k));$('dm').onclick=()=>{pb.forEach(b=>b.setAttribute('aria-pressed',false));dots.forEach(d=>d.classList.remove('on'));out.textContent=TX.scan;see();G.demo()}}
+catch(e){const i=new Image;i.src=new URL('assets'+'/glove/prototype.jpg',base).href;i.alt='The glove prototype';$('gld').replaceWith(i);document.querySelector('.pan').hidden=true}};
 start();
 </script>
 <script src="site.js"></script>
