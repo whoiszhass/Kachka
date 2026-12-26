@@ -73,6 +73,7 @@ html:not([lang=en]) .ch2 .big{width:min(22vw,280px);top:auto;bottom:40px}
 .opts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .opt{position:relative;border:2.5px solid var(--k);border-radius:18px;padding:18px;cursor:pointer;display:flex;flex-direction:column;gap:8px;font-weight:700;transition:transform .2s,box-shadow .2s,background .2s;min-height:110px}
 .opt input{position:absolute;opacity:0;width:0;height:0}
+.opt:has(#g6){grid-column:1/-1;min-height:0}
 .opt i{font-size:30px}
 .opt small{font-weight:500;opacity:.7;font-size:13px}
 .opt:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--k)}
@@ -140,6 +141,7 @@ button:disabled{opacity:.6;cursor:wait}
 <label class="opt"><input type="checkbox" id="g3" value="social media"><i class="ti ti-brand-instagram"></i>social media<small>content, growth</small></label>
 <label class="opt"><input type="checkbox" id="g4" value="ads"><i class="ti ti-speakerphone"></i>ads<small>Meta, Google</small></label>
 <label class="opt"><input type="checkbox" id="g5" value="website and SEO"><i class="ti ti-world-www"></i>website and SEO<small>Wix, Shopify, custom</small></label>
+<label class="opt"><input type="checkbox" id="g7" value="email marketing"><i class="ti ti-mail-fast"></i>email marketing<small>newsletters, offers</small></label>
 <label class="opt"><input type="checkbox" id="g6" value="not sure yet"><i class="ti ti-help-hexagon"></i>not sure yet<small>let's figure it out</small></label>
 </div>
 </div>
@@ -221,7 +223,7 @@ let k=0;
 const vals=sel=>[...f.querySelectorAll(sel)].filter(x=>x.checked).map(x=>x.value);
 const show=i=>{k=i;panes.forEach((p,j)=>p.classList.toggle('on',j===i));st.forEach((s,j)=>{s.classList.toggle('on',j===i);s.classList.toggle('dn',j<i)});pd.parentElement.style.setProperty('--p',Math.min(i,3)/3);bk.hidden=i===0||i===3;nx.hidden=i===3;nx.innerHTML=i===2?'send request <i class="ti ti-send"></i>':'next <i class="ti ti-arrow-right"></i>';er.textContent='';const t=panes[i].querySelector('h2');if(t&&i>0){t.tabIndex=-1;t.focus({preventScroll:true})}f.scrollIntoView({behavior:'smooth',block:'start'})};
 f.addEventListener('input',()=>{er.textContent=''});
-(new URLSearchParams(location.search).get('want')||'').split(',').forEach(w=>{const g={branding:'g1',strategy:'g2',social:'g3',ads:'g4',website:'g5'}[w];if(g)$(g).checked=true});
+(new URLSearchParams(location.search).get('want')||'').split(',').forEach(w=>{const g={branding:'g1',strategy:'g2',social:'g3',ads:'g4',website:'g5',email:'g7'}[w];if(g)$(g).checked=true});
 bk.addEventListener('click',()=>show(k-1));
 const v=i=>$(i).value.trim();
 f.addEventListener('submit',e=>{e.preventDefault();

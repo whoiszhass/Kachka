@@ -67,7 +67,7 @@
 .rc .tt>span:last-child{white-space:nowrap;text-align:right}.rc .tt>span>span{font-size:14px;font-weight:500;letter-spacing:0}
 .rc .fine{font-size:13px;opacity:.75;margin:12px 0 0}
 .csts{font-size:19px;max-width:70ch;margin:8px 0 100px;border-left:8px solid var(--y);padding:4px 0 4px 20px}
-.csts:has(+.em2){margin-bottom:22px}
+.am .ask{font-size:16px;font-weight:700;opacity:1}
 .rl2{margin:28px 0 0;padding-left:22px;font-size:18px;display:grid;gap:8px}
 .pay{background:var(--y);border-top:3px solid var(--k);border-bottom:3px solid var(--k);padding:100px 0}
 .pay h2,.inc h2{font-size:clamp(40px,6vw,88px);letter-spacing:-.05em;margin-bottom:36px}
@@ -97,6 +97,7 @@
 <label class="prw"><input type="checkbox" id="p_we" data-p="600" data-m="0" data-w="website"><i class="ti ti-world-www" aria-hidden="true"></i><span class="nm"><b>сайт + SEO</b><small>дизайн, розробка й видимість у Google</small></span><span class="am"><small>від</small> <b>€600</b></span><i class="ck" aria-hidden="true"></i></label>
 <label class="prw"><input type="checkbox" id="p_so" data-p="250" data-m="1" data-w="social"><i class="ti ti-brand-instagram" aria-hidden="true"></i><span class="nm"><b>контент + соцмережі</b><small>фото, пости, сторіз</small></span><span class="am"><small>від</small> <b>€250</b> <small>/ місяць</small></span><i class="ck" aria-hidden="true"></i></label>
 <label class="prw"><input type="checkbox" id="p_ad" data-p="150" data-m="1" data-w="ads"><i class="ti ti-speakerphone" aria-hidden="true"></i><span class="nm"><b>реклама</b><small>Google або соцмережі, плюс ваш рекламний бюджет</small></span><span class="am"><small>від</small> <b>€150</b> <small>/ місяць</small></span><i class="ck" aria-hidden="true"></i></label>
+<label class="prw"><input type="checkbox" id="p_em" data-p="0" data-m="2" data-w="email"><i class="ti ti-mail-fast" aria-hidden="true"></i><span class="nm"><b>email-маркетинг</b><small>розсилки, вітальні листи, пропозиції</small></span><span class="am"><small class="ask">ціна за запитом</small></span><i class="ck" aria-hidden="true"></i></label>
 </div>
 <div class="rcw"><img src="../assets/duck-clean.png" alt="">
 <div class="rc" aria-live="polite"><h2>ваш чек</h2>
@@ -106,7 +107,6 @@
 <p class="fine">Орієнтовно, це не остаточний розрахунок.</p></div></div>
 </div>
 <p class="csts">Ціни покривають нашу роботу. Витрати на домен, хостинг і рекламний бюджет ви оплачуєте окремо, і ми надамо їх повний список до початку.</p>
-<p class="csts em2">Email-маркетинг: розкажіть, що вам потрібно, і ми назвемо ціну.</p>
 </div>
 <section class="pay"><div class="in"><h2>як відбувається оплата</h2>
 <div class="w"><h3>більшість проєктів</h3><p>Два платежі.</p><div class="br3"><div style="--f:32"><b>30%</b><span>на старті</span></div><div style="--f:68"><b>70%</b><span>перед передачею фінальних файлів</span></div></div></div>
@@ -142,7 +142,7 @@ const $=i=>document.getElementById(i),B=[...document.querySelectorAll('.prw inpu
 const draw=()=>{
 const on=B.filter(x=>x.checked),sum=m=>on.filter(x=>x.dataset.m===m).reduce((a,x)=>a+ +x.dataset.p,0),o=sum('0'),m=sum('1');
 const row=(c,l,v,mo)=>`<div class="tt ${c}"><span>${l}</span><span><span>from</span> €${v}${mo?' <span>/ month</span>':''}</span></div>`;
-$('rl').innerHTML=on.length?on.map(x=>`<li><span>${x.parentElement.querySelector('.nm b').textContent}</span><span>€${x.dataset.p}${x.dataset.m==='1'?' <span>/ month</span>':''}</span></li>`).join('')+(on.some(x=>x.dataset.w==='ads')?'<li class="em"><span>+ ad budget</span></li>':''):e;
+$('rl').innerHTML=on.length?on.map(x=>`<li><span>${x.parentElement.querySelector('.nm b').textContent}</span>${x.dataset.m==='2'?'<span>price on request</span>':`<span>€${x.dataset.p}${x.dataset.m==='1'?' <span>/ month</span>':''}</span>`}</li>`).join('')+(on.some(x=>x.dataset.w==='ads')?'<li class="em"><span>+ ad budget</span></li>':''):e;
 $('rt').innerHTML=(o?row('','one-off work',o)+row('s','to start (30%)',Math.round(o*.3)):'')+(m?row('','monthly work',m,1):'');
 $('rb').href='consultation.html'+(on.length?'?want='+on.map(x=>x.dataset.w).join(','):'');
 };
