@@ -165,7 +165,7 @@ main.mh{background:var(--cr);color:var(--ink)}
 <div>
 <div class="crumb"><a href="index.html#projects">проекты</a> / 07</div>
 <span class="old">H.E.T.I</span>
-<h1><span id="nm" aria-label="Melissa Hayward Academy."></span><span class="cur" aria-hidden="true"></span></h1>
+<h1><span id="nm" aria-label="Melissa Hayward Academy.">Melissa Hayward Academy.</span><span class="cur" aria-hidden="true"></span></h1>
 <p class="sub">Ребрендинг и маркетинговый план для награждённого тренера по наращиванию волос: от «Hair Extension Training Ireland» к собственному имени и лицу.</p>
 <div class="meta"><span>ребрендинг</span><span>логотип</span><span>редизайн сайта</span><span>соцсети</span><span>Реклама в Instagram и email</span></div>
 </div>
@@ -270,7 +270,7 @@ const RM=matchMedia('(prefers-reduced-motion:reduce)').matches,$=i=>document.get
 const io=(el,fn,t=.3)=>new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){fn();o.disconnect()}},{threshold:t}).observe(el);
 /* name typing */
 const nm=$('nm'),T='Melissa Hayward Academy.';$('mhh').classList.add('go');
-if(RM)nm.textContent=T;else{let i=0;setTimeout(()=>{const t=setInterval(()=>{nm.textContent=T.slice(0,++i);if(i>=T.length)clearInterval(t)},70)},1200)}
+if(RM)nm.textContent=T;else{let i=0;nm.textContent='';setTimeout(()=>{const t=setInterval(()=>{nm.textContent=T.slice(0,++i);if(i>=T.length)clearInterval(t)},70)},1200)}
 /* sliders */
 document.querySelectorAll('.ba').forEach(ba=>{const r=ba.querySelector('input');const set=v=>ba.style.setProperty('--x',v+'%');r.addEventListener('input',()=>set(r.value));set(r.value);
 if(!RM){let done=false;const o=new IntersectionObserver(es=>{if(!es[0].isIntersecting||done)return;done=true;o.disconnect();let t=0;const s=setInterval(()=>{t+=1;const v=50+Math.sin(t/12)*30;if(t>75||r.dataset.touched){clearInterval(s);if(!r.dataset.touched){r.value=50;set(50)}return}r.value=v;set(v)},16)},{threshold:.5});o.observe(ba);r.addEventListener('pointerdown',()=>r.dataset.touched=1);r.addEventListener('keydown',()=>r.dataset.touched=1)}});
