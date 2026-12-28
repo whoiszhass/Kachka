@@ -69,7 +69,7 @@ function open(details){
   box=document.createElement('section');box.className='ckb';box.setAttribute('aria-label','cookie choices');
   const on=k=>choice&&choice[k]?' checked':'';
   box.innerHTML=`<img class="dk" src="${here}assets/duck-clean.png" alt=""><div class="sc"><h2>quack, cookies?</h2>
-<p><span>${hasM?"We'd like to use cookies to see what works on our site and in our ads. Your choice, and the site works either way.":"We'd like to use Google Analytics cookies to see which pages people like. Your choice, and the site works either way."}</span> <a href="privacy.html#cookies">read more</a></p>
+<p><span>${hasM?"We'd like to use cookies to see what works on our site and in our ads. Your choice, and the site works either way.":"We'd like to use Google Analytics cookies to see which pages people like. Your choice, and the site works either way."}</span> <a href="privacy#cookies">read more</a></p>
 <div class="ops"${details?'':' hidden'}>
 <label><b>necessary</b><small>remembers your language and this choice</small><input type="checkbox" checked disabled></label>
 ${hasA?`<label><b>analytics</b><small>shows us which pages people like</small><input type="checkbox" id="cka"${on('a')}></label>`:''}
@@ -85,7 +85,7 @@ ${hasM?`<label><b>advertising</b><small>shows us if our ads work</small><input t
 }
 function init(){
   document.head.append(css);
-  const l=document.querySelector('footer a[href="terms.html"]');
+  const l=document.querySelector('footer a[href="terms"]');
   if(l){const li=document.createElement('li'),a=document.createElement('a');a.href='#';a.textContent='cookie settings';
     a.addEventListener('click',e=>{e.preventDefault();back=a;open(true);box.querySelector('button').focus()});li.append(a);l.closest('ul').append(li)}
   if(choice)google(choice);else open(false);

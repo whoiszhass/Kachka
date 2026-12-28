@@ -1,3 +1,16 @@
+/* clean addresses: kachka.ie/pricing instead of kachka.ie/pricing.html */
+if(/(^|\.)kachka\.ie$/.test(location.hostname)){
+const c=location.pathname.replace(/index\.html$/,'').replace(/\.html$/,''),h=location.hash==='#top'?'':location.hash;
+if(c!==location.pathname||h!==location.hash)history.replaceState(null,'',c+location.search+h);
+}
+/* the logo on the page you are already on: just go up */
+document.querySelectorAll('nav a.logo').forEach(a=>a.addEventListener('click',e=>{
+if(e.metaKey||e.ctrlKey||e.shiftKey)return;
+const u=new URL(a.href),p=x=>x.replace(/index\.html$/,'');
+if(p(u.pathname)!==p(location.pathname))return;
+e.preventDefault();scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+history.replaceState(null,'',location.pathname+location.search);
+}));
 {
 document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.lang button').forEach(x=>x.classList.toggle('on',x.textContent===b.textContent))}));
 const nav=document.querySelector('nav'),bg=document.getElementById('burger');

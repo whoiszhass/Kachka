@@ -86,7 +86,7 @@ def build(page, lang):
     h = re.sub(r'(?<![\w/.\-])assets/', '../assets/', h)
     h = re.sub(r'((?:src|href)=")((?:site|i18n|consent|service)\.(?:js|css)|favicon\.ico)"', r'\1../\2"', h)
     for l, d in (('en', ''), ('uk', 'ua/'), ('ru', 'ru/')):
-        h = h.replace(f'<a href="{d}{page}" hreflang="{l}"', f'<a href="{page if l == lang else "../" + d + page}" hreflang="{l}"')
+        h = h.replace(f'<a href="{(d + slug) or "./"}" hreflang="{l}"', f'<a href="{(slug or "./") if l == lang else "../" + d + slug}" hreflang="{l}"')
     for a, b in (('uk', 'UA'), ('ru', 'RU')):
         if a == lang:
             h = h.replace('<button class="on">EN</button>', '<button>EN</button>').replace(f'<button>{b}</button>', f'<button class="on">{b}</button>')
