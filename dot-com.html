@@ -198,6 +198,22 @@ main.dc::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;o
 .pics img{border-radius:4px;display:block;min-width:0}
 .pics .full{flex:1 1 0;width:100%}
 .pics .tall{flex:1 1 0;width:100%;aspect-ratio:3/4;object-fit:cover}
+/*ds*/.chp.wide1.on{grid-template-columns:minmax(0,1fr)}
+.lap{position:relative;margin:0 auto;max-width:1120px}.lsc{background:#17171a;border:1px solid #3a3a40;border-radius:22px 22px 0 0;padding:clamp(9px,1.4vw,18px) clamp(9px,1.4vw,18px) 0}
+.lbs{display:block;height:20px;margin:0 -3.5%;background:linear-gradient(#d8d8dc,#8d8d94);border-radius:3px 3px 18px 18px}
+.dsite{container-type:inline-size;height:min(64vh,620px);overflow-y:auto;background:#fff;color:#000;font-family:Helvetica,Arial,sans-serif;border-radius:6px 6px 0 0;scrollbar-width:thin;scrollbar-color:#999 #eee;position:relative}
+.dsite:focus-visible{outline:4px solid #2433FF}
+.dsite button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:12px 8px;min-height:44px}.dsite img{display:block;width:100%;height:auto;border-radius:0}.dsite p{font-size:max(14px,1.25cqw);line-height:1.6;color:#555;margin:0;max-width:none}
+.dh1{position:sticky;top:0;z-index:3;background:#fff;border-bottom:1px solid #ddd;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:4px 2.4cqw;font-size:14px}.dl{font-size:max(22px,3cqw);letter-spacing:-.02em}.dl span{color:#777}.dn{display:flex;gap:8px}.dn.r{justify-content:flex-end}
+.dhe{display:grid;grid-template-columns:1fr 1fr .62fr;align-items:center}.dhe>img{aspect-ratio:2/3;object-fit:cover}.dhe>div{padding:2cqw}.dhe b{font-size:max(19px,2.7cqw);line-height:1.12;display:block;margin-bottom:12px}
+.dsite .dab{background:#000;color:#fff;font-weight:700;font-size:13px;padding:12px 20px;margin-top:18px}.dsite .dab:hover{background:#2433FF}
+.dwe{font-weight:700;font-size:max(17px,1.75cqw);line-height:1.35;padding:8cqw 5cqw}
+.dpr{display:grid;grid-template-columns:1fr 1fr .9fr;gap:6px;align-items:center;padding:0 3cqw}.dpr>div{text-align:right;padding-left:2cqw}.dpr b{font-size:max(19px,2.1cqw);line-height:1.15;display:block}.dpr strong{display:block;margin:10px 0;color:#444}.dpr p+p{margin-top:12px}
+.dgr{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-top:8cqw}.dgr img{aspect-ratio:2/3;object-fit:cover}
+.dsite .dlg{width:max(90px,10cqw);margin:7cqw auto}.dft{display:flex;gap:16cqw;padding:3cqw 5cqw;font-size:14px}.dft b,.dft span{display:block;margin-bottom:12px}.dbt{border-top:1px solid #ddd;margin:0 5cqw;padding:22px 0 30px;font-size:13px;color:#555}
+.chp .lcp{font-size:16px;margin:18px 0 0;opacity:.85}
+@container(max-width:640px){.dh1{grid-template-columns:1fr auto}.dh1 .dn:not(.r){display:none}.dhe{grid-template-columns:1fr 1fr}.dhe>div{grid-column:1/-1;padding:24px 18px 10px}.dpr{grid-template-columns:1fr 1fr}.dpr>div{grid-column:1/-1;text-align:left;padding:22px 4px}.dgr{grid-template-columns:1fr 1fr}.dwe{padding:44px 18px}}
+/*/ds*/
 @media(max-width:860px){.chp.on{grid-template-columns:1fr}.pics{flex-wrap:wrap}.pics .full{flex-basis:100%}}
 
 /* wins */
@@ -330,7 +346,15 @@ main.dc::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;o
 <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><span>02</span>social commerce</button>
 <button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1"><span>03</span>pop-ups</button>
 </div>
-<div class="chp on" role="tabpanel" id="p1" aria-labelledby="t1"><p>A pre-order website first, to test demand before production and keep stock risk low.</p><div class="pics"><img class="full" src="assets/dotcom/web1.jpg" alt="Dot com pre-order website homepage" loading="lazy"><img class="full" src="assets/dotcom/web2.jpg" alt="Dot com product page for the graphic t-shirt" loading="lazy"></div></div>
+<div class="chp on wide1" role="tabpanel" id="p1" aria-labelledby="t1"><p>A pre-order website first, to test demand before production and keep stock risk low. Go ahead, scroll it.</p><div><div class="lap"><div class="lsc"><div class="dsite" id="ds" tabindex="0" role="group" aria-label="Dot com pre-order website, scroll to look around" data-noscroll>
+<div class="dh1"><div class="dl">.com <span>PRE-ORDER</span></div><div class="dn"><button type="button" data-to="0">HOME</button><button type="button" data-to="1">ABOUT</button><button type="button" data-to="2">PROJECT</button></div><div class="dn r"><span id="dbag">SHOPPING BAG (<b>0</b>)</span></div></div>
+<div class="dhe"><img src="assets/dotcom/lb19.jpg" alt="Model in the front print t-shirt on a windowsill"><img src="assets/dotcom/lb11.jpg" alt="Back print t-shirt in a brick tunnel"><div><b>DESIGNED BY UKRAINIANS</b><p>WORN EVERYWHERE | ONLINE PRE-ORDER</p><button type="button" class="dab">ADD TO BASKET</button></div></div>
+<div class="dwe">We are DOT COM, a Ukrainian brand built on quality, design, and a deep connection with our community. We don't just make clothes, we create a vibe. Designed by Ukrainians | Worn Everywhere.</div>
+<div class="dpr"><img src="assets/dotcom/tee_f.jpg" alt="Front of the Dot com t-shirt" loading="lazy"><img src="assets/dotcom/tee_b.jpg" alt="Back of the Dot com t-shirt" loading="lazy"><div><b>DOT COM GRAPHIC T-SHIRT</b><strong>€36</strong><p>DOT COM is more than streetwear, it's a statement. Rooted in culture and built for the streets, our pieces carry subtle nods to where we come from while staying fresh for everyone.</p><p>100% cotton</p><button type="button" class="dab">ADD TO BASKET</button></div></div>
+<div class="dgr"><img src="assets/dotcom/lb19.jpg" alt="Sitting on a windowsill" loading="lazy"><img src="assets/dotcom/lb11.jpg" alt="Walking in a tunnel" loading="lazy"><img src="assets/dotcom/lb14.jpg" alt="Front print close-up" loading="lazy"><img src="assets/dotcom/lb1.jpg" alt="Crossing the street" loading="lazy"><img src="assets/dotcom/lb10.jpg" alt="Back print on the stairs" loading="lazy"><img src="assets/dotcom/lb3.jpg" alt="Back print by a window" loading="lazy"></div>
+<img class="dlg" src="assets/logo_dotcom.png" alt="dot com">
+<div class="dft"><div><b>HELP</b><span>CONTACT</span><span>SHIPPING</span><span>MY PURCHASES</span></div><div><b>FOLLOW US</b><span>Instagram</span><span>TikTok</span></div></div><div class="dbt">ENGLISH | © ALL RIGHTS RESERVED</div>
+</div></div><i class="lbs" aria-hidden="true"></i></div><p class="lcp">The real design, rebuilt so you can scroll it. It's a demo, so nothing gets ordered.</p></div></div>
 <div class="chp" role="tabpanel" id="p2" aria-labelledby="t2"><p>Instagram Reels explain the symbols, show drop countdowns, behind the scenes and daily fits. TikTok uses trends and a playful voice, and the brand comments beyond its own posts. Both lean on micro-influencers and customers’ own outfit posts.</p><div class="pics"><img class="full" src="assets/dotcom/phone.jpg" alt="Dot com Instagram profile on a phone" loading="lazy"><img class="tall" src="assets/dotcom/ig.jpg" alt="Dot com Instagram grid concept" loading="lazy"><img class="tall" src="assets/dotcom/tiktok.jpg" alt="Dot com TikTok profile concept" loading="lazy"></div></div>
 <div class="chp" role="tabpanel" id="p3" aria-labelledby="t3"><p>Collaborations and pop-ups that put the brand in the places its audience already goes.<span class="cn">CONCEPT</span></p><div class="pics"><img class="tall" src="assets/dotcom/pop1.jpg" alt="Dot com pop-up stall concept" loading="lazy"><img class="tall" src="assets/dotcom/pop2.jpg" alt="Dot com club night collaboration concept" loading="lazy"></div></div>
 </div></section>
@@ -384,7 +408,7 @@ const type=t=>{clearInterval(tm);if(RM){ct.textContent=t;return}let i=0;ct.textC
 const bs=[...document.querySelectorAll('#drop [data-c]')];
 bs.forEach(b=>b.addEventListener('click',()=>{bs.forEach(x=>x.setAttribute('aria-pressed',x===b));cst.innerHTML=b.dataset.s;type(b.dataset.c)}));
 io($('drop'),()=>type(bs[0].dataset.c),.5);
-const L=[['lb1','Model crossing the street, back print visible'],['lb2','Back print in front of a graffiti wall'],['lb3','Model by an Artists at Work window'],['lb4','Model on a cobbled street'],['lb5','Model in front of an OBEY poster'],['lb6','Model in a colourful alley'],['lb7','Model crossing in front of a bus'],['window','Model sitting on a window ledge'],['lb8','Model adjusting sunglasses'],['lb9','Sleeve detail with coordinates'],['lb10','Back print on stairs'],['lb11','Model walking in a tunnel']];
+const L=[['lb1','Model crossing the street, back print visible'],['lb2','Back print in front of a graffiti wall'],['lb3','Model by an Artists at Work window'],['lb4','Model on a cobbled street'],['lb5','Model in front of an OBEY poster'],['lb6','Model in a colourful alley'],['lb7','Model crossing in front of a bus'],['window','Model sitting on a window ledge'],['lb8','Model adjusting sunglasses'],['lb9','Sleeve detail with coordinates'],['lb10','Back print on stairs'],['lb11','Model walking in a tunnel'],['lb16','Standing by a painted wall, the walking figure on the front'],['lb19','Sitting on a stone windowsill in light jeans'],['lb13','Front print in front of graffiti'],['lb17','Back print next to a street art poster'],['lb14','Close-up of the walking figure print'],['lb18','Front print by a shop window'],['lb15','On a cobbled street with a black bag']];
 const r=$('rail');r.innerHTML=L.map((x,i)=>`<figure><img src="assets/dotcom/${x[0]}.jpg" alt="${x[1]}" loading="lazy"><figcaption>${String(i+1).padStart(2,'0')}A ▸</figcaption></figure>`).join('');
 const st=()=>r.clientWidth*.8;
 $('nx').addEventListener('click',()=>r.scrollBy({left:st(),behavior:'smooth'}));$('pv').addEventListener('click',()=>r.scrollBy({left:-st(),behavior:'smooth'}));
@@ -397,6 +421,13 @@ const tabs=[...document.querySelectorAll('[role=tab]')];
 const sel=t=>{tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;$(x.getAttribute('aria-controls')).classList.toggle('on',on)})};
 tabs.forEach((t,i)=>{t.addEventListener('click',()=>sel(t));t.addEventListener('keydown',e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){const n=tabs[(i+d+tabs.length)%tabs.length];sel(n);n.focus()}})});
 }
+</script>
+<script>
+/* dot com website */
+{const d=document.getElementById('ds'),q=x=>d.querySelector(x),to=[()=>0,()=>q('.dwe').offsetTop-70,()=>q('.dpr').offsetTop-90];let n=0;
+d.querySelectorAll('[data-to]').forEach(b=>b.addEventListener('click',()=>d.scrollTo({top:to[b.dataset.to](),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})));
+d.querySelectorAll('.dab').forEach(b=>b.addEventListener('click',()=>{n++;q('#dbag b').textContent=n}))}
+/* /dot com website */
 </script>
 <script src="site.js"></script>
 <script src="consent.js"></script>
