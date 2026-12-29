@@ -8,6 +8,8 @@ URL = 'https://kachka.ie/'
 LANGS = {'uk': ('ua', 'uk_UA'), 'ru': ('ru', 'ru_RU')}
 raw = open('i18n-data.js').read()
 WORDS = json.loads(raw[raw.index('{'):raw.rindex('}') + 1])
+for _l in LANGS:  # one small file per language for text that scripts add
+    open(f'i18n-data.{_l}.js', 'w').write('window.KACHKA_I18N=' + json.dumps({_l: WORDS[_l]}, ensure_ascii=False, separators=(',', ':')) + ';')
 DESC = json.load(open('tools/descriptions.json'))
 TOKEN = re.compile(r'''<!--.*?-->|<script\b.*?</script>|<style\b.*?</style>|<(?:[^>"']|"[^"]*"|'[^']*')+>''', re.S | re.I)
 VOID = {'img', 'br', 'input', 'meta', 'link', 'hr', 'source', 'path', 'wbr', 'area', 'col', 'track'}
@@ -82,6 +84,7 @@ def build(page, lang):
     h = h.replace('<meta property="og:site_name"', f'<meta property="og:locale" content="{locale}">\n<meta property="og:site_name"', 1)
     if page == 'index.html':  # the first word of the rotating headline
         h = h.replace('id="rot" data-noi18n><span>think<', f'id="rot" data-noi18n><span>{dict(uk="мислимо", ru="продумываем")[lang]}<')
+    h = h.replace('assets/fonts/inter-latin.woff2', 'assets/fonts/inter-cyrillic.woff2', 1)
     # files live one folder up
     h = re.sub(r'(?<![\w/.\-])assets/', '../assets/', h)
     h = re.sub(r'((?:src|href)=")((?:site|i18n|consent|service)\.(?:js|css)|favicon\.ico)"', r'\1../\2"', h)

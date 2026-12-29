@@ -14,6 +14,6 @@ def full(m):
         return m[1] + path + '.html' + m[3]
     return m[0]
 
-for f in glob.glob('*.html') + glob.glob('ua/*.html') + glob.glob('ru/*.html') + ['site.js', 'consent.js', 'i18n.js', 'i18n-data.js']:
+for f in glob.glob('*.html') + glob.glob('ua/*.html') + glob.glob('ru/*.html') + ['site.js', 'consent.js', 'i18n.js', 'i18n-data.uk.js', 'i18n-data.ru.js', 'site.css', 'service.css']:
     os.makedirs(os.path.dirname(os.path.join(OUT, f)) or OUT, exist_ok=True)
     open(os.path.join(OUT, f), 'w').write(LINK.sub(full, open(f).read()))

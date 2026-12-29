@@ -24,13 +24,13 @@
 <link rel="icon" type="image/png" href="assets/icon-96.png" sizes="96x96">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <script>try{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kachka-lang"),d={uk:"ua/",ru:"ru/"}[l];if(d)location.replace(d+(location.pathname.split("/").pop()||"")+location.search+location.hash)}catch(e){}</script><script src="i18n.js" defer></script>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;700;900&family=Manrope:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/maria-dwyer.css">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
 <nav><div class="in">
-<a class="logo" href="./"><img src="assets/duck.png" alt="">KACHKA</a>
+<a class="logo" href="./"><img src="assets/duck-s.webp" alt="" width="34" height="30">KACHKA</a>
 <div class="links"><a href="./#about">about</a><a href="./#services">services</a><a class="on" href="./#projects">projects</a><a href="pricing">pricing</a><a href="contact">contact</a></div>
 <div class="right">
 <div class="lang" role="group" aria-label="Language"><button class="on">EN</button><button>UA</button><button>RU</button></div>
@@ -65,7 +65,7 @@
 <p class="sub">An Instagram brand kit for a Dublin colour and style consultant: profile, feed plan, highlight covers, stories and service posts.</p>
 <div class="meta"><span>Instagram brand kit</span><span>content plan</span><span>story design</span><span>copywriting</span></div>
 </div>
-<figure><img src="assets/maria/profile.jpg" alt="Maria Dwyer Instagram profile mockup on a phone, with highlight covers and feed"></figure>
+<figure><img src="assets/maria/profile.webp" alt="Maria Dwyer Instagram profile mockup on a phone, with highlight covers and feed"></figure>
 </div></section>
 
 <style>
@@ -134,7 +134,7 @@
 <div><i style="background:#832A1A"></i><span><b>Rust</b>#832A1A · accent</span></div>
 </div>
 <div class="type"><div><div class="cg">Buy less. Buy better. Wear more.</div><small>Cormorant Garamond · headlines and quotes</small></div><div><div class="mr">SHAPE · COLOUR · CONFIDENCE</div><div class="mr2">Honest guidance, delivered with warmth and respect.</div><small>Manrope · labels in spaced capitals, body text</small></div></div>
-<div class="kit"><img src="assets/maria/kit.jpg" alt="The full moodboard page: palette, typography, post styles and photo direction"></div>
+<div class="kit"><img src="assets/maria/kit.webp" alt="The full moodboard page: palette, typography, post styles and photo direction"></div>
 </div></section>
 
 <style>
@@ -153,7 +153,7 @@
 <section class="sec g" id="feed"><div class="in">
 <div class="hd"><div><span class="bar">02</span><h2>profile and feed plan</h2></div><p>A clear bio with services and price points, eight highlight covers, and the first 12 posts planned so the grid mixes Maria's face, real sessions and helpful text posts.</p></div>
 <div class="fp">
-<div class="phone"><img src="assets/maria/feed.jpg" alt="The full planned profile and 12-post feed, scrolling"></div>
+<div class="phone"><img src="assets/maria/feed.webp" alt="The full planned profile and 12-post feed, scrolling"></div>
 <ul class="pl">
 <li><small>REEL</small>Meet Maria: who I am and how I help</li>
 <li><small>QUOTE</small>Buy less. Buy better. Wear more.</li>
@@ -169,7 +169,7 @@
 <li><small>STYLE TIP</small>One jacket, three ways</li>
 </ul>
 </div>
-<div class="hl"><img src="assets/maria/highlights.jpg" alt="Highlight covers and story cards: about, colour consultation, review and how it works"></div>
+<div class="hl"><img src="assets/maria/highlights.webp" alt="Highlight covers and story cards: about, colour consultation, review and how it works"></div>
 </div></section>
 
 <style>
@@ -261,7 +261,7 @@
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const S=[['s1','About · Meet Maria'],['s2','About · Experience'],['s3','About · My approach'],['s4','About · Philosophy'],['s5','About · What to expect'],['s6','Colour · What is it?'],['s7','Colour · How it works'],['s8','Colour · Quote'],['s9','Colour · What you discover'],['s10','Colour · Book']];
-const r=document.getElementById('srail');r.innerHTML=S.map(s=>`<figure><img src="assets/maria/${s[0]}.jpg" alt="Story design: ${esc(s[1])}" loading="lazy"><figcaption>${esc(s[1])}</figcaption></figure>`).join('');
+const r=document.getElementById('srail');r.innerHTML=S.map(s=>`<figure><img src="assets/maria/${s[0]}.webp" alt="Story design: ${esc(s[1])}" loading="lazy"><figcaption>${esc(s[1])}</figcaption></figure>`).join('');
 const st=()=>r.clientWidth*.8;
 document.getElementById('nx').addEventListener('click',()=>r.scrollBy({left:st(),behavior:'smooth'}));
 document.getElementById('pv').addEventListener('click',()=>r.scrollBy({left:-st(),behavior:'smooth'}));

@@ -24,13 +24,13 @@
 <link rel="icon" type="image/png" href="assets/icon-96.png" sizes="96x96">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <script>try{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kachka-lang"),d={uk:"ua/",ru:"ru/"}[l];if(d)location.replace(d+(location.pathname.split("/").pop()||"")+location.search+location.hash)}catch(e){}</script><script src="i18n.js" defer></script>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;700&family=Arvo:wght@400;700&family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;700;900&family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/cdcfe.css">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
 <nav><div class="in">
-<a class="logo" href="./"><img src="assets/duck.png" alt="">KACHKA</a>
+<a class="logo" href="./"><img src="assets/duck-s.webp" alt="" width="34" height="30">KACHKA</a>
 <div class="links"><a href="./#about">about</a><a href="./#services">services</a><a class="on" href="./#projects">projects</a><a href="pricing">pricing</a><a href="contact">contact</a></div>
 <div class="right">
 <div class="lang" role="group" aria-label="Language"><button class="on">EN</button><button>UA</button><button>RU</button></div>
@@ -139,11 +139,11 @@ main.cd{background:#fff;color:#222}
 <section class="cdh"><div class="in">
 <div>
 <div class="crumb"><a href="./#projects">projects</a> / 07</div>
-<img class="lg" src="assets/logo_cdcfe.png" alt="CDCFE, Coláiste Dhúlaigh College of Further Education">
+<img class="lg" src="assets/logo_cdcfe.webp" alt="CDCFE, Coláiste Dhúlaigh College of Further Education">
 <h1>a student card that <span>changes every year.</span></h1>
 <div class="meta"><span>student ID card</span><span>design system</span><span>2023–2027</span></div>
 </div>
-<div class="tilt" id="tilt"><div class="card3"><img src="assets/cdcfe/hero.jpg" alt="The CDCFE student ID card on a lanyard with a metal clip"><div class="gl"></div></div></div>
+<div class="tilt" id="tilt"><div class="card3"><img src="assets/cdcfe/hero.webp" alt="The CDCFE student ID card on a lanyard with a metal clip"><div class="gl"></div></div></div>
 </div></section>
 
 <section class="csec"><div class="in">
@@ -173,9 +173,9 @@ main.cd{background:#fff;color:#222}
 
 <section class="csec"><div class="in">
 <div class="chd"><div><div class="ey2"><b>01</b> concept one</div><h2>branding colour.</h2></div><p>The first concept used CDCFE's own orange to build a clean, modern layout with a strong identity. This is the card used in 2023–2024.</p></div>
-<div class="g2c"><img src="assets/cdcfe/pair2324.jpg" alt="Front and back of the orange 2023–2024 ID card" loading="lazy"><img src="assets/cdcfe/orange.jpg" alt="Stack of orange ID cards" loading="lazy"></div>
+<div class="g2c"><img src="assets/cdcfe/pair2324.webp" alt="Front and back of the orange 2023–2024 ID card" loading="lazy"><img src="assets/cdcfe/orange.webp" alt="Stack of orange ID cards" loading="lazy"></div>
 <div class="kit2">
-<div><img src="assets/cdcfe/logo_orange.jpg" alt="CDCFE logo in orange" loading="lazy"></div>
+<div><img src="assets/cdcfe/logo_orange.webp" alt="CDCFE logo in orange" loading="lazy"></div>
 <div><div class="swc"><i style="background:#f39c7a"></i><b>#f39c7a</b></div><div class="swc"><i style="background:#ec572e"></i><b>#ec572e</b></div></div>
 <div><small>typeface</small><div class="rk">Rockwell</div><small>bold and regular</small></div>
 </div>
@@ -225,7 +225,7 @@ const Y=[
 {id:'snake',yr:'2025–2026',t:'Year of the Water Snake',c:'#629fd6',c2:'#559fd6',img:'blue',lg:'blue',ic:'ti-droplet',d:'A blue theme drawn from the Water Snake: wisdom, adaptability and calm. A sleek, cool design with a refined rhythm.'},
 {id:'horse',yr:'2026–2027',t:'Year of the Fire Horse',c:'#d41539',c2:'#d41b20',img:'red',lg:'red',ic:'ti-flame',d:'A red palette for the dynamic Fire Horse, known for passion, independence and forward momentum.'}];
 const dial=$('dial'),pic=$('ypic'),z=$('zod');
-pic.innerHTML=Y.map(y=>`<img data-id="${y.id}" src="assets/cdcfe/${y.img}.jpg" alt="${y.t} ID card mockup" loading="lazy">`).join('');
+pic.innerHTML=Y.map(y=>`<img data-id="${y.id}" src="assets/cdcfe/${y.img}.webp" alt="${y.t} ID card mockup" loading="lazy">`).join('');
 dial.insertAdjacentHTML('beforeend',Y.map((y,i)=>`<button role="tab" aria-selected="false" data-i="${i}"><span class="dot"><i class="ti ${y.ic}"></i></span>${y.yr}<small>${y.t.replace('Year of the ','')}</small></button>`).join(''));
 const bs=[...dial.querySelectorAll('button')];let cur=0;
 const show=i=>{cur=i;const y=Y[i];z.style.setProperty('--c',y.c);dial.style.setProperty('--k',i);

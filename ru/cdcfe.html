@@ -25,13 +25,13 @@
 <link rel="icon" type="image/png" href="../assets/icon-96.png" sizes="96x96">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <script src="../i18n.js" defer></script>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;700&family=Arvo:wght@400;700&family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;700;900&family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="preload" href="../assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/fonts/cdcfe.css">
 <link rel="stylesheet" href="../site.css">
 </head>
 <body>
 <nav><div class="in">
-<a class="logo" href="./"><img src="../assets/duck.png" alt="">KACHKA</a>
+<a class="logo" href="./"><img src="../assets/duck-s.webp" alt="" width="34" height="30">KACHKA</a>
 <div class="links"><a href="./#about">о нас</a><a href="./#services">услуги</a><a class="on" href="./#projects">проекты</a><a href="pricing">цены</a><a href="contact">контакты</a></div>
 <div class="right">
 <div class="lang" role="group" aria-label="Язык"><button>EN</button><button>UA</button><button class="on">RU</button></div>
@@ -140,11 +140,11 @@ main.cd{background:#fff;color:#222}
 <section class="cdh"><div class="in">
 <div>
 <div class="crumb"><a href="./#projects">проекты</a> / 07</div>
-<img class="lg" src="../assets/logo_cdcfe.png" alt="CDCFE, Coláiste Dhúlaigh College of Further Education">
+<img class="lg" src="../assets/logo_cdcfe.webp" alt="CDCFE, Coláiste Dhúlaigh College of Further Education">
 <h1>студенческий билет, который <span>меняется каждый год.</span></h1>
 <div class="meta"><span>студенческий билет</span><span>дизайн-система</span><span>2023–2027</span></div>
 </div>
-<div class="tilt" id="tilt"><div class="card3"><img src="../assets/cdcfe/hero.jpg" alt="Студенческий билет CDCFE на шнурке с металлическим клипом"><div class="gl"></div></div></div>
+<div class="tilt" id="tilt"><div class="card3"><img src="../assets/cdcfe/hero.webp" alt="Студенческий билет CDCFE на шнурке с металлическим клипом"><div class="gl"></div></div></div>
 </div></section>
 
 <section class="csec"><div class="in">
@@ -174,9 +174,9 @@ main.cd{background:#fff;color:#222}
 
 <section class="csec"><div class="in">
 <div class="chd"><div><div class="ey2"><b>01</b> концепт первый</div><h2>фирменный цвет.</h2></div><p>Первый концепт использовал собственный оранжевый CDCFE для чистого, современного макета с сильной идентичностью. Именно этот билет использовался в 2023–2024.</p></div>
-<div class="g2c"><img src="../assets/cdcfe/pair2324.jpg" alt="Лицевая и оборотная сторона оранжевого билета 2023–2024" loading="lazy"><img src="../assets/cdcfe/orange.jpg" alt="Стопка оранжевых студенческих билетов" loading="lazy"></div>
+<div class="g2c"><img src="../assets/cdcfe/pair2324.webp" alt="Лицевая и оборотная сторона оранжевого билета 2023–2024" loading="lazy"><img src="../assets/cdcfe/orange.webp" alt="Стопка оранжевых студенческих билетов" loading="lazy"></div>
 <div class="kit2">
-<div><img src="../assets/cdcfe/logo_orange.jpg" alt="Логотип CDCFE оранжевый" loading="lazy"></div>
+<div><img src="../assets/cdcfe/logo_orange.webp" alt="Логотип CDCFE оранжевый" loading="lazy"></div>
 <div><div class="swc"><i style="background:#f39c7a"></i><b>#f39c7a</b></div><div class="swc"><i style="background:#ec572e"></i><b>#ec572e</b></div></div>
 <div><small>шрифт</small><div class="rk">Rockwell</div><small>жирный и обычный</small></div>
 </div>
@@ -226,7 +226,7 @@ const Y=[
 {id:'snake',yr:'2025–2026',t:'Year of the Water Snake',c:'#629fd6',c2:'#559fd6',img:'blue',lg:'blue',ic:'ti-droplet',d:'A blue theme drawn from the Water Snake: wisdom, adaptability and calm. A sleek, cool design with a refined rhythm.'},
 {id:'horse',yr:'2026–2027',t:'Year of the Fire Horse',c:'#d41539',c2:'#d41b20',img:'red',lg:'red',ic:'ti-flame',d:'A red palette for the dynamic Fire Horse, known for passion, independence and forward momentum.'}];
 const dial=$('dial'),pic=$('ypic'),z=$('zod');
-pic.innerHTML=Y.map(y=>`<img data-id="${y.id}" src="../assets/cdcfe/${y.img}.jpg" alt="${y.t} ID card mockup" loading="lazy">`).join('');
+pic.innerHTML=Y.map(y=>`<img data-id="${y.id}" src="../assets/cdcfe/${y.img}.webp" alt="${y.t} ID card mockup" loading="lazy">`).join('');
 dial.insertAdjacentHTML('beforeend',Y.map((y,i)=>`<button role="tab" aria-selected="false" data-i="${i}"><span class="dot"><i class="ti ${y.ic}"></i></span>${y.yr}<small>${y.t.replace('Year of the ','')}</small></button>`).join(''));
 const bs=[...dial.querySelectorAll('button')];let cur=0;
 const show=i=>{cur=i;const y=Y[i];z.style.setProperty('--c',y.c);dial.style.setProperty('--k',i);

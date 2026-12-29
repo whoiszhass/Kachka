@@ -25,13 +25,12 @@
 <link rel="icon" type="image/png" href="../assets/icon-96.png" sizes="96x96">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <script src="../i18n.js" defer></script>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="preload" href="../assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../site.css">
 </head>
 <body>
 <nav><div class="in">
-<a class="logo" href="./"><img src="../assets/duck.png" alt="">KACHKA</a>
+<a class="logo" href="./"><img src="../assets/duck-s.webp" alt="" width="34" height="30">KACHKA</a>
 <div class="links"><a href="./#about">про нас</a><a href="./#services">послуги</a><a href="./#projects">проєкти</a><a href="pricing">ціни</a><a class="on" href="contact" aria-current="page">контакти</a></div>
 <div class="right">
 <div class="lang" role="group" aria-label="Мова"><button>EN</button><button class="on">UA</button><button>RU</button></div>
@@ -117,10 +116,10 @@ html:is([lang="uk"],[lang="ru"]) .ct2 h1{font-size:clamp(46px,8vw,116px)}
 <p>Розкажіть про свій бренд і що хочете прокачати. Ми працюємо англійською, українською та російською.</p>
 </div>
 <div class="chat" id="chat" aria-hidden="true">
-<div class="row"><img src="../assets/duck.png" alt=""><div class="bb">привіт! 👋</div></div>
-<div class="row"><img src="../assets/duck.png" alt="" style="visibility:hidden"><div class="bb">що будемо прокачувати сьогодні?</div></div>
+<div class="row"><img src="../assets/duck.webp" alt=""><div class="bb">привіт! 👋</div></div>
+<div class="row"><img src="../assets/duck.webp" alt="" style="visibility:hidden"><div class="bb">що будемо прокачувати сьогодні?</div></div>
 <div class="bb me">мій бренд!</div>
-<div class="row"><img src="../assets/duck.png" alt=""><div class="bb typ"><i></i><i></i><i></i></div></div>
+<div class="row"><img src="../assets/duck.webp" alt=""><div class="bb typ"><i></i><i></i><i></i></div></div>
 </div>
 </div></section>
 
@@ -164,7 +163,7 @@ html:is([lang="uk"],[lang="ru"]) .ct2 h1{font-size:clamp(46px,8vw,116px)}
 <div id="done" role="status"></div>
 </form>
 <aside class="side2">
-<div class="bk2"><h2>хочете спершу поговорити?</h2><p>Запишіться на безкоштовну консультацію, і ми подивимося, де зараз ваш бренд і що робити далі.</p><a class="btn" href="consultation">записатися на безкоштовний дзвінок <i class="ti ti-arrow-right"></i></a><img src="../assets/duck.png" alt=""></div>
+<div class="bk2"><h2>хочете спершу поговорити?</h2><p>Запишіться на безкоштовну консультацію, і ми подивимося, де зараз ваш бренд і що робити далі.</p><a class="btn" href="consultation">записатися на безкоштовний дзвінок <i class="ti ti-arrow-right"></i></a><img src="../assets/duck.webp" alt=""></div>
 <div class="clock"><div class="face" aria-hidden="true"><i class="hh" id="hh"></i><i class="mn" id="mn"></i></div><div><b id="dt">--:--</b><span>зараз у Дубліні, Ірландія</span></div></div>
 </aside>
 </div>
@@ -212,7 +211,7 @@ if($('chp').value){f.reset();return}
 const bt=f.querySelector('button[type=submit]'),was=bt.innerHTML;bt.disabled=true;bt.textContent='sending…';
 kachkaSend(subj,v('cn'),v('ce'),body).then(ok=>{
 bt.disabled=false;bt.innerHTML=was;
-if(ok){f.reset();dn.innerHTML='<div class="sent"><img src="../assets/duck-clean.png" alt=""><div><b>quack! we got it.</b><p>Thank you. We will reply by email soon.</p></div></div>'}
+if(ok){f.reset();dn.innerHTML='<div class="sent"><img src="../assets/duck-clean.webp" alt=""><div><b>quack! we got it.</b><p>Thank you. We will reply by email soon.</p></div></div>'}
 else dn.innerHTML=`<div class="sent"><div><b>that didn't send.</b><p>Your message is still here. Try again, or send it by email.</p><a class="btn" href="${esc(href)}">send by email <i class="ti ti-mail"></i></a></div></div>`;
 });
 });

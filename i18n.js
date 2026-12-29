@@ -67,6 +67,7 @@
   }
   function apply(){
     root.lang=lang;
+    if(lang==='en'){buttons();try{document.dispatchEvent(new CustomEvent('kachka:lang',{detail:lang}))}catch(e){}return} /* nothing to translate */
     if(obs)obs.disconnect();
     doHtml();
     walk(root);
@@ -78,7 +79,7 @@
     if(D||lang==='en'){cb();return}
     if(!loading){loading=[];var s=document.createElement('script');
       var me=document.querySelector('script[src*="i18n.js"]');
-      s.src=(me?me.getAttribute('src').replace(/i18n\.js.*$/,''):'')+'i18n-data.js';
+      s.src=(me?me.getAttribute('src').replace(/i18n\.js.*$/,''):'')+'i18n-data.'+lang+'.js';
       s.onload=function(){D=window.KACHKA_I18N||null;var q=loading;loading=null;q.forEach(function(f){f()})};
       s.onerror=function(){lang='en';var q=loading;loading=null;q.forEach(function(f){f()})};
       document.head.appendChild(s);}

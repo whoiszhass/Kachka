@@ -24,13 +24,12 @@
 <link rel="icon" type="image/png" href="assets/icon-96.png" sizes="96x96">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <script>try{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kachka-lang"),d={uk:"ua/",ru:"ru/"}[l];if(d)location.replace(d+(location.pathname.split("/").pop()||"")+location.search+location.hash)}catch(e){}</script><script src="i18n.js" defer></script>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
 <nav><div class="in">
-<a class="logo" href="./"><img src="assets/duck.png" alt="">KACHKA</a>
+<a class="logo" href="./"><img src="assets/duck-s.webp" alt="" width="34" height="30">KACHKA</a>
 <div class="links"><a href="./#about">about</a><a href="./#services">services</a><a class="on" href="./#projects">projects</a><a href="pricing">pricing</a><a href="contact">contact</a></div>
 <div class="right">
 <div class="lang" role="group" aria-label="Language"><button class="on">EN</button><button>UA</button><button>RU</button></div>
@@ -168,7 +167,7 @@ main.mh{background:var(--cr);color:var(--ink)}
 <p class="sub">A rebrand and marketing plan for an award-winning hair extension trainer, moving from "Hair Extension Training Ireland" to a name and face of her own.</p>
 <div class="meta"><span>rebrand</span><span>logo</span><span>website redesign</span><span>social media</span><span>Instagram ads and email</span></div>
 </div>
-<figure><img src="assets/mha/signbag.jpg" alt="The new Melissa Hayward Academy logo on a shop sign and a paper bag" style="object-position:100% 50%"></figure>
+<figure><img src="assets/mha/signbag.webp" fetchpriority="high" alt="The new Melissa Hayward Academy logo on a shop sign and a paper bag" style="object-position:100% 50%"></figure>
 </div></section>
 
 <section class="msec"><div class="in">
@@ -191,8 +190,8 @@ main.mh{background:var(--cr);color:var(--ink)}
 <section class="msec w" id="logo"><div class="in">
 <div class="mhd"><div><div class="ey3"><b>01</b> logo</div><h2>from initials <em>to her.</em></h2></div><p>The old H.E.T.I mark was a grey box of initials. The new logo is drawn from Melissa herself: the orange hair with a black split fringe and red lips, so the brand is instantly hers. Drag to compare.</p></div>
 <div class="ba" id="ba1" style="aspect-ratio:16/8">
-<div class="l" style="background:#fff;--p:6%"><img src="assets/mha/logo_after.jpg" alt="New Melissa Hayward Academy logo"></div>
-<div class="l b" style="background:#9b8783;--p:12%"><img src="assets/mha/logo_before.jpg" alt="Old H.E.T.I logo"></div>
+<div class="l" style="background:#fff;--p:6%"><img src="assets/mha/logo_after.webp" alt="New Melissa Hayward Academy logo"></div>
+<div class="l b" style="background:#9b8783;--p:12%"><img src="assets/mha/logo_before.webp" alt="Old H.E.T.I logo"></div>
 <span class="tg l1">before</span><span class="tg r1">after</span>
 <input type="range" min="0" max="100" value="50" aria-label="Compare old and new logo">
 <div class="hd2"></div>
@@ -204,14 +203,14 @@ main.mh{background:var(--cr);color:var(--ink)}
 
 <section class="msec p" id="brand"><div class="in">
 <div class="mhd"><div><div class="ey3"><b>02</b> brand in use</div><h2>soft pink, <em>bold accents.</em></h2></div><p>A soft pink and cream base with orange and red accents taken from Melissa's own look, carried onto signage, bags and print.</p></div>
-<div class="duo2"><img style="object-fit:contain;background:#f8f2f5" src="assets/mha/palette.jpg" alt="Colour palette, first idea and reference photo of Melissa" loading="lazy"><img src="assets/mha/poster.jpg" alt="Poster with the new logo and a model" loading="lazy"></div>
+<div class="duo2"><img style="object-fit:contain;background:#f8f2f5" src="assets/mha/palette.webp" alt="Colour palette, first idea and reference photo of Melissa" loading="lazy"><img src="assets/mha/poster.webp" alt="Poster with the new logo and a model" loading="lazy"></div>
 </div></section>
 
 <section class="msec w" id="web"><div class="in">
 <div class="mhd"><div><div class="ey3"><b>03</b> website</div><h2>dark grey <em>to pink.</em></h2></div><p>From a dark grey H.E.T.I site to a bright, pink homepage that leads with "Become a Certified Hair Extensions Master" and makes the courses easy to find. Drag to compare.</p></div>
 <div class="ba" id="ba2" style="aspect-ratio:2400/756">
-<div class="l"><img src="assets/mha/web_12.jpg" alt="New website on two laptops"></div>
-<div class="l b" style="background:#fff"><img src="assets/mha/web_11.jpg" alt="Old website on two laptops"></div>
+<div class="l"><img src="assets/mha/web_12.webp" alt="New website on two laptops"></div>
+<div class="l b" style="background:#fff"><img src="assets/mha/web_11.webp" alt="Old website on two laptops"></div>
 <span class="tg l1">before</span><span class="tg r1">after</span>
 <input type="range" min="0" max="100" value="50" aria-label="Compare old and new website">
 <div class="hd2"></div>
@@ -226,24 +225,24 @@ main.mh{background:var(--cr);color:var(--ink)}
 <div class="pane2 on" role="tabpanel"><div class="stat"><div><b>25–34</b><small>core audience, mostly women</small></div><div><b>86%</b><small>in Ireland</small></div></div><ul><li><i class="ti ti-sparkles"></i>Portfolio and before-and-afters</li><li><i class="ti ti-sparkles"></i>Student success stories</li><li><i class="ti ti-sparkles"></i>Trends and care tips in carousels</li></ul></div>
 <div class="pane2" role="tabpanel"><div class="stat"><div><b>17–26</b><small>younger reach</small></div><div><b>87%</b><small>in Ireland</small></div></div><ul><li><i class="ti ti-sparkles"></i>Bite-sized tutorials</li><li><i class="ti ti-sparkles"></i>Trending sounds and challenges</li><li><i class="ti ti-sparkles"></i>Behind the scenes and Q&amp;As</li></ul></div>
 </div>
-<img src="assets/mha/social_ba.jpg" alt="Instagram feed before and after the redesign" loading="lazy">
+<img src="assets/mha/social_ba.webp" alt="Instagram feed before and after the redesign" loading="lazy">
 </div>
 </div></section>
 
 <section class="msec p" id="ads"><div class="in">
 <div class="mhd"><div><div class="ey3"><b>05</b> ads</div><h2>one action: <em>enroll now.</em></h2></div><p>Instagram story ads in the new palette that push one action: "enroll now".</p></div>
-<div class="ph3"><div class="phn"><img src="assets/mha/story1.jpg" alt="Instagram story ad with a laptop showing the website" loading="lazy"></div><div class="phn"><img src="assets/mha/story2.jpg" alt="Instagram story ad with a photo of Melissa training" loading="lazy"></div></div>
+<div class="ph3"><div class="phn"><img src="assets/mha/story1.webp" alt="Instagram story ad with a laptop showing the website" loading="lazy"></div><div class="phn"><img src="assets/mha/story2.webp" alt="Instagram story ad with a photo of Melissa training" loading="lazy"></div></div>
 </div></section>
 
 <section class="msec" id="email"><div class="in">
 <div class="mhd"><div><div class="ey3"><b>06</b> email</div><h2>the launch <em>email.</em></h2></div><p>A launch email for the new courses: one clear message, both ways to train, social proof from Instagram, and links back to every channel. Scroll inside the email to read it.</p></div>
 <div class="em2">
-<div class="mail2" tabindex="0" aria-label="Email preview, scrollable"><div class="mb"><b>inbox</b> · Melissa Hayward Academy launch email</div><img src="assets/mha/email.jpg" alt="The full email: Grow Your Career with Our Hair Extension Training, with in-person and online course blocks and an Instagram post" loading="lazy"></div>
+<div class="mail2" tabindex="0" aria-label="Email preview, scrollable"><div class="mb"><b>inbox</b> · Melissa Hayward Academy launch email</div><img src="assets/mha/email.webp" alt="The full email: Grow Your Career with Our Hair Extension Training, with in-person and online course blocks and an Instagram post" loading="lazy"></div>
 <ul class="ck2" id="ck"><li><i class="ti ti-check"></i>engaging subject line</li><li><i class="ti ti-check"></i>clear call to action</li><li><i class="ti ti-check"></i>personalised branding</li><li><i class="ti ti-check"></i>course promotion</li><li><i class="ti ti-check"></i>social proof and engagement</li><li><i class="ti ti-check"></i>links to social media and website</li><li><i class="ti ti-check"></i>hashtags and community building</li><li><i class="ti ti-check"></i>opt-out option</li></ul>
 </div>
 </div></section>
 
-<section class="msec w"><div class="in"><figure style="margin:0"><img src="assets/mha/team.jpg" width="1600" height="1150" loading="lazy" alt="The team with Melissa, holding pink bags with the old H.E.T.I logo" style="width:100%;height:auto;display:block;border-radius:24px"><figcaption style="margin-top:18px;font-size:18px;max-width:60ch">The team with Melissa on the day we won. The bags still have the old name on them.</figcaption></figure></div></section>
+<section class="msec w"><div class="in"><figure style="margin:0"><img src="assets/mha/team.webp" width="1600" height="1150" loading="lazy" alt="The team with Melissa, holding pink bags with the old H.E.T.I logo" style="width:100%;height:auto;display:block;border-radius:24px"><figcaption style="margin-top:18px;font-size:18px;max-width:60ch">The team with Melissa on the day we won. The bags still have the old name on them.</figcaption></figure></div></section>
 <section class="cr2"><div class="in"><p>A university project for a real client, with Yuliia, Kevin, Mark and Cristian. Our plan won against the other teams.</p></div></section>
 <a class="nextp" href="rapid-response-glove"><div class="in"><small>next project</small><div class="big">rapid response glove <i class="ti ti-arrow-right"></i></div></div></a>
 
@@ -269,7 +268,7 @@ main.mh{background:var(--cr);color:var(--ink)}
 const RM=matchMedia('(prefers-reduced-motion:reduce)').matches,$=i=>document.getElementById(i);
 const io=(el,fn,t=.3)=>new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){fn();o.disconnect()}},{threshold:t}).observe(el);
 /* name typing */
-const nm=$('nm'),T='Melissa Hayward Academy.';$('mhh').classList.add('go');
+const nm=$('nm'),T='Melissa Hayward Academy.';nm.parentElement.style.minHeight=nm.parentElement.offsetHeight+'px';$('mhh').classList.add('go');
 if(RM)nm.textContent=T;else{let i=0;nm.textContent='';setTimeout(()=>{const t=setInterval(()=>{nm.textContent=T.slice(0,++i);if(i>=T.length)clearInterval(t)},70)},1200)}
 /* sliders */
 document.querySelectorAll('.ba').forEach(ba=>{const r=ba.querySelector('input');const set=v=>ba.style.setProperty('--x',v+'%');r.addEventListener('input',()=>set(r.value));set(r.value);

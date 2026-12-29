@@ -24,13 +24,12 @@
 <link rel="icon" type="image/png" href="assets/icon-96.png" sizes="96x96">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <script>try{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kachka-lang"),d={uk:"ua/",ru:"ru/"}[l];if(d)location.replace(d+(location.pathname.split("/").pop()||"")+location.search+location.hash)}catch(e){}</script><script src="i18n.js" defer></script>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
 <nav><div class="in">
-<a class="logo" href="./"><img src="assets/duck.png" alt="">KACHKA</a>
+<a class="logo" href="./"><img src="assets/duck-s.webp" alt="" width="34" height="30">KACHKA</a>
 <div class="links"><a href="./#about">about</a><a href="./#services">services</a><a href="./#projects">projects</a><a href="pricing">pricing</a><a href="contact">contact</a></div>
 <div class="right">
 <div class="lang" role="group" aria-label="Language"><button class="on">EN</button><button>UA</button><button>RU</button></div>
@@ -124,12 +123,12 @@ button:disabled{opacity:.6;cursor:wait}
 <h1>book a free<br><span class="pill">consultation</span>.</h1>
 <p>Tell us where your brand is now and what you'd like to level up. We'll reply by email to find a time that suits you.</p>
 <div class="perks"><span><i class="ti ti-language"></i>English · Українська · Русский</span><span><i class="ti ti-mail"></i>reply by email</span></div>
-<img class="big" src="assets/duck.png" alt="">
+<img class="big" src="assets/duck.webp" alt="">
 </div></section>
 
 <section class="bkw"><div class="in">
 <form class="bkc" id="bform" novalidate>
-<div class="prog" aria-hidden="true"><div class="ln"></div><img id="pduck" src="assets/duck.png" alt=""></div>
+<div class="prog" aria-hidden="true"><div class="ln"></div><img id="pduck" src="assets/duck.webp" alt=""></div>
 <div class="steps" id="steps"><span class="on"><b>1</b><em>your goal</em></span><span><b>2</b><em>when and how</em></span><span><b>3</b><em>about you</em></span></div>
 
 <div class="pane on" data-p="0">
@@ -238,13 +237,13 @@ const body=`Hi Kachka,\n\nI'd like to book a free consultation.\n\nWhat I want t
 const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const d=$('done'),href=`mailto:${KACHKA_EMAIL}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
 if(!window.KACHKA_FORM_KEY){
-d.innerHTML=`<img src="assets/duck.png" alt=""><h2>almost there!</h2><p>Your email app is opening with everything filled in. Just press send.</p><a class="btn f" href="${esc(href)}">open the email again <i class="ti ti-mail"></i></a>`;
+d.innerHTML=`<img src="assets/duck.webp" alt=""><h2>almost there!</h2><p>Your email app is opening with everything filled in. Just press send.</p><a class="btn f" href="${esc(href)}">open the email again <i class="ti ti-mail"></i></a>`;
 location.href=href;return show(3)}
 if($('bhp').value)return;
 nx.disabled=bk.disabled=true;nx.textContent='sending…';
 kachkaSend(subj,v('bn'),v('be'),body).then(ok=>{
 nx.disabled=bk.disabled=false;
-if(ok){d.innerHTML='<img src="assets/duck-clean.png" alt=""><h2>quack! we got it.</h2><p>Thank you. We will email you to find a time that suits you.</p>';f.reset();show(3)}
+if(ok){d.innerHTML='<img src="assets/duck-clean.webp" alt=""><h2>quack! we got it.</h2><p>Thank you. We will email you to find a time that suits you.</p>';f.reset();show(3)}
 else{nx.innerHTML='send request <i class="ti ti-send"></i>';er.innerHTML=`<span>That didn't send. Try again, or</span> <a href="${esc(href)}">send it by email</a>`}
 });
 }

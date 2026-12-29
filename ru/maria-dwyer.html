@@ -25,13 +25,13 @@
 <link rel="icon" type="image/png" href="../assets/icon-96.png" sizes="96x96">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <script src="../i18n.js" defer></script>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;700;900&family=Manrope:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="preload" href="../assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/fonts/maria-dwyer.css">
 <link rel="stylesheet" href="../site.css">
 </head>
 <body>
 <nav><div class="in">
-<a class="logo" href="./"><img src="../assets/duck.png" alt="">KACHKA</a>
+<a class="logo" href="./"><img src="../assets/duck-s.webp" alt="" width="34" height="30">KACHKA</a>
 <div class="links"><a href="./#about">о нас</a><a href="./#services">услуги</a><a class="on" href="./#projects">проекты</a><a href="pricing">цены</a><a href="contact">контакты</a></div>
 <div class="right">
 <div class="lang" role="group" aria-label="Язык"><button>EN</button><button>UA</button><button class="on">RU</button></div>
@@ -66,7 +66,7 @@
 <p class="sub">Instagram-брендбук для дублинского консультанта по цвету и стилю: профиль, план ленты, обложки хайлайтов, сторис и посты об услугах.</p>
 <div class="meta"><span>Instagram-брендбук</span><span>контент-план</span><span>дизайн сторис</span><span>копирайтинг</span></div>
 </div>
-<figure><img src="../assets/maria/profile.jpg" alt="Мокап профиля Maria Dwyer в Instagram на телефоне с хайлайтами и лентой"></figure>
+<figure><img src="../assets/maria/profile.webp" alt="Мокап профиля Maria Dwyer в Instagram на телефоне с хайлайтами и лентой"></figure>
 </div></section>
 
 <style>
@@ -135,7 +135,7 @@
 <div><i style="background:#832A1A"></i><span><b>Ржавый</b>#832A1A · акцент</span></div>
 </div>
 <div class="type"><div><div class="cg">Покупайте меньше. Покупайте лучше. Носите больше.</div><small>Cormorant Garamond · заголовки и цитаты</small></div><div><div class="mr">ФОРМА · ЦВЕТ · УВЕРЕННОСТЬ</div><div class="mr2">Честные советы с теплом и уважением.</div><small>Manrope · подписи разреженными заглавными буквами, основной текст</small></div></div>
-<div class="kit"><img src="../assets/maria/kit.jpg" alt="Полная страница мудборда: палитра, типографика, стили постов и фотонаправление"></div>
+<div class="kit"><img src="../assets/maria/kit.webp" alt="Полная страница мудборда: палитра, типографика, стили постов и фотонаправление"></div>
 </div></section>
 
 <style>
@@ -154,7 +154,7 @@
 <section class="sec g" id="feed"><div class="in">
 <div class="hd"><div><span class="bar">02</span><h2>профиль и план ленты</h2></div><p>Понятное био с услугами и ценами, восемь обложек для хайлайтов и первые 12 постов, спланированные так, чтобы в сетке чередовались лицо Марии, реальные сессии и полезные текстовые посты.</p></div>
 <div class="fp">
-<div class="phone"><img src="../assets/maria/feed.jpg" alt="Полный запланированный профиль и лента из 12 постов, прокрутка"></div>
+<div class="phone"><img src="../assets/maria/feed.webp" alt="Полный запланированный профиль и лента из 12 постов, прокрутка"></div>
 <ul class="pl">
 <li><small>РИЛС</small>Знакомьтесь, Мария: кто я и как помогаю</li>
 <li><small>ЦИТАТА</small>Покупайте меньше. Покупайте лучше. Носите больше.</li>
@@ -170,7 +170,7 @@
 <li><small>СОВЕТ ПО СТИЛЮ</small>Один жакет — три образа</li>
 </ul>
 </div>
-<div class="hl"><img src="../assets/maria/highlights.jpg" alt="Обложки хайлайтов и карточки сторис: обо мне, цветовая консультация, отзыв и как это работает"></div>
+<div class="hl"><img src="../assets/maria/highlights.webp" alt="Обложки хайлайтов и карточки сторис: обо мне, цветовая консультация, отзыв и как это работает"></div>
 </div></section>
 
 <style>
@@ -262,7 +262,7 @@
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const S=[['s1','About · Meet Maria'],['s2','About · Experience'],['s3','About · My approach'],['s4','About · Philosophy'],['s5','About · What to expect'],['s6','Colour · What is it?'],['s7','Colour · How it works'],['s8','Colour · Quote'],['s9','Colour · What you discover'],['s10','Colour · Book']];
-const r=document.getElementById('srail');r.innerHTML=S.map(s=>`<figure><img src="../assets/maria/${s[0]}.jpg" alt="Story design: ${esc(s[1])}" loading="lazy"><figcaption>${esc(s[1])}</figcaption></figure>`).join('');
+const r=document.getElementById('srail');r.innerHTML=S.map(s=>`<figure><img src="../assets/maria/${s[0]}.webp" alt="Story design: ${esc(s[1])}" loading="lazy"><figcaption>${esc(s[1])}</figcaption></figure>`).join('');
 const st=()=>r.clientWidth*.8;
 document.getElementById('nx').addEventListener('click',()=>r.scrollBy({left:st(),behavior:'smooth'}));
 document.getElementById('pv').addEventListener('click',()=>r.scrollBy({left:-st(),behavior:'smooth'}));

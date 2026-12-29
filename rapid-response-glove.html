@@ -24,13 +24,13 @@
 <link rel="icon" type="image/png" href="assets/icon-96.png" sizes="96x96">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <script>try{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kachka-lang"),d={uk:"ua/",ru:"ru/"}[l];if(d)location.replace(d+(location.pathname.split("/").pop()||"")+location.search+location.hash)}catch(e){}</script><script src="i18n.js" defer></script>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,600;0,700;1,900&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/rapid-response-glove.css">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
 <nav><div class="in">
-<a class="logo" href="./"><img src="assets/duck.png" alt="">KACHKA</a>
+<a class="logo" href="./"><img src="assets/duck-s.webp" alt="" width="34" height="30">KACHKA</a>
 <div class="links"><a href="./#about">about</a><a href="./#services">services</a><a class="on" href="./#projects">projects</a><a href="pricing">pricing</a><a href="contact">contact</a></div>
 <div class="right">
 <div class="lang" role="group" aria-label="Language"><button class="on">EN</button><button>UA</button><button>RU</button></div>
@@ -84,13 +84,13 @@ main.gv{background:var(--pp);color:var(--in);font-family:Archivo,Inter,sans-seri
 <ul id="gtx" hidden><li data-t="finger">The fingerprint reader. It checks who is wearing the glove before it shows anything.</li><li data-t="pulse">The heart rate sensor. It reads the pulse through the thumb.</li><li data-t="screen">The small screen on the wrist. It shows the reading straight away.</li><li data-t="light">The light. Green means the glove is ready.</li><li data-t="buzz">The vibration motor. You feel an alert even when you can't look.</li><li data-t="brain">An Arduino Nano ESP32. It reads the sensors and sends the numbers to an online dashboard.</li><li data-t="battery">The battery, so the glove works without a cable.</li><li data-t="">Tap a yellow dot to see what each part does.</li><li data-t="scan">Reading your finger...</li><li data-t="ok">It's you. The light turns green and the glove buzzes.</li><li data-t="run">Heart rate and oxygen, on the wrist. These numbers are only a demo.</li></ul>
 </div></section>
 
-<section class="gs"><div class="in g2"><div><img class="r" src="assets/glove/prototype.jpg" width="1400" height="747" alt="The real prototype: a black rubber glove with a small screen, wires and an Arduino board" loading="lazy"><p class="cap">The real one, on the day of the presentation.</p></div><div><h2>two teams, one glove.</h2><p>At TU Dublin, four engineering students built a glove that reads heart rate and oxygen for people who give first aid. It worked, but it was a rubber glove with wires.</p><p>Our job was to make people understand it, trust it and want to try it.</p></div></div></section>
+<section class="gs"><div class="in g2"><div><img class="r" src="assets/glove/prototype.webp" width="1400" height="747" alt="The real prototype: a black rubber glove with a small screen, wires and an Arduino board" loading="lazy"><p class="cap">The real one, on the day of the presentation.</p></div><div><h2>two teams, one glove.</h2><p>At TU Dublin, four engineering students built a glove that reads heart rate and oxygen for people who give first aid. It worked, but it was a rubber glove with wires.</p><p>Our job was to make people understand it, trust it and want to try it.</p></div></div></section>
 
 <section class="gs tl2"><div class="in"><h2>safety at your fingertips.</h2><p>That's the line we wrote. Then we made everything the glove needed for its first day in public.</p>
-<div class="mk"><figure class="a"><div class="lg"><img src="assets/glove/logo.png" width="512" height="512" alt="Rapid Response Glove logo: a line drawing of a hand in a circle" loading="lazy"></div><h3>logo</h3><p>A robotic hand in one line.</p></figure><figure class="b"><img class="r" src="assets/glove/brochure.jpg" width="1200" height="960" alt="Printed brochures and the website on a laptop" loading="lazy"><h3>brochure</h3><p>What it is, who it's for and how it works.</p></figure>
-<figure class="c"><img class="r" src="assets/glove/site.jpg" width="1200" height="1044" alt="The glove website open on a laptop" loading="lazy"><h3>website</h3><p>One page, with the video at the top.</p></figure><figure class="d"><img class="r" src="assets/glove/zhasmin.jpg" width="1200" height="1600" alt="Zhasmin in a yellow helmet and safety vest, holding the brochure at the stand" loading="lazy"><h3>the stand</h3><p>Helmets, vests, balloons and sweets. People stopped.</p></figure></div></div></section>
+<div class="mk"><figure class="a"><div class="lg"><img src="assets/glove/logo.webp" width="512" height="512" alt="Rapid Response Glove logo: a line drawing of a hand in a circle" loading="lazy"></div><h3>logo</h3><p>A robotic hand in one line.</p></figure><figure class="b"><img class="r" src="assets/glove/brochure.webp" width="1200" height="960" alt="Printed brochures and the website on a laptop" loading="lazy"><h3>brochure</h3><p>What it is, who it's for and how it works.</p></figure>
+<figure class="c"><img class="r" src="assets/glove/site.webp" width="1200" height="1044" alt="The glove website open on a laptop" loading="lazy"><h3>website</h3><p>One page, with the video at the top.</p></figure><figure class="d"><img class="r" src="assets/glove/zhasmin.webp" width="1200" height="1600" alt="Zhasmin in a yellow helmet and safety vest, holding the brochure at the stand" loading="lazy"><h3>the stand</h3><p>Helmets, vests, balloons and sweets. People stopped.</p></figure></div></div></section>
 
-<section class="gs vd"><div class="in"><h2>the one-minute ad.</h2><p>An emergency through the eyes of the person wearing the glove, then the engineers explain how they made it.</p><video controls preload="none" playsinline poster="assets/glove/ad.jpg" src="assets/glove/ad.mp4"></video></div></section>
+<section class="gs vd"><div class="in"><h2>the one-minute ad.</h2><p>An emergency through the eyes of the person wearing the glove, then the engineers explain how they made it.</p><video controls preload="none" playsinline poster="assets/glove/ad.webp" src="assets/glove/ad.mp4"></video></div></section>
 
 <section class="gs"><div class="in"><h2>then a plan for the first year.</h2><p>From press kit to partners, with a goal for every step.</p>
 <ol class="yr"><li><span>August, September</span><b>get ready</b><p>Safety checks, press kit, website.</p></li><li><span>October, November</span><b>launch</b><p>Press, social media, interviews.</p></li><li><span>December to February</span><b>show it</b><p>Live demos for emergency services.</p></li><li><span>February, March</span><b>get it used</b><p>Partners, creators and feedback.</p></li><li><span>March to May</span><b>look back</b><p>What worked, and where to go next.</p></li></ol></div></section>
@@ -121,8 +121,9 @@ const base=new URL(document.querySelector('.lg img').getAttribute('src').split('
 const see=()=>{const q=box.getBoundingClientRect();if(q.top<40||q.bottom>innerHeight+60)box.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
 const pick=k=>{see();G.look(k||null);out.textContent=TX[k];pb.forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k&&k!==''));dots.forEach(d=>d.classList.toggle('on',d.dataset.part===k))};
 const start=async()=>{try{const m=await import(new URL('glove3d.js',base).href);G=await m.glove(box,{url:new URL('assets'+'/glove/glove.bin',base).href,still:matchMedia('(prefers-reduced-motion:reduce)').matches,onPick:(a,s)=>{if(TX[s])out.textContent=TX[s]}});$('gld').remove();dots.forEach(d=>{d.hidden=false;d.onclick=()=>pick(d.dataset.part)});pb.forEach(b=>b.onclick=()=>pick(b.dataset.k));$('dm').onclick=()=>{pb.forEach(b=>b.setAttribute('aria-pressed',false));dots.forEach(d=>d.classList.remove('on'));out.textContent=TX.scan;see();G.demo()}}
-catch(e){const i=new Image;i.src=new URL('assets'+'/glove/prototype.jpg',base).href;i.alt='The glove prototype';$('gld').replaceWith(i);document.querySelector('.pan').hidden=true}};
-start();
+catch(e){const i=new Image;i.src=new URL('assets'+'/glove/prototype.webp',base).href;i.alt='The glove prototype';$('gld').replaceWith(i);document.querySelector('.pan').hidden=true}};
+/* the 3D model is heavy: load it only when it is close to the screen */
+if('IntersectionObserver' in window){const w=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){w.disconnect();start()}},{rootMargin:'200px 0px'});const go=()=>w.observe(box);document.readyState==='complete'?go():addEventListener('load',go)}else start();
 </script>
 <script src="site.js"></script>
 <script src="consent.js"></script>

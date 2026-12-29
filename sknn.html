@@ -24,13 +24,13 @@
 <link rel="icon" type="image/png" href="assets/icon-96.png" sizes="96x96">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <script>try{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kachka-lang"),d={uk:"ua/",ru:"ru/"}[l];if(d)location.replace(d+(location.pathname.split("/").pop()||"")+location.search+location.hash)}catch(e){}</script><script src="i18n.js" defer></script>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Cormorant+Garamond:wght@500;600&family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,900;1,900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/sknn.css">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
 <nav><div class="in">
-<a class="logo" href="./"><img src="assets/duck.png" alt="">KACHKA</a>
+<a class="logo" href="./"><img src="assets/duck-s.webp" alt="" width="34" height="30">KACHKA</a>
 <div class="links"><a href="./#about">about</a><a href="./#services">services</a><a class="on" href="./#projects">projects</a><a href="pricing">pricing</a><a href="contact">contact</a></div>
 <div class="right">
 <div class="lang" role="group" aria-label="Language"><button class="on">EN</button><button>UA</button><button>RU</button></div>
@@ -185,12 +185,12 @@ dialog.lb button{position:absolute;right:10px;top:10px;width:46px;height:46px;bo
 <section class="skh" id="skh"><div class="glow" aria-hidden="true"></div><div class="in">
 <div>
 <div class="crumb"><a href="./#projects">projects</a> / 12</div>
-<img class="lg fade" src="assets/sknn/logo.png" alt="sknn.">
+<img class="lg fade" src="assets/sknn/logo.webp" fetchpriority="high" alt="sknn.">
 <h1><span class="fade">less,</span><br><span class="fade"><em>but</em> better.</span></h1>
 <p class="sub fade">A beauty brand built from scratch: the Sculpt and Glow Stick, one refillable stick that contours, bronzes and highlights, with skincare inside.</p>
 <div class="meta fade"><span style="background:var(--co);border-color:var(--co);color:#1b130f;font-weight:700">concept project</span><span>brand management</span><span>brand identity</span><span>campaign posters</span><span>marketing strategy</span></div>
 </div>
-<figure class="fade"><img src="assets/sknn/hero.jpg" alt="sknn campaign poster: close-up of glowing skin with the logo running down the side"><span class="vt" aria-hidden="true">soft light. quiet skin.</span></figure>
+<figure class="fade"><img src="assets/sknn/hero.webp" alt="sknn campaign poster: close-up of glowing skin with the logo running down the side"><span class="vt" aria-hidden="true">soft light. quiet skin.</span></figure>
 </div></section>
 
 <section class="ssec"><div class="in">
@@ -237,9 +237,9 @@ dialog.lb button{position:absolute;right:10px;top:10px;width:46px;height:46px;bo
 
 <section class="ssec"><div class="in">
 <div class="shd"><div><div class="ey4"><b>02</b> identity and product</div><h2>a full stop <em>and a flower.</em></h2></div><p>A bold italic wordmark with a full stop, a simple flower for softness, and a warm beige-and-skin palette with one coral accent. The packaging carries only the name.</p></div>
-<div class="idg2"><div><img src="assets/sknn/logo.png" alt="sknn. wordmark"></div><div><img src="assets/sknn/logo_flower.png" alt="sknn. wordmark with flower"></div><div><img src="assets/sknn/flower.png" alt="sknn. flower icon"></div></div>
+<div class="idg2"><div><img src="assets/sknn/logo.webp" alt="sknn. wordmark"></div><div><img src="assets/sknn/logo_flower.webp" alt="sknn. wordmark with flower"></div><div><img src="assets/sknn/flower.webp" alt="sknn. flower icon"></div></div>
 <div class="pans"><div class="pan"><i style="background:#f1e3cf"></i>#f1e3cf</div><div class="pan"><i style="background:#c9a27c"></i>#c9a27c</div><div class="pan"><i style="background:#7a4a33"></i>#7a4a33</div><div class="pan"><i style="background:#d9694f"></i>#d9694f</div><div class="pan"><i style="background:#0b0b0b"></i>#0b0b0b</div></div>
-<div class="prod2"><img src="assets/sknn/stick_white.jpg" alt="The Sculpt and Glow Stick standing upright" loading="lazy"><img src="assets/sknn/stick_brown.jpg" alt="The stick on a brown background" loading="lazy"><img src="assets/sknn/stick_flat.jpg" alt="The stick lying flat showing both ends" loading="lazy"></div>
+<div class="prod2"><img src="assets/sknn/stick_white.webp" alt="The Sculpt and Glow Stick standing upright" loading="lazy"><img src="assets/sknn/stick_brown.webp" alt="The stick on a brown background" loading="lazy"><img src="assets/sknn/stick_flat.webp" alt="The stick lying flat showing both ends" loading="lazy"></div>
 </div></section>
 
 <section class="ssec d"><div class="in">
@@ -255,11 +255,11 @@ dialog.lb button{position:absolute;right:10px;top:10px;width:46px;height:46px;bo
 <section class="ssec"><div class="in">
 <div class="shd"><div><div class="ey4"><b>04</b> campaign</div><h2>let the skin <em>do the talking.</em></h2></div><p>Editorial posters that let real, glowing skin do the talking, with the wordmark as the only branding. Plus one louder piece, "UR ONLY SAVER", for the street. Click a poster to see it bigger.</p></div>
 <div class="pg3" id="pg3">
-<button class="a" aria-label="Open poster: glowing face in palm leaves"><img src="assets/sknn/palm.jpg" alt="Poster of a glowing face tucked into palm leaves" loading="lazy"></button>
-<button class="b" aria-label="Open poster: on sunny tiles with oranges"><img src="assets/sknn/tiles.jpg" alt="Poster lying on sunny tiles with two oranges" loading="lazy"></button>
-<button class="c" aria-label="Open poster: flower logo on a stone wall"><img src="assets/sknn/billboard.jpg" alt="Flower logo poster on a stone wall" loading="lazy"></button>
-<button class="d" aria-label="Open poster: close-up face"><img src="assets/sknn/face.jpg" alt="Close-up face poster with the black wordmark" style="object-position:50% 30%" loading="lazy"></button>
-<button class="e" aria-label="Open poster: UR ONLY SAVER"><img src="assets/sknn/saver.jpg" alt="UR ONLY SAVER poster on a yellow shutter" loading="lazy"></button>
+<button class="a" aria-label="Open poster: glowing face in palm leaves"><img src="assets/sknn/palm.webp" alt="Poster of a glowing face tucked into palm leaves" loading="lazy"></button>
+<button class="b" aria-label="Open poster: on sunny tiles with oranges"><img src="assets/sknn/tiles.webp" alt="Poster lying on sunny tiles with two oranges" loading="lazy"></button>
+<button class="c" aria-label="Open poster: flower logo on a stone wall"><img src="assets/sknn/billboard.webp" alt="Flower logo poster on a stone wall" loading="lazy"></button>
+<button class="d" aria-label="Open poster: close-up face"><img src="assets/sknn/face.webp" alt="Close-up face poster with the black wordmark" style="object-position:50% 30%" loading="lazy"></button>
+<button class="e" aria-label="Open poster: UR ONLY SAVER"><img src="assets/sknn/saver.webp" alt="UR ONLY SAVER poster on a yellow shutter" loading="lazy"></button>
 </div>
 <dialog class="lb" id="lb"><img alt=""><button aria-label="Close" id="lbx"><i class="ti ti-x"></i></button></dialog>
 </div></section>
@@ -324,7 +324,7 @@ document.querySelectorAll('#pg3 button').forEach(b=>b.addEventListener('click',(
 $('lbx').addEventListener('click',()=>lb.close());lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
 /* marketing */
 const M=[['feed','social storytelling','Slow "ritual reels", real skin texture and soft sound. Education like "3 products replaced by one".'],['web','website','Clean, beige, editorial: "Skin Philosophy", "Refill System", "Rituals", "Shop", with an interactive refill demo.'],['tiktok','influencers','Micro-creators with 5k–50k followers in minimal beauty and wellness. Story-led, never a viral hack.'],['popup','press and retail','Editorial features first, then Sephora Clean + Planet Positive and curated pop-ups like Brown Thomas.'],['refill','refill and retention','Refills earn more rewards than a first purchase. Calm reminders, no aggressive sales emails.'],['bag','co-branding','Only aligned partners: clean fashion labels, wellness spaces and design-led magazines.']];
-$('mk').innerHTML=M.map((m,i)=>`<div class="mc3"><img src="assets/sknn/${m[0]}.jpg" alt="${esc(m[1])} concept visual" loading="lazy"><div><small>0${i+1}</small><h3>${esc(m[1])}</h3><p>${esc(m[2])}</p></div></div>`).join('');
+$('mk').innerHTML=M.map((m,i)=>`<div class="mc3"><img src="assets/sknn/${m[0]}.webp" alt="${esc(m[1])} concept visual" loading="lazy"><div><small>0${i+1}</small><h3>${esc(m[1])}</h3><p>${esc(m[2])}</p></div></div>`).join('');
 /* journey */
 const jr=$('jr');jr.querySelectorAll('.s').forEach((s,i)=>s.style.transitionDelay=(i*150)+'ms');
 if(RM){jr.classList.add('go');jr.querySelector('circle')?.remove()}else io(jr,()=>jr.classList.add('go'));

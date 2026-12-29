@@ -68,7 +68,7 @@ function open(details){
   close();
   box=document.createElement('section');box.className='ckb';box.setAttribute('aria-label','cookie choices');
   const on=k=>choice&&choice[k]?' checked':'';
-  box.innerHTML=`<img class="dk" src="${here}assets/duck-clean.png" alt=""><div class="sc"><h2>quack, cookies?</h2>
+  box.innerHTML=`<img class="dk" src="${here}assets/duck-clean.webp" alt=""><div class="sc"><h2>quack, cookies?</h2>
 <p><span>${hasM?"We'd like to use cookies to see what works on our site and in our ads. Your choice, and the site works either way.":"We'd like to use Google Analytics cookies to see which pages people like. Your choice, and the site works either way."}</span> <a href="privacy#cookies">read more</a></p>
 <div class="ops"${details?'':' hidden'}>
 <label><b>necessary</b><small>remembers your language and this choice</small><input type="checkbox" checked disabled></label>

@@ -25,13 +25,13 @@
 <link rel="icon" type="image/png" href="../assets/icon-96.png" sizes="96x96">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <script src="../i18n.js" defer></script>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,600;0,700;1,900&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="preload" href="../assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/fonts/rapid-response-glove.css">
 <link rel="stylesheet" href="../site.css">
 </head>
 <body>
 <nav><div class="in">
-<a class="logo" href="./"><img src="../assets/duck.png" alt="">KACHKA</a>
+<a class="logo" href="./"><img src="../assets/duck-s.webp" alt="" width="34" height="30">KACHKA</a>
 <div class="links"><a href="./#about">про нас</a><a href="./#services">послуги</a><a class="on" href="./#projects">проєкти</a><a href="pricing">ціни</a><a href="contact">контакти</a></div>
 <div class="right">
 <div class="lang" role="group" aria-label="Мова"><button>EN</button><button class="on">UA</button><button>RU</button></div>
@@ -85,13 +85,13 @@ main.gv{background:var(--pp);color:var(--in);font-family:Archivo,Inter,sans-seri
 <ul id="gtx" hidden><li data-t="finger">Сканер відбитка. Спершу перевіряє, хто вдягнув рукавичку, і лише потім щось показує.</li><li data-t="pulse">Датчик серцебиття. Зчитує пульс через великий палець.</li><li data-t="screen">Маленький екран на зап’ясті. Одразу показує результат.</li><li data-t="light">Світло. Зелене означає, що рукавичка готова.</li><li data-t="buzz">Вібромотор. Ви відчуєте сигнал, навіть коли не можете подивитися.</li><li data-t="brain">Arduino Nano ESP32. Зчитує датчики й надсилає цифри в онлайн-панель.</li><li data-t="battery">Батарея, щоб рукавичка працювала без кабелю.</li><li data-t="">Натисніть на жовту точку, щоб дізнатися, що робить кожна деталь.</li><li data-t="scan">Зчитуємо палець...</li><li data-t="ok">Це ви. Світло стає зеленим, рукавичка вібрує.</li><li data-t="run">Пульс і кисень на зап’ясті. Ці цифри лише для демо.</li></ul>
 </div></section>
 
-<section class="gs"><div class="in g2"><div><img class="r" src="../assets/glove/prototype.jpg" width="1400" height="747" alt="Справжній прототип: чорна гумова рукавичка з маленьким екраном, дротами й платою Arduino" loading="lazy"><p class="cap">Справжня, у день презентації.</p></div><div><h2>дві команди, одна рукавичка.</h2><p>У TU Dublin четверо студентів-інженерів зібрали рукавичку, що міряє пульс і кисень, для людей, які надають першу допомогу. Вона працювала, але це була гумова рукавичка з дротами.</p><p>Наше завдання було зробити так, щоб люди її зрозуміли, повірили їй і захотіли приміряти.</p></div></div></section>
+<section class="gs"><div class="in g2"><div><img class="r" src="../assets/glove/prototype.webp" width="1400" height="747" alt="Справжній прототип: чорна гумова рукавичка з маленьким екраном, дротами й платою Arduino" loading="lazy"><p class="cap">Справжня, у день презентації.</p></div><div><h2>дві команди, одна рукавичка.</h2><p>У TU Dublin четверо студентів-інженерів зібрали рукавичку, що міряє пульс і кисень, для людей, які надають першу допомогу. Вона працювала, але це була гумова рукавичка з дротами.</p><p>Наше завдання було зробити так, щоб люди її зрозуміли, повірили їй і захотіли приміряти.</p></div></div></section>
 
 <section class="gs tl2"><div class="in"><h2>безпека на кінчиках пальців.</h2><p>Такий слоган ми написали. А потім зробили все, що було потрібно рукавичці для першого виходу в люди.</p>
-<div class="mk"><figure class="a"><div class="lg"><img src="../assets/glove/logo.png" width="512" height="512" alt="Логотип Rapid Response Glove: лінійний малюнок руки в колі" loading="lazy"></div><h3>логотип</h3><p>Роботизована рука однією лінією.</p></figure><figure class="b"><img class="r" src="../assets/glove/brochure.jpg" width="1200" height="960" alt="Надруковані брошури й сайт на ноутбуці" loading="lazy"><h3>брошура</h3><p>Що це, для кого і як працює.</p></figure>
-<figure class="c"><img class="r" src="../assets/glove/site.jpg" width="1200" height="1044" alt="Сайт рукавички на ноутбуці" loading="lazy"><h3>сайт</h3><p>Одна сторінка, відео вгорі.</p></figure><figure class="d"><img class="r" src="../assets/glove/zhasmin.jpg" width="1200" height="1600" alt="Жасмін у жовтій касці й жилеті тримає брошуру біля стенда" loading="lazy"><h3>стенд</h3><p>Каски, жилети, кульки й цукерки. Люди зупинялися.</p></figure></div></div></section>
+<div class="mk"><figure class="a"><div class="lg"><img src="../assets/glove/logo.webp" width="512" height="512" alt="Логотип Rapid Response Glove: лінійний малюнок руки в колі" loading="lazy"></div><h3>логотип</h3><p>Роботизована рука однією лінією.</p></figure><figure class="b"><img class="r" src="../assets/glove/brochure.webp" width="1200" height="960" alt="Надруковані брошури й сайт на ноутбуці" loading="lazy"><h3>брошура</h3><p>Що це, для кого і як працює.</p></figure>
+<figure class="c"><img class="r" src="../assets/glove/site.webp" width="1200" height="1044" alt="Сайт рукавички на ноутбуці" loading="lazy"><h3>сайт</h3><p>Одна сторінка, відео вгорі.</p></figure><figure class="d"><img class="r" src="../assets/glove/zhasmin.webp" width="1200" height="1600" alt="Жасмін у жовтій касці й жилеті тримає брошуру біля стенда" loading="lazy"><h3>стенд</h3><p>Каски, жилети, кульки й цукерки. Люди зупинялися.</p></figure></div></div></section>
 
-<section class="gs vd"><div class="in"><h2>реклама на одну хвилину.</h2><p>Екстрена ситуація очима людини в рукавичці, а потім інженери розповідають, як її зробили.</p><video controls preload="none" playsinline poster="../assets/glove/ad.jpg" src="../assets/glove/ad.mp4"></video></div></section>
+<section class="gs vd"><div class="in"><h2>реклама на одну хвилину.</h2><p>Екстрена ситуація очима людини в рукавичці, а потім інженери розповідають, як її зробили.</p><video controls preload="none" playsinline poster="../assets/glove/ad.webp" src="../assets/glove/ad.mp4"></video></div></section>
 
 <section class="gs"><div class="in"><h2>а далі план на перший рік.</h2><p>Від матеріалів для преси до партнерів, із ціллю на кожному кроці.</p>
 <ol class="yr"><li><span>серпень, вересень</span><b>підготуватися</b><p>Перевірки безпеки, матеріали для преси, сайт.</p></li><li><span>жовтень, листопад</span><b>запустити</b><p>Преса, соцмережі, інтерв’ю.</p></li><li><span>грудень - лютий</span><b>показати</b><p>Живі демонстрації для екстрених служб.</p></li><li><span>лютий, березень</span><b>дати спробувати</b><p>Партнери, блогери й відгуки.</p></li><li><span>березень - травень</span><b>озирнутися</b><p>Що спрацювало й куди рухатися далі.</p></li></ol></div></section>
@@ -122,8 +122,9 @@ const base=new URL(document.querySelector('.lg img').getAttribute('src').split('
 const see=()=>{const q=box.getBoundingClientRect();if(q.top<40||q.bottom>innerHeight+60)box.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
 const pick=k=>{see();G.look(k||null);out.textContent=TX[k];pb.forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k&&k!==''));dots.forEach(d=>d.classList.toggle('on',d.dataset.part===k))};
 const start=async()=>{try{const m=await import(new URL('glove3d.js',base).href);G=await m.glove(box,{url:new URL('assets'+'/glove/glove.bin',base).href,still:matchMedia('(prefers-reduced-motion:reduce)').matches,onPick:(a,s)=>{if(TX[s])out.textContent=TX[s]}});$('gld').remove();dots.forEach(d=>{d.hidden=false;d.onclick=()=>pick(d.dataset.part)});pb.forEach(b=>b.onclick=()=>pick(b.dataset.k));$('dm').onclick=()=>{pb.forEach(b=>b.setAttribute('aria-pressed',false));dots.forEach(d=>d.classList.remove('on'));out.textContent=TX.scan;see();G.demo()}}
-catch(e){const i=new Image;i.src=new URL('assets'+'/glove/prototype.jpg',base).href;i.alt='The glove prototype';$('gld').replaceWith(i);document.querySelector('.pan').hidden=true}};
-start();
+catch(e){const i=new Image;i.src=new URL('assets'+'/glove/prototype.webp',base).href;i.alt='The glove prototype';$('gld').replaceWith(i);document.querySelector('.pan').hidden=true}};
+/* the 3D model is heavy: load it only when it is close to the screen */
+if('IntersectionObserver' in window){const w=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){w.disconnect();start()}},{rootMargin:'200px 0px'});const go=()=>w.observe(box);document.readyState==='complete'?go():addEventListener('load',go)}else start();
 </script>
 <script src="../site.js"></script>
 <script src="../consent.js"></script>

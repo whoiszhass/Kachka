@@ -25,13 +25,13 @@
 <link rel="icon" type="image/png" href="../assets/icon-96.png" sizes="96x96">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <script src="../i18n.js" defer></script>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Cormorant+Garamond:wght@500;600&family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,900;1,900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="preload" href="../assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/fonts/sknn.css">
 <link rel="stylesheet" href="../site.css">
 </head>
 <body>
 <nav><div class="in">
-<a class="logo" href="./"><img src="../assets/duck.png" alt="">KACHKA</a>
+<a class="logo" href="./"><img src="../assets/duck-s.webp" alt="" width="34" height="30">KACHKA</a>
 <div class="links"><a href="./#about">про нас</a><a href="./#services">послуги</a><a class="on" href="./#projects">проєкти</a><a href="pricing">ціни</a><a href="contact">контакти</a></div>
 <div class="right">
 <div class="lang" role="group" aria-label="Мова"><button>EN</button><button class="on">UA</button><button>RU</button></div>
@@ -186,12 +186,12 @@ dialog.lb button{position:absolute;right:10px;top:10px;width:46px;height:46px;bo
 <section class="skh" id="skh"><div class="glow" aria-hidden="true"></div><div class="in">
 <div>
 <div class="crumb"><a href="./#projects">проєкти</a> / 12</div>
-<img class="lg fade" src="../assets/sknn/logo.png" alt="sknn.">
+<img class="lg fade" src="../assets/sknn/logo.webp" fetchpriority="high" alt="sknn.">
 <h1><span class="fade">менше,</span><br><span class="fade"><em>але</em> краще.</span></h1>
 <p class="sub fade">Б'юті-бренд з нуля: Sculpt and Glow Stick — один стік зі змінним блоком, що контурує, бронзує й підсвічує, з доглядом усередині.</p>
 <div class="meta fade"><span style="background:var(--co);border-color:var(--co);color:#1b130f;font-weight:700">концепт-проєкт</span><span>бренд-менеджмент</span><span>айдентика</span><span>рекламні постери</span><span>маркетингова стратегія</span></div>
 </div>
-<figure class="fade"><img src="../assets/sknn/hero.jpg" alt="Рекламний постер sknn: крупний план сяйної шкіри з логотипом збоку"><span class="vt" aria-hidden="true">м'яке світло. тиха шкіра.</span></figure>
+<figure class="fade"><img src="../assets/sknn/hero.webp" alt="Рекламний постер sknn: крупний план сяйної шкіри з логотипом збоку"><span class="vt" aria-hidden="true">м'яке світло. тиха шкіра.</span></figure>
 </div></section>
 
 <section class="ssec"><div class="in">
@@ -238,9 +238,9 @@ dialog.lb button{position:absolute;right:10px;top:10px;width:46px;height:46px;bo
 
 <section class="ssec"><div class="in">
 <div class="shd"><div><div class="ey4"><b>02</b> айдентика й продукт</div><h2>крапка <em>і квітка.</em></h2></div><p>Жирний курсивний логотип із крапкою, проста квітка для м'якості й тепла бежево-тілесна палітра з одним кораловим акцентом. На упаковці лише назва.</p></div>
-<div class="idg2"><div><img src="../assets/sknn/logo.png" alt="логотип sknn."></div><div><img src="../assets/sknn/logo_flower.png" alt="логотип sknn. з квіткою"></div><div><img src="../assets/sknn/flower.png" alt="іконка-квітка sknn."></div></div>
+<div class="idg2"><div><img src="../assets/sknn/logo.webp" alt="логотип sknn."></div><div><img src="../assets/sknn/logo_flower.webp" alt="логотип sknn. з квіткою"></div><div><img src="../assets/sknn/flower.webp" alt="іконка-квітка sknn."></div></div>
 <div class="pans"><div class="pan"><i style="background:#f1e3cf"></i>#f1e3cf</div><div class="pan"><i style="background:#c9a27c"></i>#c9a27c</div><div class="pan"><i style="background:#7a4a33"></i>#7a4a33</div><div class="pan"><i style="background:#d9694f"></i>#d9694f</div><div class="pan"><i style="background:#0b0b0b"></i>#0b0b0b</div></div>
-<div class="prod2"><img src="../assets/sknn/stick_white.jpg" alt="Sculpt and Glow Stick стоїть вертикально" loading="lazy"><img src="../assets/sknn/stick_brown.jpg" alt="Стік на коричневому тлі" loading="lazy"><img src="../assets/sknn/stick_flat.jpg" alt="Стік лежить, видно обидва кінці" loading="lazy"></div>
+<div class="prod2"><img src="../assets/sknn/stick_white.webp" alt="Sculpt and Glow Stick стоїть вертикально" loading="lazy"><img src="../assets/sknn/stick_brown.webp" alt="Стік на коричневому тлі" loading="lazy"><img src="../assets/sknn/stick_flat.webp" alt="Стік лежить, видно обидва кінці" loading="lazy"></div>
 </div></section>
 
 <section class="ssec d"><div class="in">
@@ -256,11 +256,11 @@ dialog.lb button{position:absolute;right:10px;top:10px;width:46px;height:46px;bo
 <section class="ssec"><div class="in">
 <div class="shd"><div><div class="ey4"><b>04</b> кампанія</div><h2>нехай шкіра <em>говорити за себе.</em></h2></div><p>Редакційні постери, де говорить справжня сяйна шкіра, а єдиний брендинг — логотип. Плюс одна гучніша робота для вулиці — «UR ONLY SAVER». Натисніть на постер, щоб збільшити.</p></div>
 <div class="pg3" id="pg3">
-<button class="a" aria-label="Відкрити постер: сяйне обличчя в пальмовому листі"><img src="../assets/sknn/palm.jpg" alt="Постер із сяйним обличчям у пальмовому листі" loading="lazy"></button>
-<button class="b" aria-label="Відкрити постер: на сонячній плитці з апельсинами"><img src="../assets/sknn/tiles.jpg" alt="Постер на сонячній плитці з двома апельсинами" loading="lazy"></button>
-<button class="c" aria-label="Відкрити постер: квітковий логотип на кам&#x27;яній стіні"><img src="../assets/sknn/billboard.jpg" alt="Постер із квітковим логотипом на кам&#x27;яній стіні" loading="lazy"></button>
-<button class="d" aria-label="Відкрити постер: обличчя крупним планом"><img src="../assets/sknn/face.jpg" alt="Постер із крупним планом обличчя й чорним логотипом" style="object-position:50% 30%" loading="lazy"></button>
-<button class="e" aria-label="Відкрити постер: UR ONLY SAVER"><img src="../assets/sknn/saver.jpg" alt="Постер UR ONLY SAVER на жовтій ролеті" loading="lazy"></button>
+<button class="a" aria-label="Відкрити постер: сяйне обличчя в пальмовому листі"><img src="../assets/sknn/palm.webp" alt="Постер із сяйним обличчям у пальмовому листі" loading="lazy"></button>
+<button class="b" aria-label="Відкрити постер: на сонячній плитці з апельсинами"><img src="../assets/sknn/tiles.webp" alt="Постер на сонячній плитці з двома апельсинами" loading="lazy"></button>
+<button class="c" aria-label="Відкрити постер: квітковий логотип на кам&#x27;яній стіні"><img src="../assets/sknn/billboard.webp" alt="Постер із квітковим логотипом на кам&#x27;яній стіні" loading="lazy"></button>
+<button class="d" aria-label="Відкрити постер: обличчя крупним планом"><img src="../assets/sknn/face.webp" alt="Постер із крупним планом обличчя й чорним логотипом" style="object-position:50% 30%" loading="lazy"></button>
+<button class="e" aria-label="Відкрити постер: UR ONLY SAVER"><img src="../assets/sknn/saver.webp" alt="Постер UR ONLY SAVER на жовтій ролеті" loading="lazy"></button>
 </div>
 <dialog class="lb" id="lb"><img alt=""><button aria-label="Закрити" id="lbx"><i class="ti ti-x"></i></button></dialog>
 </div></section>
@@ -325,7 +325,7 @@ document.querySelectorAll('#pg3 button').forEach(b=>b.addEventListener('click',(
 $('lbx').addEventListener('click',()=>lb.close());lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
 /* marketing */
 const M=[['feed','social storytelling','Slow "ritual reels", real skin texture and soft sound. Education like "3 products replaced by one".'],['web','website','Clean, beige, editorial: "Skin Philosophy", "Refill System", "Rituals", "Shop", with an interactive refill demo.'],['tiktok','influencers','Micro-creators with 5k–50k followers in minimal beauty and wellness. Story-led, never a viral hack.'],['popup','press and retail','Editorial features first, then Sephora Clean + Planet Positive and curated pop-ups like Brown Thomas.'],['refill','refill and retention','Refills earn more rewards than a first purchase. Calm reminders, no aggressive sales emails.'],['bag','co-branding','Only aligned partners: clean fashion labels, wellness spaces and design-led magazines.']];
-$('mk').innerHTML=M.map((m,i)=>`<div class="mc3"><img src="../assets/sknn/${m[0]}.jpg" alt="${esc(m[1])} concept visual" loading="lazy"><div><small>0${i+1}</small><h3>${esc(m[1])}</h3><p>${esc(m[2])}</p></div></div>`).join('');
+$('mk').innerHTML=M.map((m,i)=>`<div class="mc3"><img src="../assets/sknn/${m[0]}.webp" alt="${esc(m[1])} concept visual" loading="lazy"><div><small>0${i+1}</small><h3>${esc(m[1])}</h3><p>${esc(m[2])}</p></div></div>`).join('');
 /* journey */
 const jr=$('jr');jr.querySelectorAll('.s').forEach((s,i)=>s.style.transitionDelay=(i*150)+'ms');
 if(RM){jr.classList.add('go');jr.querySelector('circle')?.remove()}else io(jr,()=>jr.classList.add('go'));
