@@ -87,6 +87,7 @@ def build(page, lang):
     h = h.replace('assets/fonts/inter-latin.woff2', 'assets/fonts/inter-cyrillic.woff2', 1)
     # files live one folder up
     h = re.sub(r'(?<![\w/.\-])assets/', '../assets/', h)
+    h = h.replace('menu/long-en.webp', f'menu/long-{lang}.webp')
     h = h.replace('href="buomo-menu/', 'href="../buomo-menu/')
     h = re.sub(r'((?:src|href)=")((?:site|i18n|consent|service)\.(?:js|css)|favicon\.ico)"', r'\1../\2"', h)
     for l, d in (('en', ''), ('uk', 'ua/'), ('ru', 'ru/')):
